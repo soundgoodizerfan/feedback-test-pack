@@ -386,6 +386,11 @@ hash = "7dbf6625a842591bd8c532ffe7a48ee3d81dd5497dfcf3f048bc9dac6e627e2d"
 metafile = true
 
 [[files]]
+file = "mods/pattern-print.pw.toml"
+hash = "fa045852bbb5af633e1aa07d96a55b0b8a3a527862b261f2f09d8980d8bbf1ae"
+metafile = true
+
+[[files]]
 file = "mods/pf-neoforge.pw.toml"
 hash = "51e5b10e8f3ac12712c6385f44e38397c98ba0e3718d22619d74def683372c64"
 metafile = true

@@ -1,0 +1,13 @@
+name = "Pattern Print"
+filename = "PatternPrint-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9e80cc4b59253dfe464ccf8b4fbabfee76178d2f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9857441
+project-id = 1826646
