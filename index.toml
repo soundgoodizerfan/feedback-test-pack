@@ -82,7 +82,7 @@ hash = "efbc0b1d398ff02e19cff4b59ff6584869674acc033613656c60edc9044a79f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/vehicles.snbt"
-hash = "18803648520a655d538855838620a853ed187883d9804a02c205549804624a8d"
+hash = "1d861262ca53e1919b03cb70666acfc21999cc67f421fceadb00a6afb2044283"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
@@ -94,7 +94,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "925b549d32adf342bc8abde7d818e80514f9b62a13f6dd3cb7353c530a7b2ef3"
+hash = "830fd37bf54a58fcc87e526d8214d90ff34246bf7cc8d4f6e775222a8610c336"
 
 [[files]]
 file = "mods/aether.pw.toml"

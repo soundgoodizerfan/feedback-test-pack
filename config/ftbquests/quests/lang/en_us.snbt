@@ -251,7 +251,7 @@
 	quest.18718D11B426AAC1.title: "Casting Basin"
 	quest.1873DFD1D676D245.quest_desc: ["&c&ochemical treatise iii: explosives opens the demolition charge.&r a &6&lcreeper pen&r can make a powder stronger than gunpowder. &c&obare powder will not burn under water, but a casing keeps it dry.&r" "" "warning: these hurt you as readily as anything else. the charge has no favourites."]
 	quest.1873DFD1D676D245.title: "Demolition"
-	quest.187A2D7058F88557.quest_desc: ["a &6&lboiler&r turns water into steam on a fire. it sits on a firebox, over lava or on a heating coil." "" "warning: steam with nowhere to go builds pressure. &c&oa shut boiler on a hot fire will weep, hiss, scald those nearby, and eventually burst with a block-destroying blast.&r you will regret ignoring the hissing. when it hisses, open the line or put out the fire."]
+	quest.187A2D7058F88557.quest_desc: ["a &6&lboiler&r turns water into steam on a fire. it sits on a firebox, over magma, fire, soul fire or lava, or on a heating coil." "" "warning: steam with nowhere to go builds pressure. &c&oa shut boiler on a hot fire will weep, hiss, scald those nearby, and eventually burst with a block-destroying blast.&r you will regret ignoring the hissing. when it hisses, open the line or put out the fire."]
 	quest.187A2D7058F88557.title: "Pressure Cooker"
 	quest.188F986CFD3165A7.quest_desc: ["stone and wood only. make a fire that stays where you put it, which is already more than most fires manage." "" "   &c&oa campfire is the simplest: it holds a fixed heat, warms and cooks food, and burns whatever you leave on it.&r"]
 	quest.188F986CFD3165A7.title: "First Fire"
@@ -682,6 +682,8 @@
 	quest.50CCAA2AA559EC7C.title: "Pour"
 	quest.50CDE297CFB5626D.quest_desc: ["a board of sixteen job slots that a fleet of robots shares over radio. robots with a radio part in range can claim a slot, finish it or post a job, and a claim lapses if the robot goes quiet. it only hears as many robots as its power allows. needs &d&o&nrobotics treatise ii&r: robots." "" "a crowded fleet also steps more slowly. a very small office, with a very small queue."]
 	quest.50CDE297CFB5626D.title: "Robot Job Board"
+	quest.510FCCAD21CD2D98.quest_desc: ["each of the three worlds has its own sky. the acid-cloud world has no stars, only sulfur haze, cloud decks and lightning. the frozen moon is black even at noon, with the Overworld hanging fixed overhead as a turning cube that goes through phases. the crystal world has a sun halo, sundogs, meteor showers and aurora, and the Overworld shows as an evening or morning star." "" "nothing to do here but look up."]
+	quest.510FCCAD21CD2D98.title: "Other Skies"
 	quest.5131B0901ECB69D3.quest_desc: ["what the nether gives is not yet usable. melt it down and cast it. raw debris is a rough draft."]
 	quest.5131B0901ECB69D3.title: "Debris, Refined"
 	quest.5167E7B516876AA7.quest_desc: ["an &6&loscilloscope&r draws a waveform on a &6&lphosphor screen&r, and it is surprisingly pretty. make the screen by sealing glass on a firebox. reheating or a splash of water shatters it."]
@@ -721,7 +723,7 @@
 	quest.57F7848FDFE7469F.title: "Mechanical Treatise II"
 	quest.586013F0FB0F4FE5.quest_desc: ["strip the carbon and the oxygen and what is left is &6&lpure iron&r, softer and cleaner than the cast &6&liron ingot&r you smelt. hydrogen does it two ways: over hot iron ore, or over a cast iron ingot. notice the temperature windows. there is also a wet route: dissolve cast iron in sulfuric acid, then pull the iron back out with current." "" "warning: the wet route makes hydrogen, and acid does not care about your sleeves."]
 	quest.586013F0FB0F4FE5.title: "Pure Iron"
-	quest.587ADD74E5A9E31D.quest_desc: ["some fires need no fuel and have no gap. &c&oset a vessel where one burns.&r lava holds a vessel just under a fixed &b1200 tu&r, too cool for steel." "" "&c&owarning: lava burns.&r you will regret finding that out the hard way."]
+	quest.587ADD74E5A9E31D.quest_desc: ["some fires need no fuel and have no gap. set a vessel on top of one: the block directly under it heats it. magma holds &b600 tu&r, fire 760, soul fire 1050 and lava 1200, too cool for steel. a lava cauldron counts as lava." "" "&c&owarning: magma, fire, soul fire and lava all burn on contact.&r you will regret finding that out the hard way."]
 	quest.587ADD74E5A9E31D.title: "Fire That Does Not Go Out"
 	quest.58D2BB7C92A33393.quest_desc: ["nitrogen can be pulled from air over a charcoal sieve bed, and combined with hydrogen over a bed of iron. notice the temperature windows. they are picky, and they will not be talked round."]
 	quest.58D2BB7C92A33393.title: "Ammonia"

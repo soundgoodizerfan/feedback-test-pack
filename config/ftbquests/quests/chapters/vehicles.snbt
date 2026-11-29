@@ -404,8 +404,8 @@
 			icon: { id: "feedback:nitrogen_ice" }
 			id: "793388EC7C1F0A58"
 			optional: true
-			size: 0.85d
-			shape: "rdiamond"
+			size: 1.50d
+			shape: "octagon"
 			tasks: [
 			{
 				id: "2F196981CFF0D993"
@@ -414,6 +414,22 @@
 			}
 			]
 			x: 6.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["793388EC7C1F0A58"]
+			icon: { id: "minecraft:spyglass" }
+			id: "510FCCAD21CD2D98"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "1E4CF4412B669851"
+				type: "checkmark"
+			}
+			]
+			x: 7.5d
 			y: 1.1d
 		}
 		{
@@ -431,7 +447,7 @@
 			}
 			]
 			x: 7.5d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["793388EC7C1F0A58"]
@@ -447,7 +463,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 0.0d
 		}
 		{
 			dependencies: ["793388EC7C1F0A58"]
@@ -469,7 +485,7 @@
 			}
 			]
 			x: 7.5d
-			y: 0.0d
+			y: 3.4d
 		}
 	]
 }
