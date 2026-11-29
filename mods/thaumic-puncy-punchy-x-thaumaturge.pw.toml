@@ -1,0 +1,18 @@
+name = "Thaumic Puncy | Punchy x Thaumaturge"
+filename = "thaumicpunchy-1.0.0-neoforge-1.21.1.jar"
+side = "client"
+
+[option]
+optional = true
+default = true
+description = "Punchy wand animations. Needs Punchy enabled"
+
+[download]
+hash-format = "sha1"
+hash = "3d6368679920cadd6575aa7ee54583e65c5ec93e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9685332
+project-id = 1814677
