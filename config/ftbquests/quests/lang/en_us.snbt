@@ -118,6 +118,8 @@
 	quest.07BB96B1E237E75F.title: "Endernet Upgrade"
 	quest.07D952AE84E61F58.quest_desc: ["Mail to the End, and what lives in the deep dark"]
 	quest.07D952AE84E61F58.title: "Ender and Sculk"
+	quest.07F6CFF04FD4933B.quest_desc: ["&c&omolten metal in the world is a fluid with a block of its own: it burns, it ignites, and it sets into slag.&r a set source leaves nuggets beside it. a copper bucket places and scoops the sources, if you are brave."]
+	quest.07F6CFF04FD4933B.title: "Spilled Metal"
 	quest.0822F078A4D4E4A2.quest_desc: ["keep going until you have spent a good handful of points in the observation tree. some branches are exclusive: choosing one closes its sibling, so read before you learn. fitting advice for this tree, really."]
 	quest.0822F078A4D4E4A2.quest_subtitle: "Spend a fair number of points."
 	quest.0822F078A4D4E4A2.title: "Observation: Spend Points"
@@ -138,6 +140,8 @@
 	quest.098EE23DA714C964.title: "Onslaught: Earn Points"
 	quest.0990178BB899BA6D.quest_desc: ["&6&lchemical treatise i: pressure vessels&r. opens pressure vessels, boilers and gas tanks, plus the mixer, vacuum pump and flare stack. a book about containing things that would rather not be contained." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp, find it in chests, or buy it from a villager at a high trade level. clerics sell chemical i and ii." "" "the electrolyser also needs electrical i."]
 	quest.0990178BB899BA6D.title: "Chemical Treatise I"
+	quest.09C0803D357EC170.quest_desc: ["knead dough at the prep table and look at the shapes on offer. one is folded over fat again and again, and with butter in it the loaf is called &6&llaminated bread&r. the layers stay apart and bake crisp."]
+	quest.09C0803D357EC170.title: "Laminated Bread"
 	quest.09CFDA00A8BCFDE1.quest_desc: ["a brick pan on top of a fire. &c&onotice how close to the flame it settles, and that a hot pan burns a bare hand.&r cosy, but rude to touch."]
 	quest.09CFDA00A8BCFDE1.title: "Hearth"
 	quest.0A24D5E0742A3FC6.quest_desc: ["a &6&ldata connector&r links a sensor or node to a controller. right-click the node, then the controller. long links need fine wire along the way, because distance is never free." "" "notice that a superconducting line goes dark if too many links crowd one end, and that the cold of a dimension raises that limit: about two and a half times on the frozen moon."]
@@ -222,7 +226,7 @@
 	quest.155958BCB0377DF6.title: "Smooth Ride"
 	quest.157369236735CE43.quest_desc: ["put food to a fire in the open." "" "a campfire warms food the way a pan does. &c&oit is cooked through only once it is, and it burns if left, so do not wander off to admire the sunset.&r"]
 	quest.157369236735CE43.title: "Fire at Dusk"
-	quest.1594E709C46D0364.quest_desc: ["a &6&ltreatise binder&r in your inventory, or a &6&ltreatise shelf&r touching the table, counts as holding what is inside. &d&o&ntreatises&r stack to sixteen, so your pockets can stop looking like a library fire."]
+	quest.1594E709C46D0364.quest_desc: ["a &6&ltreatise binder&r in your inventory, or a &6&ltreatise shelf&r touching the table, counts as holding what is inside. &d&o&ntreatises&r stack to sixteen, so your pockets can stop looking like a library fire." "" "the shelf holds eighteen things, &d&o&ntreatises&r, binders and blueprints alike. a blueprint on a shelf touching a blueprint table or engineering table can be picked from a list on the table and used from there, no need to park it in the table's own slot."]
 	quest.1594E709C46D0364.title: "A Place for Your Books"
 	quest.16098BC652BF74CF.quest_desc: ["&c&oradiation is stopped by dense material, which is why a lead chest works and a wooden one does not.&r a &6&lsealed liner&r puts lead around a bay, so radioactive goods give off only what lead lets out. a bare bay radiates in full, onto everyone in the aisle." "" "why lead and not iron is a question the geiger counter will answer."]
 	quest.16098BC652BF74CF.title: "Sealed Liner"
@@ -261,7 +265,7 @@
 	quest.1959520F5ADC28E4.title: "Bronze Age"
 	quest.1961C0C1D7239F85.quest_desc: ["a leyden jar atop two sticks. &c&ocharge it from a charged jar and the next melee hit spends it in shock, knockback and stagger.&r" "" "&c&ohandle it with respect: stored charge shocks.&r a jar on a stick does not care that it was your idea."]
 	quest.1961C0C1D7239F85.title: "Jar Baton"
-	quest.19640ED92FD7FD48.quest_desc: ["a pinch of &6&lsalt&r in a pot lets the servings tolerate more of what is live in them. the cheapest upgrade in the pack."]
+	quest.19640ED92FD7FD48.quest_desc: ["a pinch of &6&lsalt&r in a pot lets the servings tolerate more of what is live in them. the cheapest upgrade in the pack. it can be found as salt deposits in flats on the sand of deserts and badlands."]
 	quest.19640ED92FD7FD48.title: "Salt"
 	quest.19843CCBBEEC8D9F.quest_desc: ["Salt, water, air and the oil under the ground"]
 	quest.19843CCBBEEC8D9F.title: "Chemistry"
@@ -436,6 +440,8 @@
 	quest.2EE07D46B34EB1AF.title: "Head to Toe"
 	quest.2F0D4EA98BD3FE00.quest_desc: ["metals will not dissolve in water. a reactor and an acid might. the reactor is a &d&o&nnuclear treatise i&r item despite being chemical, which is just how the filing system works here. it knows no recipes: heat it, feed it, and read the reaction table." "" "&c&owarning: it bursts at high pressure, and too much heat makes worse products, not better.&r more is not always more. &c&oacids and bases also eat the steel shell over time, which lowers the pressure it bursts at.&r"]
 	quest.2F0D4EA98BD3FE00.title: "Something to React In"
+	quest.2F4365F617AB8FA3.quest_desc: ["milk has more in it than a drink. pour a bucket into a &6&lchurn&r and work it empty-handed, and the fat clumps into &6&lbutter&r. the buttermilk is not kept." "" "butter is a fat, and fat is useful in bread."]
+	quest.2F4365F617AB8FA3.title: "Churn"
 	quest.2FFEE5651FBA9F68.quest_desc: ["hammer a copper ingot into a plate. let go in time; the next stage is foil, and foil is where plates go to be disappointing."]
 	quest.2FFEE5651FBA9F68.title: "Copper Plate"
 	quest.302FC6319252EE02.quest_desc: ["write one by taking apart a specimen at the &6&lengineering table&r &d&o&ntreatise&r tab, research one at the &6&lresearch table&r, find one rarely in dungeon, mineshaft, desert temple, stronghold or bastion chests, sight a planet for aerospace iv, or buy one from a villager. knowledge is earned, never handed out by a level, so the grind is the point."]
@@ -460,6 +466,8 @@
 	quest.334FD6300216DB92.title: "Guard Up"
 	quest.33A0B7C4227EE7B4.quest_desc: ["set against a crucible side; open ones double the heat loss. needs &d&o&nmechanical treatise i&r. think of it as a window you can leave open on purpose."]
 	quest.33A0B7C4227EE7B4.title: "Damper"
+	quest.34A85830D4EACFE3.quest_desc: ["a card that remembers a dish. leave one in the prep table's card slot and the fan narrows to foods of its kinds, and the dish type is chosen for you. write one from a finished dish with the button on the blueprint tab, using paper, a knife and the dish. cards also turn up in village house chests in the local cuisine. it narrows the choice, and locks nothing."]
+	quest.34A85830D4EACFE3.title: "Recipe Card"
 	quest.34CCDE9AF11F7811.quest_desc: ["a pallet bay stacks things, and stacking forgets. a cabinet holds up to 16 single pieces of any item and each keeps its own wear and charge. a worn tool goes in worn and comes out worn."]
 	quest.34CCDE9AF11F7811.title: "Keeping State"
 	quest.351A81894454C177.quest_desc: ["&c&ohydrogen lifts but burns.&r helium does not. build a gas cell and fill it, and choose with the confidence of someone who read the last two entries."]
@@ -602,6 +610,8 @@
 	quest.45EFBFF645CD0C42.title: "Cold Room"
 	quest.45F21D3701CEC41D.quest_desc: ["sodium melts below the boiling point of water and carries heat without boiling. electrolysing hot lye in an electrolyser leaves molten sodium at the cathode, and a &6&lcoolant port&r accepts it as a liquid-metal coolant: it enters cold, the core heats it, and it leaves hot." "" "warning: notice that sodium and water do not mix. sodium meeting water in the same port blasts it."]
 	quest.45F21D3701CEC41D.title: "A Metal That Flows"
+	quest.46B783B83A2BD46F.quest_desc: ["a lens can be polished by hand. hold the lens in one hand and grit in the other, then use it. hold the button and sweep circles round the lens, working every part of the face alike." "" "a lopsided sweep scratches the glass, and each lapping costs a piece of grit. the polish stays on the lens, and a telescope's blur falls with the polish of its objective."]
+	quest.46B783B83A2BD46F.title: "Lap the Glass"
 	quest.46C278743EDC5F3D.quest_desc: ["plates of one metal plus leather, shapeless, make a &6&lbracer&r for the curios &6&lbracer&r slot. it widens your parry window a little. combat gear appears once you have wrought iron plate. a small upgrade with a big forearm energy."]
 	quest.46C278743EDC5F3D.title: "Bracer"
 	quest.46E77CCA4D946039.quest_desc: ["the gap is not empty. asteroids of tuff hold iron, pentlandite, sperrylite, osmiridium and the odd rare beryl, and rare derelict iron wrecks drift by with a chest still aboard. a craft that overshoots every destination does not coast on for ever: far out the gap drags at it until it drifts to rest, intact, and another craft can fly out and recover it. look around you."]
@@ -616,10 +626,14 @@
 	quest.482E930D62D19277.title: "Materials Treatise II"
 	quest.483635807FBD0F9D.quest_desc: ["gas cells hold lift gas, a &6&lvent valve&r lets it out and a &6&lballast tank&r holds water as weight. a balloon, but with engineering." "" "&c&owarning: hydrogen and some other lift gases burn, and a burning envelope takes the ship with it.&r lift also thins to nothing near the top of the sky, so do not get ambitious."]
 	quest.483635807FBD0F9D.title: "Lighter than Air"
+	quest.4887BC2E781CC79F.quest_desc: ["set a controller into the wall of an open-topped box, 3 to &b9 blocks&r wide, deep and high, built of blocks whose material stands heat, and the whole box becomes a vessel. items dropped in melt, heat sources touching the floor and walls warm it, and a bigger box heats slowly and holds its heat. the weakest wall block sets the limit: past it that block wears, then breaks, and the melt runs out the hole." "" "a faucet set into the wall pours into a casting basin below it. it needs the engineering table, a hammer and a few wrought iron parts."]
+	quest.4887BC2E781CC79F.title: "Smeltery"
 	quest.48ABA1210FB734F6.quest_desc: ["the ground itself is hot here, and there is no water. go and see what a fire can do with it." "" "&c&owarning: the nether burns and cannot be quenched.&r bring your optimism, leave your water bucket."]
 	quest.48ABA1210FB734F6.title: "A Hotter Place"
 	quest.48F829CC00DB284A.quest_desc: ["bury a lit campfire so no air reaches it, put logs on it, and wait. patience is the main ingredient. notice that too hot ruins the logs and a bellows lets air in, which is exactly what you do not want here."]
 	quest.48F829CC00DB284A.title: "Charcoal Without Air"
+	quest.49143639F74F58E9.quest_desc: ["a salted dish can be put right. soak it in a stockpot of plain water and the salt leaches out into the water." "" "notice what the water is like afterwards."]
+	quest.49143639F74F58E9.title: "Too Salty"
 	quest.4A10E1BFC1F0C7BC.quest_desc: ["make your first tool or part out of stone, wood or bone. the &6&lstone age&r covers wood, bone, stone, granite, diorite, andesite, basalt, deepslate, tuff and obsidian." "" "finding a tool lying around does not count. you get into an age by making something, in the crafting grid, at a part bench or at the engineering table."]
 	quest.4A10E1BFC1F0C7BC.title: "Stone Age"
 	quest.4A62ADC8F2D5DBAE.quest_desc: ["draws nearby orbs into your vessels, so you stop chasing glowing dots. pair it with an &6&lxp meter&r to read what you have."]
@@ -731,6 +745,8 @@
 	quest.5C8D7712CBB15731.title: "Echo Crude"
 	quest.5D34168FC4ADB432.quest_desc: ["hand-made parts are loose and rough, a bit like a first pancake. make a machine cut to size." "" "the lathe turns rod, cuts coil springs and makes screws and machine bolts. be aware it needs fasteners itself, so hand-file a few to start, and yes, the irony is noted. cutting a first part on a lathe, drill press or grinding wheel is how you enter the machine age."]
 	quest.5D34168FC4ADB432.title: "Tolerances"
+	quest.5D7FEC27507D5AD7.quest_desc: ["two clay balls and sand, fired in a vessel near &b900 Tu&r, give two of these. four of them make &6&lsmeltery bricks&r, which stand the heat of plain brick and conduct half as much."]
+	quest.5D7FEC27507D5AD7.title: "Smeltery Brick"
 	quest.5D981E09BACA3BA9.quest_desc: ["deliver work a villager calls exceptional." "" "a villager names the one thing furthest off. use that, and try to look like you meant it."]
 	quest.5D981E09BACA3BA9.title: "Master's Mark"
 	quest.5DAA24750E10BDF3.quest_desc: ["heavy oil can be cracked over a catalyst bed in the reactor into diesel and naphtha. past the upper temperature the bed cokes, so watch your temperature readings. &c&oa burnt bed is a sad bed.&r"]
@@ -963,7 +979,7 @@
 	quest.79419957CE54EF03.title: "Chemical Treatise III"
 	quest.79938B1C86A26278.quest_desc: ["a &6&llathe bit&r, a &6&ldrill bit&r and an &6&labrasive wheel&r are the cutting edges of the other machines. they do the real work while the big machines take the credit."]
 	quest.79938B1C86A26278.title: "Bits and Wheels"
-	quest.799FECDFA99514BB.quest_desc: ["get a crop seed. crops grow by the weather: slower out of their comfortable band, halted below frost, never killed. they sulk, but they do not give up."]
+	quest.799FECDFA99514BB.quest_desc: ["get a crop seed. some grow wild in patches in the right biomes, and harvesting a patch gives &6&lseeds&r and produce. crops grow by the weather: slower out of their comfortable band, halted below frost, never killed. they sulk, but they do not give up."]
 	quest.799FECDFA99514BB.title: "Seeds"
 	quest.79A867F222520386.quest_desc: ["keep going until you have spent a good handful of points in the onslaught tree. some branches are exclusive: choosing one closes its sibling, so read before you learn. yes, even if you are in a hurry."]
 	quest.79A867F222520386.quest_subtitle: "Spend a fair number of points."

@@ -290,6 +290,21 @@
 		}
 		{
 			dependencies: ["5B3DF54E8F8E2F79"]
+			icon: { id: "feedback:diamond_grit" }
+			id: "46B783B83A2BD46F"
+			shape: "circle"
+			tasks: [
+			{
+				id: "3F34B39DC15ECE94"
+				item: { count: 1, id: "feedback:diamond_grit" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["5B3DF54E8F8E2F79"]
 			icon: { id: "feedback:telescope" }
 			id: "278ADDD048D0FED5"
 			shape: "circle"

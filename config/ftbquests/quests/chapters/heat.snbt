@@ -446,7 +446,7 @@
 			}
 			]
 			x: 7.5d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3A1297392ACAD267"]
@@ -482,7 +482,8 @@
 			dependencies: ["24CB2C17D139EC9E" "7534CF0E7D49FB41"]
 			icon: { id: "feedback:wrought_iron_ingot" }
 			id: "71F23EC0CC6438C8"
-			shape: "circle"
+			size: 1.50d
+			shape: "octagon"
 			tasks: [
 			{
 				id: "329C1B01D3817D31"
@@ -698,6 +699,63 @@
 			]
 			x: 18.0d
 			y: 2.3d
+		}
+		{
+			dependencies: ["2B6B93A9B2CF4769"]
+			icon: { id: "feedback:smeltery_brick" }
+			id: "5D7FEC27507D5AD7"
+			shape: "circle"
+			tasks: [
+			{
+				id: "15FCAAAB1B50086F"
+				item: { count: 1, id: "feedback:smeltery_brick" }
+				type: "item"
+			}
+			{
+				id: "342075D1BAFD7C9F"
+				item: { count: 1, id: "feedback:smeltery_bricks" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["71F23EC0CC6438C8"]
+			icon: { id: "feedback:smeltery_controller" }
+			id: "4887BC2E781CC79F"
+			shape: "circle"
+			tasks: [
+			{
+				id: "671112F7122C995D"
+				item: { count: 1, id: "feedback:smeltery_controller" }
+				type: "item"
+			}
+			{
+				id: "3F3A36339B2AE345"
+				item: { count: 1, id: "feedback:smeltery_faucet" }
+				type: "item"
+			}
+			]
+			x: 13.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["4887BC2E781CC79F"]
+			icon: { id: "feedback:slag_block" }
+			id: "07F6CFF04FD4933B"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "2791347CBEA47024"
+				item: { count: 1, id: "feedback:slag_block" }
+				type: "item"
+			}
+			]
+			x: 15.0d
+			y: 1.1d
 		}
 	]
 }
