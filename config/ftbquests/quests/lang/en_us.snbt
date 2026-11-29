@@ -105,7 +105,7 @@
 	quest.0645C3FC0A5F009A.title: "Casting in Free Fall"
 	quest.0682BBC454BFE1E8.quest_desc: ["&c&oa heavy punch with a shockwave.&r needs &d&o&nweapons treatise i&r: blades and heads. subtle it is not."]
 	quest.0682BBC454BFE1E8.title: "Knuckleblaster"
-	quest.0683AE3C893A655E.quest_desc: ["a press sits directly on a shaft and brings its full weight down every stroke. it needs no linkage, because subtlety is not its thing." "" "notice that it overshoots soft metals. needs &d&o&nmechanical treatise i&r."]
+	quest.0683AE3C893A655E.quest_desc: ["a press sits directly on a shaft and brings its full weight down every stroke, using a loose hammer head part as its head. it needs no linkage, because subtlety is not its thing." "" "notice that it overshoots soft metals. needs &d&o&nmechanical treatise i&r."]
 	quest.0683AE3C893A655E.title: "Mechanical Press"
 	quest.06CC388BD4E4B857.quest_desc: ["nitroglycerin soaked into a clay ball in a thermal vessel, kept cool, makes &6&ldynamite dust&r. &c&oas a powder filler in a modular charge it hits harder and burns faster than nitrocellulose.&r it does not like heat."]
 	quest.06CC388BD4E4B857.title: "Dynamite"
@@ -164,7 +164,7 @@
 	quest.0B25237999E61617.title: "Magazine"
 	quest.0B30ADDA7FE01DA4.quest_desc: ["hit armor with something softer than it. it will not go well, and the weapon will be the one feeling silly." "" "damage comes from physical figures, and hardness is one of them. a soft edge on hard plate simply gives up."]
 	quest.0B30ADDA7FE01DA4.title: "Wrong Tool"
-	quest.0B77E3C295907BAA.quest_desc: ["eight wrought iron plates around a smithing table. heavy, expensive, and very pleased with itself."]
+	quest.0B77E3C295907BAA.quest_desc: ["eight wrought iron plates around a smithing table. heavy, expensive, and very pleased with itself. it runs the same hammering sessions as the smithing table, and is where iron is worked by hand rather than by hammer in hand. it has the same die slot as the smithing table, for swaging rods."]
 	quest.0B77E3C295907BAA.title: "Anvil"
 	quest.0BA2ACCC7D1E0BA0.quest_desc: ["the core sits in the middle of the top face of a hollow shell of dense material, with a lattice inside. make the core itself. the shell does the heavy lifting; the core gets the glory."]
 	quest.0BA2ACCC7D1E0BA0.title: "Reactor Core"
@@ -181,7 +181,7 @@
 	quest.0E86245A9F97365C.title: "Materials Treatise I"
 	quest.0E9B8FE5E6E6E428.quest_desc: ["grow sculk in a &6&lculture dish&r fed xp and breathable gas. oxygen from an electrolyser front face works best." "" "warning: a ripe culture left unharvested eventually buds a shrieker set to summon a warden. harvest your pet project before it gets ideas."]
 	quest.0E9B8FE5E6E6E428.title: "Culture Dish"
-	quest.0ECF1FE023D6A2AC.quest_desc: ["a &6&lmechanical hammer&r does the swinging for you. it needs a crank linkage right behind it and a hammer head seated in it. it draws a lot of power, so a hand crank will not do." "" "warning: machines do not know when they are done. a hammer keeps striking finished output, taking an ingot to plate, to foil, to scrap. it has the enthusiasm of someone who never reads the instructions. take it off in time."]
+	quest.0ECF1FE023D6A2AC.quest_desc: ["a &6&lmechanical hammer&r does the swinging for you. it needs a crank linkage right behind it and a loose hammer head part seated in it, shaped at a part bench. a hammer on a handle will not seat. it draws a lot of power, so a hand crank will not do." "" "warning: machines do not know when they are done. a hammer keeps striking finished output, taking an ingot to plate, to foil, to scrap. it has the enthusiasm of someone who never reads the instructions. take it off in time."]
 	quest.0ECF1FE023D6A2AC.title: "The First Real Machine"
 	quest.0F3A9B2F40F15721.quest_desc: ["a bracer-slot piece that punches projectiles back faster than they came and lets you parry bare-handed. needs &d&o&nelectrical treatise iii&r: circuits and an engineering table. also a rare find in chests. returning an arrow with interest is its own reward."]
 	quest.0F3A9B2F40F15721.title: "Feedbacker"
@@ -269,7 +269,7 @@
 	quest.19640ED92FD7FD48.title: "Salt"
 	quest.19843CCBBEEC8D9F.quest_desc: ["Salt, water, air and the oil under the ground"]
 	quest.19843CCBBEEC8D9F.title: "Chemistry"
-	quest.1A0817C476DAC712.quest_desc: ["a plutonium core inside a shell of TNT, set off by a redstone signal: a very large blast that leaves radioactive slag. needs the nuclear school at the engineering table." "" "this works only where the server allows it. the nuclearArms switch in feedback-nuclear.toml is off by default, and while it is off &6&lthe device&r sits inert and says so. nothing else is affected, and the book never asks for it."]
+	quest.1A0817C476DAC712.quest_desc: ["a plutonium core inside a shell of TNT, set off by a redstone signal: a very large blast that leaves radioactive slag. needs the nuclear school at the engineering table." "" "this works only where the server allows it. the nuclearArms switch in feedback-nuclear.toml is on by default, and where it is turned off &6&lthe device&r sits inert and says so. nothing else is affected, and the book never asks for it."]
 	quest.1A0817C476DAC712.title: "The Device"
 	quest.1A7AC0E115B370FD.quest_desc: ["hold the talk key on a &6&lradio set&r to reach everyone on the same band. it only transmits with a charged battery clicked onto it; without one it just listens." "" "sparks drown a radio: an arc head within a few blocks cuts the link at that end, unless you stand boxed in by lead-lined chests. needs &d&o&nelectrical treatise iii&r: circuits."]
 	quest.1A7AC0E115B370FD.title: "Radio Set"
@@ -354,7 +354,7 @@
 	quest.25610486151EC877.title: "Robotics Treatise II"
 	quest.2573A0D7811B5814.quest_desc: ["three villagers of one profession with job sites close together form a &6&lguild&r. it posts a bigger daily order. notice when one forms. they do not send invitations."]
 	quest.2573A0D7811B5814.title: "Guild"
-	quest.258E356F7448CD82.quest_desc: ["smelt iron ore with charcoal in a hot, blown fire and the plain &6&liron ingot&r is &6&lcast iron&r: hard and brittle. a hand hammer can never shape it, so do not even try to be the hero. it is the ingot you already know by its vanilla name."]
+	quest.258E356F7448CD82.quest_desc: ["smelt iron ore with charcoal in a hot, blown fire and the plain &6&liron ingot&r is &6&lcast iron&r: hard and brittle. no hand hammer can shape it, so do not even try to be the hero. it is the ingot you already know by its vanilla name."]
 	quest.258E356F7448CD82.title: "Cast Iron"
 	quest.25CAA63CC6D2ECD3.quest_desc: ["&c&oput an overspeed trip over a clutch and it opens the line when it runs too fast.&r sneak-right-click to change the spring. think of it as a fuse with a flair for drama." "" "notice that fast sources like turbines will trip the default setting, so expect some tripping early on."]
 	quest.25CAA63CC6D2ECD3.title: "Fuse for Rotation"
@@ -391,7 +391,7 @@
 	quest.2984609CA157C059.title: "Store the Charge"
 	quest.29F505259DD46349.quest_desc: ["some food wants hours and more than one ingredient. patience, as a recipe." "" "a &6&lstockpot&r cooks a batch as one mixture, including modded fruit, vegetables, meat and grain. while there is water it stays at boiling; boil it dry and it climbs fast. so top it up, or watch it become a problem."]
 	quest.29F505259DD46349.title: "Slow Simmer"
-	quest.2A33FE8D79515479.quest_desc: ["there is no iron sword, only a blade of one metal on a grip of another. shape a head at the smithing table, a handle at the woodworking table (or a stone head at the stonecutter), add a binding, and put them together in the crafting grid." "" "pick the pieces for what they are made of: hardness, mass and balance decide what the tool does. yes, there is homework."]
+	quest.2A33FE8D79515479.quest_desc: ["there is no iron sword, only a blade of one metal on a grip of another. shape a head at the smithing table, a handle at the woodworking table (or a stone head at the stonecutter), add a binding, and put them together in the crafting grid." "" "a handle or stone head is made in a session, not one click. with an axe in the woodworking table's slot, aim at the ghost cut line, hold to charge and let go to swing: more charge shakes the landing marker more, and too light a swing does not cut through. with a saw (at the woodworking table, or the stonecutter's saw), hold and draw the piece through the blade steadily along the guide. set the piece's orientation first if you like, or press Auto for a quick, sloppy job. a better session keeps the part nearer the aimed dimensions. plain planks, slabs and vanilla stonecutting stay one click." "" "pick the pieces for what they are made of: hardness, mass and balance decide what the tool does. yes, there is homework."]
 	quest.2A33FE8D79515479.title: "A Head on a Handle"
 	quest.2A506440198D8ACC.quest_desc: ["a &6&llaser&r seats a crystal that lases, such as ruby or emerald, and wants an mv line. &c&oswitched on, by a controller switch card or redstone, it fires a beam that cuts blocks by hardness and burns whatever lives in it.&r switched off, it only measures the distance ahead." "" "a firing laser also marks made parts lying in its beam, stamping their axes exact." "" "notice that the crystal heats while it fires and cracks if you push it, so hard cuts are done in pulses. made at the engineering table, and it needs &d&o&nelectrical treatise iv&r: lasers."]
 	quest.2A506440198D8ACC.title: "Light, Pumped"
@@ -427,7 +427,7 @@
 	quest.2D731E3FBD5B0C9D.title: "Solvents"
 	quest.2DACEF5CF419D095.quest_desc: ["mail is not the same as being there. go to where the port sends, and see what the parcel has been up to."]
 	quest.2DACEF5CF419D095.title: "Out of Reach"
-	quest.2E14DB83146FA5EE.quest_desc: ["a &6&lpivot mast&r carries an arm with a tip that cuts, breaks, strikes, plants, feeds or collects. &c&omind the striking tip: it hurts players, and that includes you, so stand somewhere else.&r"]
+	quest.2E14DB83146FA5EE.quest_desc: ["a &6&lpivot mast&r carries an arm with a tip that cuts, breaks, strikes, plants, feeds or collects. a striking tip seats a loose hammer head part, not a hafted hammer. &c&omind the striking tip: it hurts players, and that includes you, so stand somewhere else.&r"]
 	quest.2E14DB83146FA5EE.title: "Pivot Mast"
 	quest.2E2C6C417D3A3F89.quest_desc: ["sugar and water with a splash of lye, left in a thermal vessel, ferment into glycerol instead. soak that in nitric and sulfuric acid, kept well below room temperature, and it becomes &6&lnitroglycerin&r. let it warm up and it spoils." "" "&c&owarning: nitroglycerin is flammable and quite toxic.&r it was never meant to be carried about."]
 	quest.2E2C6C417D3A3F89.title: "Nitroglycerin"
@@ -503,11 +503,11 @@
 	quest.399EB91A5623D3EF.title: "Cold Plate"
 	quest.39AC4729F0735B1F.quest_desc: ["a pair of &6&ltongs&r lets you lift hot work and hot pans without a bare hand on them. they are a pair of long fingers that do not mind."]
 	quest.39AC4729F0735B1F.title: "Tongs"
-	quest.3A1297392ACAD267.quest_desc: ["leather, planks and a shaft, set against the firebox and driven by a &6&lcrank linkage&r. air raises a fire's heat but does not make the fuel last longer. it runs whenever the shaft turns, whether you are watching or not."]
+	quest.3A1297392ACAD267.quest_desc: ["leather, planks and a shaft, set against the firebox and driven by a &6&lcrank linkage&r. air raises a fire's heat but does not make the fuel last longer. it runs whenever the shaft turns, whether you are watching or not. a hand &6&lbellows&r, touched to the same firebox and squeezed with a right-click, keeps a fire about half blown with no shaft at all."]
 	quest.3A1297392ACAD267.title: "Bellows"
 	quest.3A983FCC14404DB3.quest_desc: ["lift or carry something too hot for bare skin, with tongs or gloves between you and it." "" "&c&oa glowing piece burns bare hands, and you will only need to learn that once.&r tongs are two rods, a grip and a hammer in the crafting grid." "" "tongs hold one item like a bundle: right-click a carried item onto them in any inventory, and right-click with an empty cursor to take it out." "" "sneak-click a firebox to lay the held piece in the flame, and click it with empty jaws to take it back. hold use over a heat source to reheat the held piece in place."]
 	quest.3A983FCC14404DB3.title: "Cool Hand"
-	quest.3AA6D8D044E466A7.quest_desc: ["a &6&lrolling mill&r takes ingots to rods and plates to pipes, and presses one plate onto another. brittle stock grinds to dust, which is a rude way to find out it was brittle."]
+	quest.3AA6D8D044E466A7.quest_desc: ["a &6&lrolling mill&r takes ingots to rods (the slow way is a swage block at a smithing table or anvil) and plates to pipes, and presses one plate onto another. brittle stock grinds to dust, which is a rude way to find out it was brittle."]
 	quest.3AA6D8D044E466A7.title: "Rolling Mill"
 	quest.3B1368368B9BFE0C.quest_desc: ["a &6&lbreaker&r trips at its gauge's rating and lets you cut a line by hand. opening one under heavy current costs it condition." "" "&c&owarning: at the very highest bands, opening a breaker under load throws an arc flash that burns and ignites everything living within a few blocks.&r that includes you, and your opinion of breakers."]
 	quest.3B1368368B9BFE0C.title: "Cut It Off"
@@ -596,7 +596,7 @@
 	quest.43DA2EA1811B681A.title: "Steel in the Crucible"
 	quest.43E390E6CBD85FD7.quest_desc: ["hold to stir, tap to skim. a very small job done with great authority."]
 	quest.43E390E6CBD85FD7.title: "Spoon"
-	quest.43F12EA7A42327D1.quest_desc: ["a &6&ltilt hammer&r is a wooden beam rocking on posts over a cobblestone anvil, with a cast iron head fixed to its end. it works like the mechanical hammer, behind a crank linkage, but the head cannot be swapped or taken out. it wears like any head." "" "it is made at the crafting table from logs, fence posts, an iron ingot and cobblestone, so it asks for no bronze plate. the same warning applies: it will happily keep hammering finished work."]
+	quest.43F12EA7A42327D1.quest_desc: ["a &6&ltilt hammer&r is a wooden beam rocking on posts over a cobblestone anvil, with a loose cast iron hammer head fixed to its end. it works like the mechanical hammer, behind a crank linkage, but the head cannot be swapped or taken out. it wears like any head." "" "it is made at the crafting table from logs, fence posts, an iron ingot and cobblestone, so it asks for no bronze plate. the same warning applies: it will happily keep hammering finished work."]
 	quest.43F12EA7A42327D1.title: "A Hammer on a Seesaw"
 	quest.44057A14D1D520E9.quest_desc: ["chlorine plus lye gives hypochlorite bleach. dip dyed wool, concrete powder or a banner in it, and watch the colour give up." "" "&c&owarning: chlorine is toxic.&r the bleach is the polite half of the family."]
 	quest.44057A14D1D520E9.title: "Bleach It White"
@@ -616,7 +616,7 @@
 	quest.46C278743EDC5F3D.title: "Bracer"
 	quest.46E77CCA4D946039.quest_desc: ["the gap is not empty. asteroids of tuff hold iron, pentlandite, sperrylite, osmiridium and the odd rare beryl, and rare derelict iron wrecks drift by with a chest still aboard. a craft that overshoots every destination does not coast on for ever: far out the gap drags at it until it drifts to rest, intact, and another craft can fly out and recover it. look around you."]
 	quest.46E77CCA4D946039.title: "Salvage"
-	quest.4738E0EFDF12225E.quest_desc: ["a hammer from cobblestone and sticks. hold it in one hand and a workpiece in the other, and hold right-click to swing. &c&oa piece clamped in tongs in the other hand works too, and the hand burns only if the piece is hotter than the tongs can take.&r" "" "a blow weaker than a metal's hardness does nothing, and swinging past a plate turns it to foil, then scrap. enthusiasm is not a plan."]
+	quest.4738E0EFDF12225E.quest_desc: ["a hammer from cobblestone and sticks. hold it in one hand and a workpiece in the other, and hold right-click to swing. it works only metals that need no heat: copper, bronze and lead. iron, wrought iron and steel are shaped at the smithing table instead." "" "a blow weaker than a metal's hardness does nothing, and swinging past a plate turns it to foil, then scrap. enthusiasm is not a plan."]
 	quest.4738E0EFDF12225E.title: "A Hand Hammer"
 	quest.477D24A280AEDBAB.quest_desc: ["&d&o&nexperience treatise i&r: orbs and &6&lvessels&r opens the &6&lcrystal holder&r. containers come in vial, flask and carboy sizes, which is cosmopolitan for jars."]
 	quest.477D24A280AEDBAB.title: "Vessels"
@@ -682,7 +682,7 @@
 	quest.50CCAA2AA559EC7C.title: "Pour"
 	quest.50CDE297CFB5626D.quest_desc: ["a board of sixteen job slots that a fleet of robots shares over radio. robots with a radio part in range can claim a slot, finish it or post a job, and a claim lapses if the robot goes quiet. it only hears as many robots as its power allows. needs &d&o&nrobotics treatise ii&r: robots." "" "a crowded fleet also steps more slowly. a very small office, with a very small queue."]
 	quest.50CDE297CFB5626D.title: "Robot Job Board"
-	quest.510FCCAD21CD2D98.quest_desc: ["each of the three worlds has its own sky. the acid-cloud world has no stars, only sulfur haze, cloud decks and lightning. the frozen moon is black even at noon, with the Overworld hanging fixed overhead as a turning cube that goes through phases. the crystal world has a sun halo, sundogs, meteor showers and aurora, and the Overworld shows as an evening or morning star." "" "nothing to do here but look up."]
+	quest.510FCCAD21CD2D98.quest_desc: ["each of the three worlds has its own sky. the acid-cloud world has no stars, only grey overcast, thick fog, clouds and lightning. the frozen moon is black even at noon, with the Overworld hanging fixed overhead as a turning cube that goes through phases. the crystal world's teal sky has a sun halo, sundogs, meteor showers and aurora, and the Overworld shows as an evening or morning star." "" "nothing to do here but look up."]
 	quest.510FCCAD21CD2D98.title: "Other Skies"
 	quest.5131B0901ECB69D3.quest_desc: ["what the nether gives is not yet usable. melt it down and cast it. raw debris is a rough draft."]
 	quest.5131B0901ECB69D3.title: "Debris, Refined"
@@ -755,7 +755,7 @@
 	quest.5DAA24750E10BDF3.title: "Crack It"
 	quest.5DAE8F639F0F0E30.quest_desc: ["&6&laerospace treatise i: propellers&r. opens propellers. the humble start of leaving the ground on purpose." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp, find it in chests, or buy it from a villager at a high trade level."]
 	quest.5DAE8F639F0F0E30.title: "Aerospace Treatise I"
-	quest.5E1C8B0A762D4685.quest_desc: ["cast a &6&ltechnique&r from any skill tree. slot it, then fire it with its cast key or the radial. casts cost stamina and rearm on a timer, a landed blow, a stagger or a parry. not free, but cheaper than regret."]
+	quest.5E1C8B0A762D4685.quest_desc: ["cast a &6&ltechnique&r from any skill tree. slot it, then fire it with its cast key or the radial. casts cost stamina and rearm on a timer, a landed blow, a stagger or a parry. not free, but cheaper than regret." "" "the stamina bar starts at 100 and grows as you spend it, on casts and kicks alike, up to 250. the growth is permanent, death included. each point takes a little more spending than the last."]
 	quest.5E1C8B0A762D4685.title: "Technique"
 	quest.5E42A189D61F4A55.quest_desc: ["cooking is hand work too. find a table to prepare things on." "" "the &6&lprep table&r takes a hand knife where a forging bench takes a hammer, and it is where containers and dishes are made. it is a forge for people who like lunch."]
 	quest.5E42A189D61F4A55.title: "Prep Work"
@@ -911,12 +911,14 @@
 	quest.70B03227BAC523B7.title: "Vehicles and Flight"
 	quest.70D479159B7F9337.quest_desc: ["an engine on a stand goes nowhere. sit on something that does." "" "the seat drives nothing alone. it needs a controller to carry what you do to the machine, since a chair has opinions but no influence."]
 	quest.70D479159B7F9337.title: "Driver's Seat"
+	quest.711C02F0A1FDFFCB.quest_desc: ["two of the worlds do not stay flat. on the acid-cloud world, eroded pinnacles of bleached rock stand with rust-stained caps. on the crystal world, pointed spires of mint and rose crystal glow faintly, with clusters growing on and around them." "" "all of it comes away with a pickaxe and drops itself. so far it is only good for looking at and building with."]
+	quest.711C02F0A1FDFFCB.title: "Standing Stone"
 	quest.71BA803B623A9AA9.quest_desc: ["a &6&lfusion chamber&r holds a plasma loop. hydrogen goes in and helium comes out of the same port. &c&oa heat source above ignition beside it, such as a star burner, lights it while its magnet field is powered from an extra high voltage line.&r lit, it heats the block it faces and leaves no waste but helium. needs the nuclear school at the engineering table." "" "warning: notice what the magnets are doing before the plasma is lit. &c&olosing the field while lit wears the wall until it bursts.&r"]
 	quest.71BA803B623A9AA9.title: "A Held Star"
 	quest.71C236855B06CB65.quest_desc: ["open the anchor tree and learn a node. wider window is the root: it lengthens your parry window. later nodes need their prerequisites first, so no skipping to the fun part."]
 	quest.71C236855B06CB65.quest_subtitle: "Learn your first node."
 	quest.71C236855B06CB65.title: "Anchor: First Node"
-	quest.71F23EC0CC6438C8.quest_desc: ["beat the slag out of a hot bloom at an anvil: light and heavy blows, turn it, and finish. heavy blows split the piece, and each reheat loses iron as scale. a hearth keeps it warm. it is a lot of hitting with a lot of rules."]
+	quest.71F23EC0CC6438C8.quest_desc: ["beat the slag out of a hot bloom at an anvil or smithing table: light and heavy blows, turn it, and finish. heavy blows split the piece, and each reheat loses iron as scale. a hearth keeps it warm. it is a lot of hitting with a lot of rules."]
 	quest.71F23EC0CC6438C8.title: "Wrought Iron"
 	quest.7214DAC1E7B2AD0B.quest_desc: ["a spring or steam &6&llauncher&r throws shells and rockets. the fuse decides when they go off: a wick, a striker, impact or proximity. needs &d&o&nweapons treatise ii&r: firearms." "" "&c&oexplosives hurt whoever stands next to them.&r that includes you, and you were standing next to you."]
 	quest.7214DAC1E7B2AD0B.title: "Launcher"
@@ -967,7 +969,7 @@
 	quest.77CDEAF642129AE8.title: "Electrical Treatise III"
 	quest.77DDFED06211ECE2.quest_desc: ["dissolve salt in water in the reactor, then split the brine in the electrolyser. &c&onotice what comes out: hydrogen, toxic chlorine, and lye that stays in the cell.&r one pot, three outcomes, only one of them friendly. water a pump draws from an ocean or beach pool already carries salt, does not mix with fresh water in a tank, and a vessel boiling it leaves salt behind."]
 	quest.77DDFED06211ECE2.title: "Brine and Lye"
-	quest.78418E720DEDA4BB.quest_desc: ["two bronze plates over four planks. it shapes metal parts with a hammer in the hammer slot. iron and steel must arrive hot; copper and bronze are worked cold."]
+	quest.78418E720DEDA4BB.quest_desc: ["two bronze plates over four planks. it shapes metal parts with a hammer in the hammer slot, and hammers stock out too: ingot to plate, nugget to rivet. work happens in a session: set the piece's orientation and clamp, then pull once when a hot metal's glow is in its window, then strike with charged blows (hold, release, aim for the sweet spot on the gauge). or press Auto for a quick, sloppy job. a steadier hand lands nearer the aimed dimensions. iron and steel must arrive hot; copper and bronze are worked cold. a hammer too light for the metal will not move it, so the hardest metals want a mechanical hammer beside the bench. a swage block in the die slot beside the hammer turns hammering an ingot into swaging a rod, by hand. the die must be at least as hard as the stock and wears a little each session. swage blocks are cast in a casting basin from molten metal with a swage block mold."]
 	quest.78418E720DEDA4BB.title: "Smithing Table"
 	quest.7879AC3D4378E015.quest_desc: ["the &6&lsurvey meter&r reads whether you stand over an oil basin, which beats digging holes at random. a &6&lcopper bucket&r will scoop weathered crude from a tar seep: a small taste, never the basin drawn down."]
 	quest.7879AC3D4378E015.title: "Read the Ground"
@@ -975,7 +977,7 @@
 	quest.788E1A7BF5A5DCE5.title: "Scram Trip"
 	quest.78DDBFB84F6C8568.quest_desc: ["each essentia crystal is a brewing stand ingredient too. on the alchemy map it walks toward the node of its own effect."]
 	quest.78DDBFB84F6C8568.title: "Crystals in the Pot (Thaumaturge)"
-	quest.793388EC7C1F0A58.quest_desc: ["the frozen moon has &6&lnitrogen ice&r in its ground. warm it to about minus &b205 tu&r and it melts into nitrogen. the crystal world is rich in amethyst geodes." "" "each of the three worlds has its own ground: regolith on the moon, sulfur crust on the acid-cloud world, crystal rock on the crystal world." "" "on the acid-cloud world the rain eats exposed hull blocks of metals that do not resist it, such as steel, iron and tin, over minutes. stainless steel, titanium and the noble metals shrug it off. a hull is only as good as its cheapest block." "" "on the crystal world the geodes ring, and the ringing cracks brittle blocks on a craft, glass and thin crystal first, now and then. tougher parts are left alone. the damage is a lost block, so it is easy to see and patch."]
+	quest.793388EC7C1F0A58.quest_desc: ["the frozen moon has &6&lnitrogen ice&r in its ground. warm it to about minus &b205 tu&r and it melts into nitrogen. the crystal world is rich in amethyst geodes." "" "each of the three worlds has its own ground: regolith on the moon, pale bleached rock patched with rust-stained rock on the acid-cloud world, teal crystal rock on the crystal world." "" "on the acid-cloud world the rain eats exposed hull blocks of metals that do not resist it, such as steel, iron and tin, over minutes. stainless steel, titanium and the noble metals shrug it off. a hull is only as good as its cheapest block." "" "on the crystal world the geodes ring, and the ringing cracks brittle blocks on a craft, glass and thin crystal first, now and then. tougher parts are left alone. the damage is a lost block, so it is easy to see and patch."]
 	quest.793388EC7C1F0A58.title: "Planet Prizes"
 	quest.79419957CE54EF03.quest_desc: ["&c&ochemical treatise iii: explosives.&r opens the demolition charge. it is the short chapter, and the loudest one." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with chemical ii held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.79419957CE54EF03.title: "Chemical Treatise III"
