@@ -144,6 +144,8 @@
 	quest.09C0803D357EC170.title: "Laminated Bread"
 	quest.09CFDA00A8BCFDE1.quest_desc: ["a brick pan on top of a fire. &c&onotice how close to the flame it settles, and that a hot pan burns a bare hand.&r cosy, but rude to touch."]
 	quest.09CFDA00A8BCFDE1.title: "Hearth"
+	quest.09DBA5FB699AC93F.quest_desc: ["a head's shape decides what it does besides hit. a curved blade bites harder drawn sideways past a target, a tapered one springs round a guard, a leaf blade has a sweet spot just inside its reach, and a utility blade cuts you free of ropes and webs." "" "a bearded axe catches a wall in mid-air, a war pick can be driven into one and left as a step, and a prospector's pick has ping!. among boots, rowelled spurs make kicks draw blood and mounts hurry, clink loudly and snag on ladders. a revolver's gun option key turns the cylinder one round on." "" "the mace, war hammer, butcher and bardiche shapes want &d&o&nweapons treatise i&r. plain heads and spears ask nobody's permission."]
+	quest.09DBA5FB699AC93F.title: "Shapes with Habits"
 	quest.0A24D5E0742A3FC6.quest_desc: ["a &6&ldata connector&r links a sensor or node to a controller. right-click the node, then the controller. long links need fine wire along the way, because distance is never free." "" "notice that a superconducting line goes dark if too many links crowd one end, and that the cold of a dimension raises that limit: about two and a half times on the frozen moon."]
 	quest.0A24D5E0742A3FC6.title: "Link It Up"
 	quest.0A335D31CFDA6F10.quest_desc: ["a &6&lmembrane sensor&r is a film of phantom membrane in a block. link it to a controller and it reads how sleepless the most tired player nearby is, rising to full at about an hour without sleep, plus whether anyone is in reach at all. it needs no power and only measures. &c&otwo more channels read the strongest loose toxic gas cloud nearby, and what kind it is: half for a cloud that hangs, full for a heavy one that has settled.&r"]
@@ -172,7 +174,7 @@
 	quest.0D44C57A49029473.title: "Iron Needs Air"
 	quest.0DE376A751A13FE2.quest_desc: ["shelves are not stasis. hot cargo cools toward room temperature and food rots, and an item is brought up to date when it is retrieved or when the stock is read about every ten seconds. set something hot on a shelf and look again later."]
 	quest.0DE376A751A13FE2.title: "Goods Over Time"
-	quest.0E6662C6387F4D51.quest_desc: ["a pickaxe whose head is shaped as the prospector variant. it still digs like a pickaxe. right click a block: glints in each borne metal's colour, gray dust if there is none. right click in the air pings ore. a finer point gives more glints and wears faster, because everything good is fragile."]
+	quest.0E6662C6387F4D51.quest_desc: ["a pickaxe whose head is shaped as the prospector variant. it still digs like a pickaxe. right click a block: glints in each borne metal's colour, gray dust if there is none. right click in the open for ping!: ore shows through the stone, along with hidden water, lava and hollows. a finer point gives more glints and wears faster, because everything good is fragile."]
 	quest.0E6662C6387F4D51.title: "Prospector's Pick"
 	quest.0E77DA85BBAA3E74.quest_desc: ["open the chaos tree and learn a node. rend is the root. later nodes need their prerequisites first; even chaos has paperwork."]
 	quest.0E77DA85BBAA3E74.quest_subtitle: "Learn your first node."
@@ -232,13 +234,15 @@
 	quest.16098BC652BF74CF.title: "Sealed Liner"
 	quest.161AD7FF69F10E64.quest_desc: ["link the dock with a data connector to a controller. a sensor card on channels 1 to 4 reads the count of the goods in that watch slot, and an actuator pulse on the same channel queues one stack of it. channel 0 holds retrievals off while storing carries on." "" "holding a channel on asks once. it has to turn off and on again to ask again. a stock level that orders its own restock: that is a thermostat for your pantry."]
 	quest.161AD7FF69F10E64.title: "The Dock Is a Node"
-	quest.1653174F196CF993.quest_desc: ["open the veil tree and learn a node. shadow step is the root. later nodes need their prerequisites first; nobody sneaks past those."]
+	quest.1653174F196CF993.quest_desc: ["open the veil tree and learn a node. backstab is the root: a quiet weapon hits far harder on what has not noticed you or has its back turned. later nodes need their prerequisites first; nobody sneaks past those."]
 	quest.1653174F196CF993.quest_subtitle: "Learn your first node."
 	quest.1653174F196CF993.title: "Veil: First Node"
 	quest.165775E24D7C3853.quest_desc: ["heat a pan and watch it. food does not wait for you, and it has never once been polite about it." "" "set a &6&lskillet&r on a lit fire, lay food in, and lift it off with tongs. food added by other mods works too, if it is a fruit, vegetable, raw meat or grain by its common tags. &c&oa bare hand on a hot pan burns, which you may remember from earlier.&r"]
 	quest.165775E24D7C3853.title: "Sear"
 	quest.168AA6C711A09A5B.quest_desc: ["&c&ocarbon comes in a form that marks paper and does not burn in a fire you can build.&r it is the one thing here that does not mind the heat."]
 	quest.168AA6C711A09A5B.title: "Soft Carbon"
+	quest.16A390A41D787428.quest_desc: ["several skills ask for a feature in hand, not an item name. passing cut wants a blade, bash a shield, fan a revolver, and yank guard a hooked edge such as a bearded axe, a war pick or a barbed point." "" "others reward a habit: follow-through readies the next swing after a kill by hand, return fire sends arrows back from a weapon or shield parry, and running start gets a faster start in rowelled spurs. the screen tells you what is missing. it does not lend it."]
+	quest.16A390A41D787428.title: "Tricks Need Tools"
 	quest.16B971BDEB1EA601.quest_desc: ["use a technique from the anchor tree. stand your ground, and ideally keep standing on it."]
 	quest.16B971BDEB1EA601.title: "Hold the Line"
 	quest.16F50C5464E88E5B.quest_desc: ["touch a live conductor, and walk away from it. preferably upright." "" "&c&oa powered cable shocks anyone who grabs it bare.&r insulation and rated gloves are what stand between you and the current, so consider them friends."]
@@ -310,7 +314,7 @@
 	quest.1D14816FE224CAFE.title: "Liquid Teleportant"
 	quest.1D2380ED4BAE83CD.quest_desc: ["a &6&lreflow oven&r solders several boards at once, which your wrists will appreciate. set on a firebox, it takes up to four. it needs &d&o&nmaterials treatise i&r and &d&o&nelectrical treatise iii&r."]
 	quest.1D2380ED4BAE83CD.title: "Reflow Oven"
-	quest.1DACE8815CC35CD7.quest_desc: ["&6&lweapons treatise i: blades and heads&r. opens maul, spear and cleaver, plus the knuckleblaster and whiplash. the names alone should tell you how this ends for somebody." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp, find it in chests, or buy it from a villager at a high trade level. weaponsmiths sell all three weapons volumes."]
+	quest.1DACE8815CC35CD7.quest_desc: ["&6&lweapons treatise i: blades and heads&r. opens the mace, war hammer, butcher and bardiche head shapes, plus the knuckleblaster and whiplash. the names alone should tell you how this ends for somebody." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp, find it in chests, or buy it from a villager at a high trade level. weaponsmiths sell all three weapons volumes."]
 	quest.1DACE8815CC35CD7.title: "Weapons Treatise I"
 	quest.1E03BBE1633DD3C6.quest_desc: ["an unfitted bay holds one kind of stack up to a mass limit, scaled by the rack's strength. pile heavy things on one and see the limit before the shelf does." "" "one trip carries up to 256 Mu and each level climbed counts as two blocks of travel, so near bays and a fast shaft are quicker."]
 	quest.1E03BBE1633DD3C6.title: "Plain Bays"
@@ -391,7 +395,7 @@
 	quest.2984609CA157C059.title: "Store the Charge"
 	quest.29F505259DD46349.quest_desc: ["some food wants hours and more than one ingredient. patience, as a recipe." "" "a &6&lstockpot&r cooks a batch as one mixture, including modded fruit, vegetables, meat and grain. while there is water it stays at boiling; boil it dry and it climbs fast. so top it up, or watch it become a problem."]
 	quest.29F505259DD46349.title: "Slow Simmer"
-	quest.2A33FE8D79515479.quest_desc: ["there is no iron sword, only a blade of one metal on a grip of another. shape a head at the smithing table, a handle at the woodworking table (or a stone head at the stonecutter), add a binding, and put them together in the crafting grid." "" "a handle or stone head is made in a session, not one click. with an axe in the woodworking table's slot, aim at the ghost cut line, hold to charge and let go to swing: more charge shakes the landing marker more, and too light a swing does not cut through. with a saw (at the woodworking table, or the stonecutter's saw), hold and draw the piece through the blade steadily along the guide. set the piece's orientation first if you like, or press Auto for a quick, sloppy job. a better session keeps the part nearer the aimed dimensions. plain planks, slabs and vanilla stonecutting stay one click." "" "pick the pieces for what they are made of: hardness, mass and balance decide what the tool does. yes, there is homework."]
+	quest.2A33FE8D79515479.quest_desc: ["there is no iron sword, only a blade of one metal on a grip of another. shape a head at the smithing table, a handle at the woodworking table (or a stone head at the stonecutter), add a binding, and put them together in the crafting grid." "" "names follow measurements. one blade is a knife, a sword, a spear or a glaive according to its length and the haft under it, and one hammer head is a small bench tool, a fighting maul or a machine's striker according to size and handle." "" "a handle or stone head is made in a session, not one click. with an axe in the woodworking table's slot, aim at the ghost cut line, hold to charge and let go to swing: more charge shakes the landing marker more, and too light a swing does not cut through. with a saw (at the woodworking table, or the stonecutter's saw), hold and draw the piece through the blade steadily along the guide. set the piece's orientation first if you like, or press Auto for a quick, sloppy job. a better session keeps the part nearer the aimed dimensions. plain planks, slabs and vanilla stonecutting stay one click." "" "pick the pieces for what they are made of: hardness, mass and balance decide what the tool does. yes, there is homework."]
 	quest.2A33FE8D79515479.title: "A Head on a Handle"
 	quest.2A506440198D8ACC.quest_desc: ["a &6&llaser&r seats a crystal that lases, such as ruby or emerald, and wants an mv line. &c&oswitched on, by a controller switch card or redstone, it fires a beam that cuts blocks by hardness and burns whatever lives in it.&r switched off, it only measures the distance ahead." "" "a firing laser also marks made parts lying in its beam, stamping their axes exact." "" "notice that the crystal heats while it fires and cracks if you push it, so hard cuts are done in pulses. made at the engineering table, and it needs &d&o&nelectrical treatise iv&r: lasers."]
 	quest.2A506440198D8ACC.title: "Light, Pumped"
@@ -462,10 +466,13 @@
 	quest.3252873A0727ED8B.title: "Reader Heads"
 	quest.32BFCABBAAABE490.quest_desc: ["use a technique from the chaos tree. leave them with what you did, plus a little something to talk about."]
 	quest.32BFCABBAAABE490.title: "Leave a Mark"
-	quest.334FD6300216DB92.quest_desc: ["a &6&lshield&r is six faces and a rim. a small face makes a buckler that parries; a large rectangular one makes a tower shield; a kite-shaped face turns arrows and bolts back. these are builds, not separate items, so the shield shop is you."]
+	quest.334FD6300216DB92.quest_desc: ["a &6&lshield&r is six faces and a rim. a small face makes a buckler that parries. a large one guards every angle once raised, but slows you and wears faster. these are builds, not separate items, so the shield shop is you." "" "shape matters too. arrows meeting a raised kite face at a slant skid off and fly on, into whatever is that way. a tall rectangular one can be stood on the ground as cover: sneak and use it, then use it again to take it back."]
 	quest.334FD6300216DB92.title: "Guard Up"
 	quest.33A0B7C4227EE7B4.quest_desc: ["set against a crucible side; open ones double the heat loss. needs &d&o&nmechanical treatise i&r. think of it as a window you can leave open on purpose."]
 	quest.33A0B7C4227EE7B4.title: "Damper"
+	quest.33A533D3F950D4C1.quest_desc: ["hold b for the stance wheel. one ring picks the grip: auto, one hand, two hands or bare fists. the other picks the strike: auto, swing or stab." "" "auto lets the weapon answer. a grip that cannot carry the weapon swings slower, parries worse and costs stamina each blow, and two hands leave the off hand idle. the wheel permits many things. it endorses few."]
+	quest.33A533D3F950D4C1.quest_subtitle: "Hold B and choose how to hold it."
+	quest.33A533D3F950D4C1.title: "Take a Stance"
 	quest.34A85830D4EACFE3.quest_desc: ["a card that remembers a dish. leave one in the prep table's card slot and the fan narrows to foods of its kinds, and the dish type is chosen for you. write one from a finished dish with the button on the blueprint tab, using paper, a knife and the dish. cards also turn up in village house chests in the local cuisine. it narrows the choice, and locks nothing."]
 	quest.34A85830D4EACFE3.title: "Recipe Card"
 	quest.34CCDE9AF11F7811.quest_desc: ["a pallet bay stacks things, and stacking forgets. a cabinet holds up to 16 single pieces of any item and each keeps its own wear and charge. a worn tool goes in worn and comes out worn."]
@@ -533,7 +540,7 @@
 	quest.3CC9EF1F0629AD09.title: "Grapple Winch"
 	quest.3D1A0ED62BBA014F.quest_desc: ["a &6&lpowered bellows&r is one way to push air into a vessel. fit a &6&lpressure gauge&r so you can read what you are doing instead of guessing. guessing is how the last vessel got its dramatic exit."]
 	quest.3D1A0ED62BBA014F.title: "Something to Squeeze With"
-	quest.3D753DCD6565FF5B.quest_desc: ["a modular tool: shape the blade hot, then fit a handle. the blade's material sets how long it lasts, and its length, width and thickness shape how it cuts: thin bites more, thick resists chipping. at the prep table a soft blade drags and skids where a hard one slices clean. a standard blade can also be forged by rhythm at the anvil into a skinning, utility, tanto or bowie blade, each with a trait of its own. the sharper end is the important end."]
+	quest.3D753DCD6565FF5B.quest_desc: ["a modular tool: shape a short blade hot, then fit a short handle. a longer one stops being a knife. the blade's material sets how long it lasts, and its length, width and thickness shape how it cuts: thin bites more, thick resists chipping. at the prep table a soft blade drags and skids where a hard one slices clean. a standard blade can also be forged by rhythm at the anvil into a skinning, utility, tanto or bowie blade, each with a trait of its own. the sharper end is the important end."]
 	quest.3D753DCD6565FF5B.title: "Hand Knife"
 	quest.3DAF30BF7984C37D.quest_desc: ["a &6&lcatalyst tap&r draws experience from a sculk catalyst. needs &d&o&nexperience treatise ii&r. you are, politely, milking a sculk catalyst."]
 	quest.3DAF30BF7984C37D.title: "Catalyst Tap"
@@ -574,6 +581,8 @@
 	quest.41CB250A07BD36AF.title: "A Timer"
 	quest.42077C44CFE51F02.quest_desc: ["stack a &6&lreboiler&r, heated from below, with at least one &6&lcolumn tray&r. crude splits by boiling point into naphtha, kerosene and diesel." "" "warning: an open hot vessel past the flash point makes a flash fire. close the lid, or enjoy the eyebrow situation."]
 	quest.42077C44CFE51F02.title: "Distillation"
+	quest.421F33D73E72DEFD.quest_desc: ["every hammer head staggers by the weight of its blow. fall onto something to smash it, or swing fully charged at the top of a block while standing to slam a ring of shove out of the ground." "" "smash and slam grow with the head's mass and cost stamina to match. short of it, the blow lands plain, and a light head makes no ring at all. a small striking face goes through armor instead. big and small, each with its own way of being rude."]
+	quest.421F33D73E72DEFD.title: "Hammer Time"
 	quest.42AC0F1CD6F05B2A.quest_desc: ["a derrick bores down to the basin. the &6&lderrick base&r comes from &d&o&nmechanical treatise ii&r: transmission. choke the &6&lwellhead&r as you like, but note that drawing too hard cones the basin. the ground has feelings about being sucked dry."]
 	quest.42AC0F1CD6F05B2A.title: "Real Extraction"
 	quest.42AFB04516F010FE.quest_desc: ["a &6&lgrapple&r and a winch put a line where you want it. a very pointy way of saying hello to a wall."]
@@ -688,7 +697,7 @@
 	quest.5131B0901ECB69D3.title: "Debris, Refined"
 	quest.5167E7B516876AA7.quest_desc: ["an &6&loscilloscope&r draws a waveform on a &6&lphosphor screen&r, and it is surprisingly pretty. make the screen by sealing glass on a firebox. reheating or a splash of water shatters it."]
 	quest.5167E7B516876AA7.title: "See the Signal"
-	quest.51AD8B554C0306F4.quest_desc: ["with the Aether installed, its famous swords can be reworked. a found holy, flaming or lightning sword turns into a modular sword with a blade of its own kind, and a candy cane blade needs only sugar in the crafting grid. the others are drawn at the engineering table, with hammer and file." "" "a relic blade is a part in its own right. it is craftable and it never melts down. its zanite, ambrosium and gravitite cousins are ordinary materials, though gravitite floats over an electromagnet. whether that is useful is between you and the magnet. a digging head made of any of them is not slowed on the Aether's own blocks."]
+	quest.51AD8B554C0306F4.quest_desc: ["with the Aether installed, its famous swords can be reworked. a found holy, flaming or lightning sword turns into a modular blade of its own kind, and a candy cane blade needs only sugar in the crafting grid. the others are drawn at the engineering table, with hammer and file." "" "a relic blade is a part in its own right. it is craftable and it never melts down. its zanite, ambrosium and gravitite cousins are ordinary materials, though gravitite floats over an electromagnet. whether that is useful is between you and the magnet. a digging head made of any of them is not slowed on the Aether's own blocks."]
 	quest.51AD8B554C0306F4.title: "Relics, Reforged"
 	quest.51D26155DF410D5C.quest_desc: ["a &6&lrectifier&r lets current go one way and sits touching a battery. it needs a crystal detector to be of any use; see the control chapter. a bouncer for electrons."]
 	quest.51D26155DF410D5C.title: "One-Way Street"
@@ -824,6 +833,8 @@
 	quest.66EF47A785FCFF05.title: "Handy"
 	quest.6714029728CEF6F8.quest_desc: ["wheat and water, worked by hand. raw &6&ldough&r is barely food: bake it into a &6&lloaf&r, or knead it at the prep table and see how it turns out. a bit of a gamble, as bread goes."]
 	quest.6714029728CEF6F8.title: "Dough"
+	quest.673B62C4F9E7D1DB.quest_desc: ["a pointed build has a figure for how well it stabs and another for how well it swings: a narrow point on a long haft likes to thrust, a long edge with its weight out front likes to cut." "" "force the one it is bad at and the blow lands weaker. auto never makes that mistake, which is more than can be said for the rest of us."]
+	quest.673B62C4F9E7D1DB.title: "Swing or Stab"
 	quest.674423AE8376FA62.quest_desc: ["hold something glowing, and pay nothing for it. smugness optional." "" "tongs, insulation or a glove rated for the heat. notice which of them you reached for."]
 	quest.674423AE8376FA62.title: "Cool Hand"
 	quest.674CA97ADA4E3234.quest_desc: ["get hit while wearing armor you built, and take less for it. armor is made from plate, and the plate is the piece. being hit on purpose is optional but educational."]
@@ -868,6 +879,9 @@
 	quest.6B9D7BEDF4F83E9D.title: "A Bolt in the Dark"
 	quest.6BB9FDABE2C0C8EB.quest_desc: ["&d&o&nelectrical treatise i&r covers batteries, cells and static machines. a &d&o&ntreatise&r is kept, never consumed, so you can stop hoarding it nervously."]
 	quest.6BB9FDABE2C0C8EB.title: "Treatise: Cells and Static Charge"
+	quest.6BD15CDF09A544E1.quest_desc: ["kick is a technique from the onslaught tree, and some gear grants it. the foot itself does little. a body it sends into a wall or another creature takes the damage there, by its speed and mass. kick a wall, or something much heavier than you, and you are the one who moves." "" "your boot matters: a heavy one hits harder and a hard one bites. &c&oanything harder than the boot hurts your foot, and hard targets wear the boot.&r wool, dirt and other soft blocks do not mind. iron golems are not soft."]
+	quest.6BD15CDF09A544E1.quest_subtitle: "Slot the kick and see what it hits."
+	quest.6BD15CDF09A544E1.title: "Put the Boot In"
 	quest.6BEA8E2C245BD75A.quest_desc: ["&6&lrobotics treatise i: suit modules&r. opens suit modules and the armor fittings of the exosuit. dressing up, but with engineering." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with mechanical i and electrical ii held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.6BEA8E2C245BD75A.title: "Robotics Treatise I"
 	quest.6C59433EECF6DB4E.quest_desc: ["four xp containers seated as one node on the run, standing at their common level. a fuller vial gives to an emptier one. attuned machines draw their upkeep from the bank, and from a holder or wire touching them, rather than from whoever is nearby; below a minimum run level an attunement just goes quiet, and nothing is lost."]
@@ -931,6 +945,9 @@
 	quest.729290842F82D66C.title: "The Scarce Input"
 	quest.72A02123C4D22D57.quest_desc: ["a &6&lprogrammer&r writes a program onto a blank &6&lpunch card&r. make one, and a card to try it on. yes, you are punching holes into cardboard for science."]
 	quest.72A02123C4D22D57.title: "Punch It In"
+	quest.734B197E28DE5DEF.quest_desc: ["charged kick sits under quake leap in the brute tree. start it on the ground, hold the cast to draw the leg back and release to kick. a full draw takes a second and a half and doubles the work and damage, as well as what comes back at you." "" "winding costs stamina for as long as you hold, slows you to a shuffle, and a stagger spoils it. patience, but expensive."]
+	quest.734B197E28DE5DEF.quest_subtitle: "Hold the charged kick, then let go."
+	quest.734B197E28DE5DEF.title: "Wind Up"
 	quest.73CA41E8EF3BB000.quest_desc: ["feedback has no list of guns. a gun is a receiver, barrel, action, trigger group and grip, with optional stock, sights and fittings, assembled at the engineering table holding &d&o&nweapons treatise ii&r: firearms. it is a lot of parts, and every one of them has opinions." "" "machine tools make better parts: a drill press for barrels, a lathe for grips, a grinding wheel for slides. the tool has to be harder than the metal."]
 	quest.73CA41E8EF3BB000.title: "A Real Gun"
 	quest.741BB3D272806B1D.quest_desc: ["take back goods a raider carried off." "" "raiders head for stocked counters and drop the goods where they die. guard your shelves, they have already clocked them."]
@@ -1002,8 +1019,8 @@
 	quest.7B3B6E5D6ECA8432.title: "Black Gold"
 	quest.7B40851AEADBF414.quest_desc: ["exhaust steam vents to the air and is lost, which is a bit sad. a &6&lcondenser&r turns it back into water so a pump can feed the boiler again." "" "it only works below boiling, so the heat has to go somewhere. think about how you cool it, because the condenser certainly is."]
 	quest.7B40851AEADBF414.title: "Close the Loop"
-	quest.7B4C23CED4A90337.quest_desc: ["a spear sweeps a long, thin box in front of you instead of a single point, which is geometry nobody asked for and everybody benefits from. hold the use key while you land a hit and notice how it differs from just swinging."]
-	quest.7B4C23CED4A90337.quest_subtitle: "Land a hit with a spear while the use key is held."
+	quest.7B4C23CED4A90337.quest_desc: ["anything with a point can charge, not only a spear, unless a guard or a spring has claimed the use key. hold use while standing and run at something: it is struck if the two of you close fast enough with it a few blocks ahead, and harder the faster you meet. standing still with a pointed stick achieves exactly that." "" "sneak and hold use instead, and a well-balanced or sprung point winds up to be thrown. a long weapon is also clumsy point blank, so mind the gap."]
+	quest.7B4C23CED4A90337.quest_subtitle: "Run a point into something with the use key held."
 	quest.7B4C23CED4A90337.title: "Point Taken"
 	quest.7B5346F28EFB8F55.quest_desc: ["soul oil seeps in the nether, or can be retorted from soul sand in the reactor. &c&oit burns hot and brings its own oxygen, so it does not need your permission to burn.&r"]
 	quest.7B5346F28EFB8F55.title: "Soul Cooking"

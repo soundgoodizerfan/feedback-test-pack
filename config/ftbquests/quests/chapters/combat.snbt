@@ -23,7 +23,7 @@
 			}
 			]
 			x: 0.0d
-			y: 4.6d
+			y: 8.0d
 		}
 		{
 			dependencies: ["010794AFC2A4C4CE"]
@@ -40,7 +40,49 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 9.2d
+		}
+		{
+			dependencies: ["010794AFC2A4C4CE"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "33A533D3F950D4C1"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "20683CA0377F2EC3"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 13.8d
+		}
+		{
+			dependencies: ["33A533D3F950D4C1"]
+			icon: { id: "feedback:blade" }
+			id: "673B62C4F9E7D1DB"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "4BB1461D6D42D974"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 13.8d
+		}
+		{
+			dependencies: ["010794AFC2A4C4CE"]
+			icon: { id: "feedback:hammer_head" }
+			id: "421F33D73E72DEFD"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "7D59975DB3695CBF"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 6.9d
 		}
 		{
 			dependencies: ["010794AFC2A4C4CE" "4A10E1BFC1F0C7BC"]
@@ -57,7 +99,7 @@
 			}
 			]
 			x: 1.5d
-			y: 9.2d
+			y: 3.4d
 		}
 		{
 			dependencies: ["22970A18DAEFCA2E"]
@@ -74,7 +116,7 @@
 			}
 			]
 			x: 3.0d
-			y: 10.3d
+			y: 2.3d
 		}
 		{
 			dependencies: ["22970A18DAEFCA2E"]
@@ -91,7 +133,7 @@
 			}
 			]
 			x: 3.0d
-			y: 11.5d
+			y: 1.1d
 		}
 		{
 			dependencies: ["22970A18DAEFCA2E"]
@@ -108,7 +150,7 @@
 			}
 			]
 			x: 3.0d
-			y: 12.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["22970A18DAEFCA2E"]
@@ -125,7 +167,7 @@
 			}
 			]
 			x: 3.0d
-			y: 9.2d
+			y: 3.4d
 		}
 		{
 			dependencies: ["0B30ADDA7FE01DA4"]
@@ -142,7 +184,7 @@
 			}
 			]
 			x: 4.5d
-			y: 9.2d
+			y: 3.4d
 		}
 		{
 			dependencies: ["010794AFC2A4C4CE" "4A10E1BFC1F0C7BC"]
@@ -159,7 +201,7 @@
 			}
 			]
 			x: 1.5d
-			y: 0.0d
+			y: 14.9d
 		}
 		{
 			dependencies: ["674CA97ADA4E3234"]
@@ -176,7 +218,7 @@
 			}
 			]
 			x: 3.0d
-			y: 0.0d
+			y: 14.9d
 		}
 		{
 			dependencies: ["010794AFC2A4C4CE" "1959520F5ADC28E4"]
@@ -193,7 +235,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 10.3d
 		}
 		{
 			dependencies: ["010794AFC2A4C4CE" "68C871680B024316"]
@@ -210,7 +252,7 @@
 			}
 			]
 			x: 1.5d
-			y: 6.9d
+			y: 5.8d
 		}
 		{
 			dependencies: ["010794AFC2A4C4CE" "4A10E1BFC1F0C7BC"]
@@ -227,7 +269,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5E1C8B0A762D4685"]
@@ -244,7 +286,7 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 9.2d
 		}
 		{
 			dependencies: ["5E1C8B0A762D4685"]
@@ -261,7 +303,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["5E1C8B0A762D4685"]
@@ -278,7 +320,7 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5E1C8B0A762D4685"]
@@ -295,7 +337,7 @@
 			}
 			]
 			x: 3.0d
-			y: 6.9d
+			y: 10.3d
 		}
 		{
 			dependencies: ["5E1C8B0A762D4685"]
@@ -312,7 +354,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 5.8d
 		}
 		{
 			dependencies: ["5E1C8B0A762D4685"]
@@ -329,7 +371,7 @@
 			}
 			]
 			x: 3.0d
-			y: 8.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["5E1C8B0A762D4685"]
@@ -346,7 +388,35 @@
 			}
 			]
 			x: 3.0d
-			y: 1.1d
+			y: 4.6d
+		}
+		{
+			dependencies: ["5E1C8B0A762D4685"]
+			icon: { id: "minecraft:leather_boots" }
+			id: "6BD15CDF09A544E1"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "5607ABCE2EB0DE8A"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 12.6d
+		}
+		{
+			dependencies: ["723B8B2957D61257"]
+			icon: { id: "minecraft:iron_boots" }
+			id: "734B197E28DE5DEF"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "73222F1B97AC9F77"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 8.0d
 		}
 	]
 }

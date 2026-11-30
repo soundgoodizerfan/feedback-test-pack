@@ -14,7 +14,7 @@ hash = "687b9a88d1b989eac5b059ede32e50af7db43540faabf88fe8c3d7c27ecbe131"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/combat.snbt"
-hash = "d38c7fc956d2b1ad8451decc73afe25af366836d4be269f8dc2bcd7d6b10796f"
+hash = "7a3a5eab3cbe36f0c860bd41c0e443d8453baed7a30fb13176b8d85913cde2c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/control.snbt"
@@ -66,7 +66,7 @@ hash = "6d1edef0a949b554ba88c5dd762e4fd761bde2f649eacdf2bd93029278c6bacc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skills.snbt"
-hash = "3159cd88cd07c5681f63c57ede39e6b14f669e8da5689618fb93c477555890b7"
+hash = "88de36eb9371ec4a26793e94a0ff25f3116affdb44b64272125b14b8eb8f5293"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/survival.snbt"
@@ -86,7 +86,7 @@ hash = "a9757709712a31f212fc13c3575f78caedae821add5ed2a278a01ff142bff092"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
-hash = "1d5069a529b86d62e7292ee6f6f37018e5880820797cd26ff4b4aef7149696d5"
+hash = "66a2d485e6458578d657479e5fee9dfd532fa299b3bed21880bf9489828eb615"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -94,7 +94,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "1721492415bc2590de0853f6181ea42f6d5f619f1a070afa035c7a6b309b72da"
+hash = "d9797b76481ba7e059aaa66c2964b9e9bf2e4d5f6c43b27f0964f65abac19326"
 
 [[files]]
 file = "mods/aether.pw.toml"

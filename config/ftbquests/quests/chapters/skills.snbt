@@ -21,7 +21,23 @@
 			}
 			]
 			x: 0.0d
-			y: 3.4d
+			y: 4.6d
+		}
+		{
+			dependencies: ["68B112D66AEC9F04"]
+			icon: { id: "minecraft:book" }
+			id: "16A390A41D787428"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "574926EE99F59230"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 9.2d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -36,7 +52,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["2C349A27B29FDEF0"]
@@ -51,7 +67,7 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["71C236855B06CB65" "16B971BDEB1EA601"]
@@ -66,7 +82,7 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -81,7 +97,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["2017F0A329638C04"]
@@ -96,7 +112,7 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["35919F58D52D0DEC" "723B8B2957D61257"]
@@ -111,7 +127,7 @@
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -126,7 +142,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["521F4FBCFD71471D"]
@@ -141,7 +157,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["0E77DA85BBAA3E74" "32BFCABBAAABE490"]
@@ -156,7 +172,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -171,7 +187,7 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["62F7CF7ED138776D"]
@@ -186,7 +202,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["2E33F9041D89DCFD" "23D832ECD1F94909"]
@@ -201,7 +217,7 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -216,7 +232,7 @@
 			}
 			]
 			x: 1.5d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["098EE23DA714C964"]
@@ -231,7 +247,7 @@
 			}
 			]
 			x: 3.0d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["0F5BF236A98E59F0" "0311209E1B8B1F72"]
@@ -246,7 +262,7 @@
 			}
 			]
 			x: 4.5d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -261,7 +277,7 @@
 			}
 			]
 			x: 1.5d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["7233379C8E9CF69C"]
@@ -276,7 +292,7 @@
 			}
 			]
 			x: 3.0d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["701182B34E61A2B0" "38A44D8D5FD41DC8"]
@@ -291,7 +307,7 @@
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -306,7 +322,7 @@
 			}
 			]
 			x: 1.5d
-			y: 0.0d
+			y: 1.1d
 		}
 		{
 			dependencies: ["4032F6CA1B16E086"]
@@ -321,7 +337,7 @@
 			}
 			]
 			x: 3.0d
-			y: 0.0d
+			y: 1.1d
 		}
 		{
 			dependencies: ["1653174F196CF993" "62BCFEF2B4988306"]
@@ -336,7 +352,7 @@
 			}
 			]
 			x: 4.5d
-			y: 0.0d
+			y: 1.1d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -353,7 +369,7 @@
 			}
 			]
 			x: 1.5d
-			y: 8.0d
+			y: 0.0d
 		}
 	]
 }

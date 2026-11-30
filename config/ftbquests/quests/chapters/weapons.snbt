@@ -27,7 +27,8 @@
 			dependencies: ["4B40D895308340D8"]
 			icon: { id: "feedback:hafted_tool" }
 			id: "2A33FE8D79515479"
-			shape: "circle"
+			size: 1.50d
+			shape: "octagon"
 			tasks: [
 			{
 				id: "1DD8AA127E229431"
@@ -52,6 +53,20 @@
 			]
 			x: 3.0d
 			y: 6.9d
+		}
+		{
+			dependencies: ["2A33FE8D79515479"]
+			icon: { id: "feedback:blade" }
+			id: "09DBA5FB699AC93F"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "3DDB163B71D96264"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 4.6d
 		}
 		{
 			dependencies: ["2A33FE8D79515479"]
@@ -359,7 +374,7 @@
 		}
 		{
 			dependencies: ["2A33FE8D79515479"]
-			icon: { id: "feedback:sword_blade" }
+			icon: { id: "feedback:blade" }
 			id: "51AD8B554C0306F4"
 			optional: true
 			size: 0.85d
@@ -371,7 +386,7 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 8.0d
 		}
 	]
 }
