@@ -140,6 +140,23 @@
 			y: 4.6d
 		}
 		{
+			dependencies: ["7694E81268F128DA"]
+			icon: { id: "feedback:motor_fitting" }
+			id: "28EC4E0F73C71EB4"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "16A058358FA49F52"
+				item: { count: 1, id: "feedback:motor_fitting" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 4.6d
+		}
+		{
 			dependencies: ["1009C75C5968D50D"]
 			icon: { id: "feedback:cable" }
 			id: "74B63C358E819FA4"
@@ -173,6 +190,23 @@
 			y: 3.4d
 		}
 		{
+			dependencies: ["13B4384940F95F8F"]
+			icon: { id: "feedback:coil_fitting" }
+			id: "6E4FB51AE356753C"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3DB21772AF4B84B3"
+				item: { count: 1, id: "feedback:coil_fitting" }
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 2.3d
+		}
+		{
 			dependencies: ["676B1FCA974B29A3"]
 			icon: { id: "feedback:battery" }
 			id: "2D3F71D5384F4425"
@@ -200,7 +234,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 5.8d
 		}
 		{
 			dependencies: ["2D3F71D5384F4425" "13B4384940F95F8F"]
@@ -217,7 +251,7 @@
 			}
 			]
 			x: 7.5d
-			y: 5.8d
+			y: 1.1d
 		}
 		{
 			dependencies: ["13B4384940F95F8F"]
@@ -247,7 +281,7 @@
 			}
 			]
 			x: 7.5d
-			y: 1.1d
+			y: 6.9d
 		}
 		{
 			dependencies: ["13B4384940F95F8F"]
@@ -262,7 +296,7 @@
 			}
 			]
 			x: 7.5d
-			y: 6.9d
+			y: 0.0d
 		}
 		{
 			dependencies: ["13B4384940F95F8F"]
@@ -280,7 +314,7 @@
 			y: 4.6d
 		}
 		{
-			dependencies: ["13B4384940F95F8F"]
+			dependencies: ["69138601C3C58F1E" "13B4384940F95F8F"]
 			icon: { id: "feedback:leyden_jar" }
 			id: "2984609CA157C059"
 			shape: "circle"
@@ -292,7 +326,7 @@
 			}
 			]
 			x: 7.5d
-			y: 0.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3B1368368B9BFE0C" "7ED51153DEFF9BC9"]

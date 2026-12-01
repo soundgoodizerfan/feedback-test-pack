@@ -71,7 +71,7 @@
 	quest.02AD290CDCFA751B.title: "Tiny Pieces"
 	quest.02D0B224A2B41524.quest_desc: ["use the pot with a food in your other hand and the dish goes inside. notice what the lid does to spoilage while it is shut. sneak-use takes the dish out again."]
 	quest.02D0B224A2B41524.title: "Sealed In"
-	quest.02D3D53D1A382F6D.quest_desc: ["eight bricks in a ring. feed it fuel and it radiates heat upward. &c&owood fires are too cool for any metalwork; coal and charcoal burn hotter, and blaze powder hotter again if it is given oxygen or saltpetre; in plain air it only smoulders.&r" "" "right-click a material item to lay it in the flame, and an empty hand takes it back out. it warms toward the fire." "" "&c&ofireboxes set side by side merge into one fire, sharing fuel and air and burning at one temperature.&r a crucible over it heats faster, though no hotter. neighbours that share, imagine."]
+	quest.02D3D53D1A382F6D.quest_desc: ["eight bricks in a ring. feed it fuel and it radiates heat upward. &c&owood fires are too cool for any metalwork; coal and charcoal burn hotter, and blaze powder hotter again if it is given oxygen or saltpeter; in plain air it only smoulders.&r" "" "right-click a material item to lay it in the flame, and an empty hand takes it back out. it warms toward the fire." "" "&c&ofireboxes set side by side merge into one fire, sharing fuel and air and burning at one temperature.&r a crucible over it heats faster, though no hotter. neighbours that share, imagine."]
 	quest.02D3D53D1A382F6D.title: "Firebox"
 	quest.02D73E38016F635C.quest_desc: ["some rocks give off more than heat, and are not shy about it. find a way to hear it." "" "&c&oradiation is counted in ru.&r below a small threshold it does nothing; above it a dose builds, and sickness comes in three steps: hunger, then weakness and mining fatigue, then wither. it escalates politely, then not."]
 	quest.02D73E38016F635C.title: "Something Is Ticking"
@@ -131,7 +131,7 @@
 	quest.08653EB4288F41C0.title: "Elytra"
 	quest.08CD5BC477FFA52A.quest_desc: ["the village's notice board: open orders, contracts and notices about standing and raids. read the small print, there is a lot of it."]
 	quest.08CD5BC477FFA52A.title: "Ledger Board"
-	quest.0911B5BD34011BE8.quest_desc: ["thaumaturge-dependent: without that mod it is only a coil. fine wire of copper, silver or gold wound on a steel core, made at the engineering table. with thaumaturge a recharge pedestal fills it with primal vis from the aura; the finer the conductor, the more it holds. needs &d&o&nelectrical treatise ii&r."]
+	quest.0911B5BD34011BE8.quest_desc: ["thaumaturge. fine wire of copper, silver or gold wound on a steel core around a vis resonator. a recharge pedestal fills it with primal vis from the aura; the finer the conductor, the more it holds. made at the arcane workbench once its thaumonomicon research is done."]
 	quest.0911B5BD34011BE8.title: "Vis Coil (Thaumaturge)"
 	quest.096CDFF9C8FDAAF5.quest_desc: ["a &6&lsawblade&r in the tool slot of an engineering table cuts a plain block into &6&lmote&rs, the pieces of finespace. motes let you build at a fraction of block size. go on, think small."]
 	quest.096CDFF9C8FDAAF5.title: "Cut It Finer"
@@ -265,8 +265,8 @@
 	quest.190E29F3D38A0E3E.title: "Make It Swing"
 	quest.1926AF7A701FC7FB.quest_desc: ["&6&lexperience treatise i: orbs and vessels&r. opens the orb absorber, xp meter and crystal holder. finally, somewhere sensible to put all those glowing orbs you keep stepping on." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with electrical ii and chemical i held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.1926AF7A701FC7FB.title: "Experience Treatise I"
-	quest.192FBB27B7AB7700.quest_desc: ["ammonia plus an acid makes &6&lfertiliser&r. use it on a crop to feed it: it grows about three times as fast and, harvested ripe, drops about half again as much, until harvested." "" "warning: a second dose on a crop that is still fed scorches it and drops nothing. the wheat is not impressed by your enthusiasm."]
-	quest.192FBB27B7AB7700.title: "Fertiliser"
+	quest.192FBB27B7AB7700.quest_desc: ["ammonia plus an acid makes &6&lfertilizer&r. use it on a crop to feed it: it grows about three times as fast and, harvested ripe, drops about half again as much, until harvested." "" "warning: a second dose on a crop that is still fed scorches it and drops nothing. the wheat is not impressed by your enthusiasm."]
+	quest.192FBB27B7AB7700.title: "Fertilizer"
 	quest.1959520F5ADC28E4.quest_desc: ["make your first tool or part out of copper, tin, bronze or brass. the &6&lbronze age&r also takes lead, zinc, gold and silver, and the heat chain hangs off it: brass, and air through iron." "" "nothing stops you making an iron tool before a bronze one. the ages are a record, not a gate, so nobody is checking your homework."]
 	quest.1959520F5ADC28E4.title: "Bronze Age"
 	quest.1961C0C1D7239F85.quest_desc: ["a leyden jar atop two sticks. &c&ocharge it from a charged jar and the next melee hit spends it in shock, knockback and stagger.&r" "" "&c&ohandle it with respect: stored charge shocks.&r a jar on a stick does not care that it was your idea."]
@@ -295,6 +295,8 @@
 	quest.1B658DC821789202.title: "Heat to Current"
 	quest.1B8B4D8305F1C1A7.quest_desc: ["three wood slabs over a crafting table over a block of iron make the table where complex things are assembled. tabs for crafting, fit, repair and &d&o&ntreatise&r; hand tools and fasteners go in the slots." "" "some builds need a &d&o&ntreatise&r held. without it the type is simply missing from the list, which is the table's way of being coy."]
 	quest.1B8B4D8305F1C1A7.title: "Engineering Table"
+	quest.1B8CB0A41F4AC83A.quest_desc: ["thaumaturge. a block that reads the vis and flux of its chunk for a controller to act on. it watches and nothing more. made at the arcane workbench once its thaumonomicon research is done."]
+	quest.1B8CB0A41F4AC83A.title: "Aura Sensor (Thaumaturge)"
 	quest.1BAA61B1CDF7452E.quest_desc: ["silica glass, a redstone chromium ingot and liquid teleportant at high heat make a pearl that is not from an enderman. the enderman was not consulted, and has not noticed."]
 	quest.1BAA61B1CDF7452E.title: "Synthetic Pearl"
 	quest.1BADC7C2557DDAA0.quest_desc: ["melt copper and pour it into a mold to get an ingot. a mold takes the full amount or nothing, so no half measures. an ingot can be knocked out once it has set."]
@@ -356,6 +358,8 @@
 	quest.2516CD7B854AE284.title: "Chemical Treatise I"
 	quest.253C58D34DFE1DE0.quest_desc: ["the heat reader records how hot the goods were when they arrived. since goods cool on the shelf, remember it is a reading from the door."]
 	quest.253C58D34DFE1DE0.title: "Temperature"
+	quest.25575B743258CDBF.quest_desc: ["a &6&lwelding die&r in the wire drawer turns rod into welding rods instead of wire. same machine, different hole. it comes from &d&o&nmaterials treatise i&r like the other heads."]
+	quest.25575B743258CDBF.title: "Welding Die"
 	quest.25610486151EC877.quest_desc: ["&6&lrobotics treatise ii: robots&r. opens robots, robot arm, beacon and dock, radio mast, tether reel and the auto engineer. congratulations, you are now somebody's employer." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with robotics i held and mechanical ii and electrical iii held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.25610486151EC877.title: "Robotics Treatise II"
 	quest.2573A0D7811B5814.quest_desc: ["three villagers of one profession with job sites close together form a &6&lguild&r. it posts a bigger daily order. notice when one forms. they do not send invitations."]
@@ -389,6 +393,8 @@
 	quest.28456B87CBE72CEC.quest_desc: ["keep going until you have spent a good handful of points in the chaos tree. some branches are exclusive: choosing one closes its sibling, so read before you learn. a rare case where the careful option is the fun one."]
 	quest.28456B87CBE72CEC.quest_subtitle: "Spend a fair number of points."
 	quest.28456B87CBE72CEC.title: "Chaos: Spend Points"
+	quest.28EC4E0F73C71EB4.quest_desc: ["a dynamotor made up to flange onto a machine, keeping the figures it was built with. use it on a face that takes a shaft and has nothing turning against it, then run a line to that face. a pry bar takes it off. needs &d&o&nelectrical treatise i&r."]
+	quest.28EC4E0F73C71EB4.title: "Motor Fitting"
 	quest.291F355288A55856.quest_desc: ["a chest that keeps food cold for as long as it has ice. without ice it is just a chest, and a smug one."]
 	quest.291F355288A55856.title: "Ice Box"
 	quest.2949F54C63C68B4B.quest_desc: ["&6&lweapons treatise iii: electric guns&r. opens electric guns, and needs electrical iv to be researched. the same idea as before, but with lightning and worse manners." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with weapons ii held, find it in chests, or buy it from a villager at a high trade level. weaponsmiths sell all three weapons volumes."]
@@ -413,7 +419,7 @@
 	quest.2B4E070C331004B4.title: "Dish Codex"
 	quest.2B6B93A9B2CF4769.quest_desc: ["ordinary brick cracks in a hot fire. a particular clay, fired hard, does not. some bricks just have their life together."]
 	quest.2B6B93A9B2CF4769.title: "Brick That Does Not Burn"
-	quest.2B9AA1F5DF1C9C5B.quest_desc: ["thaumaturge-dependent. a relief valve with a gauge for essentia stores; it opens when the store is nearly full. empty-hand click to read it, since the gauge is shy."]
+	quest.2B9AA1F5DF1C9C5B.quest_desc: ["thaumaturge. a relief valve with a gauge for essentia stores; it opens when the store is nearly full and lets the excess out into the aura as flux. empty-hand click to read it, since the gauge is shy. made at the arcane workbench once its thaumonomicon research is done."]
 	quest.2B9AA1F5DF1C9C5B.title: "Essentia Vent (Thaumaturge)"
 	quest.2BDB553829E5C234.quest_desc: ["steam is heavy for its power. &c&oburn something refined inside the machine instead.&r" "" "engines are built from a block, pistons, crankshaft, spark plug and head. match the cylinder head's compression to the fuel: the wrong pairing misfires or knocks and wears the engine, and a knocking engine is not a polite visitor."]
 	quest.2BDB553829E5C234.title: "Heat Engine"
@@ -460,7 +466,7 @@
 	quest.30BCCB533161179C.title: "Hold the Gas"
 	quest.30E9A04098C3398A.quest_desc: ["when the machine is too far for a shaft, a &6&lbelt&r between two pulleys carries the turning instead. the long-distance relationship of mechanics." "" "a belt only carries so much. past that it slips, so the driven side slows down. slipping is also what wears a belt out, so it is not a free lunch."]
 	quest.30E9A04098C3398A.title: "Belts, Not Shafts"
-	quest.30EF2F72EE3A2D0C.quest_desc: ["the machine-shop consumables, rolls, wire dies, lathe bits, drill bits and abrasive wheels, come from &6&lmaterials treatise i&r. the lathe, drill press, rolling mill and wire drawer need both this and &d&o&nmechanical treatise i&r. yes, homework again."]
+	quest.30EF2F72EE3A2D0C.quest_desc: ["the machine-shop consumables, rolls, wire dies, welding dies, lathe bits, drill bits and abrasive wheels, come from &6&lmaterials treatise i&r. the lathe, drill press, rolling mill and wire drawer need both this and &d&o&nmechanical treatise i&r. yes, homework again."]
 	quest.30EF2F72EE3A2D0C.title: "Materials Treatise I"
 	quest.31DA700788582C28.quest_desc: ["raw is no good and black is worse. take it off at the moment between." "" "raw food can carry something live. cooked through is safe, kept on it dries out, and hotter still it chars. the window is narrow and it is on a timer."]
 	quest.31DA700788582C28.title: "Just Right"
@@ -526,7 +532,7 @@
 	quest.3B54FD369A3E9261.title: "Blueprint Table"
 	quest.3B598DAAC1C01146.quest_desc: ["with no &6&ltrade tap&r within reach, a counter pays no experience at all. you get the coins of the sale, but not the sparkle."]
 	quest.3B598DAAC1C01146.title: "Trade Tap"
-	quest.3BD49727B6A0EE3B.quest_desc: ["a &6&lwire drawer&r draws rod into wire, and makes welding rods. fast draws can snap the wire and ruin the piece, but some metals can only be drawn fast. so some days you gamble."]
+	quest.3BD49727B6A0EE3B.quest_desc: ["a &6&lwire drawer&r draws rod into wire with a wire die seated, or into welding rods with a welding die. fast draws can snap the wire and ruin the piece, but some metals can only be drawn fast. so some days you gamble."]
 	quest.3BD49727B6A0EE3B.title: "Wire Drawer"
 	quest.3BE8D2003CAAF0C5.quest_desc: ["a pot with a waxed lid that carries one dish. bricks and honeycomb, and a lid that is a little smug about it."]
 	quest.3BE8D2003CAAF0C5.title: "Lidded Pot"
@@ -560,7 +566,7 @@
 	quest.3E5A9F220E315BE6.title: "Rolls and Dies"
 	quest.3E772FCE1BE2AB3C.quest_desc: ["a &6&ldosimeter&r keeps a running dose. a rate means little by itself; what matters is rate times time. loitering has a price."]
 	quest.3E772FCE1BE2AB3C.title: "Dosimeter"
-	quest.3F60BA8D27ACE616.quest_desc: ["thaumaturge-dependent. turns essentia from a store into gas, one way only. no returns. needs &d&o&nmechanical treatise i&r."]
+	quest.3F60BA8D27ACE616.quest_desc: ["thaumaturge. turns essentia from a store into gas, one way only. no returns. made at the arcane workbench once its thaumonomicon research is done."]
 	quest.3F60BA8D27ACE616.title: "Essentia Adapter (Thaumaturge)"
 	quest.3F986C8C5899A97A.quest_desc: ["hit armor with a weapon harder than what it wears, and let it show. material choice is a weapon choice, so the smugness is earned."]
 	quest.3F986C8C5899A97A.title: "Right Tool"
@@ -601,7 +607,7 @@
 	quest.43390F7CEE15258A.title: "Bauxite Gives Way"
 	quest.434C6AF587B7F4EF.quest_desc: ["use a feast and you eat one helping of it. it is eaten in four, and the dish's own risks come with every helping. manners are optional."]
 	quest.434C6AF587B7F4EF.title: "Helpings"
-	quest.437513F68489B775.quest_desc: ["thaumaturge-dependent: it does nothing without that mod. a &6&lvis tap&r turns vis from a thaumaturge relay into medium voltage current." "" "warning: left running with nothing connected it fouls the aura with flux. needs &d&o&nelectrical treatise ii&r."]
+	quest.437513F68489B775.quest_desc: ["thaumaturge. a &6&lvis tap&r turns vis from a thaumaturge relay into medium voltage current. made at the arcane workbench once its thaumonomicon research is done." "" "warning: left running with nothing connected it fouls the aura with flux."]
 	quest.437513F68489B775.title: "Vis Tap (Thaumaturge)"
 	quest.43DA2EA1811B681A.quest_desc: ["iron with a little carbon, melted clean. &c&othe band is narrow and a fresh melt burns above it.&r notice that a light crucible on a blown fire climbs too fast; mass and lining slow it. fast is not always good."]
 	quest.43DA2EA1811B681A.title: "Steel in the Crucible"
@@ -633,7 +639,7 @@
 	quest.477D24A280AEDBAB.title: "Vessels"
 	quest.47BB1F198AC92DB6.quest_desc: ["one program fills a controller. store more than it holds, because ambition has to live somewhere." "" "a &6&lmemory&r drum needs &d&o&nelectrical treatise iii&r."]
 	quest.47BB1F198AC92DB6.title: "Memory"
-	quest.482E930D62D19277.quest_desc: ["&6&lmaterials treatise ii: metallurgy and heat treatment&r. opens the crude blast furnace, improved and annealing furnaces and the puddling furnace. you will have strong feelings about furnaces by the end." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with materials i held, find it in chests, or buy it from a villager at a high trade level."]
+	quest.482E930D62D19277.quest_desc: ["&6&lmaterials treatise ii: metallurgy and heat treatment&r. opens the improved, improved blast, annealing and puddling furnaces. you will have strong feelings about furnaces by the end." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with materials i held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.482E930D62D19277.title: "Materials Treatise II"
 	quest.483635807FBD0F9D.quest_desc: ["gas cells hold lift gas, a &6&lvent valve&r lets it out and a &6&lballast tank&r holds water as weight. a balloon, but with engineering." "" "&c&owarning: hydrogen and some other lift gases burn, and a burning envelope takes the ship with it.&r lift also thins to nothing near the top of the sky, so do not get ambitious."]
 	quest.483635807FBD0F9D.title: "Lighter than Air"
@@ -745,7 +751,7 @@
 	quest.59D827D95FDDAF55.quest_desc: ["&d&o&nelectrical treatise iv&r covers making light keep step with itself: a flash into a clear crystal, two mirrors, a narrow beam. it opens the laser, and &d&o&nweapons treatise iii&r in turn wants it."]
 	quest.59D827D95FDDAF55.title: "Treatise: Lasers"
 	quest.5B32C0F8AADE715C.quest_desc: ["a powder that feeds one crop block. notice that it grows about three times as fast and, harvested ripe, gives about half again as much, until you harvest it. notice what a second dose on a still-fed crop does. bone meal still works on it. it comes from the chemistry side, and it has opinions about moderation."]
-	quest.5B32C0F8AADE715C.title: "Fertiliser"
+	quest.5B32C0F8AADE715C.title: "Fertilizer"
 	quest.5B3DF54E8F8E2F79.quest_desc: ["a telescope is an &6&lobjective lens&r, an &6&leyepiece lens&r and a &6&ltelescope tube&r. the tube length matters, since it follows the focal lengths. measure twice, grumble once."]
 	quest.5B3DF54E8F8E2F79.title: "Grind a Lens"
 	quest.5BBAB64A70CA5A5C.quest_desc: ["a &6&lbullet mold&r, a ball mold or a hammered nugget makes bullets. shape matters: round nose, round ball, flat nose, pointed, hollow point. the bullet has a fashion sense. a soft slug is not shy about hardness: a brittle one that meets a harder block, armour or body can break into fragments thrown back off the face, and the round is spent. a bare skeleton or iron golem counts as bone or iron, so a harder bullet sends part of its damage through."]
@@ -863,7 +869,7 @@
 	quest.6923AC8A7841D33B.quest_desc: ["keep going until you have spent a good handful of points in the brute tree. some branches are exclusive: choosing one closes its sibling, so read before you learn. brute force does not work on the menu."]
 	quest.6923AC8A7841D33B.quest_subtitle: "Spend a fair number of points."
 	quest.6923AC8A7841D33B.title: "Brute: Spend Points"
-	quest.6929599BFFB00AFB.quest_desc: ["thaumaturge-dependent. brush it on a placed block so that block does not corrode in a chunk flooded with flux. a &6&lscrubbing bed&r protects them all, which is the lazy and sensible option."]
+	quest.6929599BFFB00AFB.quest_desc: ["thaumaturge. brush it on a placed block so that block does not corrode in a chunk flooded with flux. made at the arcane workbench once its thaumonomicon research is done. a &6&lscrubbing bed&r protects them all, which is the lazy and sensible option."]
 	quest.6929599BFFB00AFB.title: "Taint Glaze (Thaumaturge)"
 	quest.696ADBB37997C4EE.quest_desc: ["drive two &6&lpiton&rs and run a grapple between them for a fixed climbable line. the mountain stays put, which is the whole point."]
 	quest.696ADBB37997C4EE.title: "Piton"
@@ -875,8 +881,8 @@
 	quest.69F062D9A3486F4D.title: "Hear the Spark"
 	quest.6A444ABB2CD68E96.quest_desc: ["a &6&lhopper&r moves one item straight into the block it faces. a chain of hoppers is a longer conveyor, and a very patient one."]
 	quest.6A444ABB2CD68E96.title: "Hop Along"
-	quest.6AA47E0C6C42F0AF.quest_desc: ["stir a flask over the plant map until you land inside an effect. miss and you get a dud draught, but a residue mark hints which kind of compound you missed. the pot needs warmth; below a low temperature nothing comes out, however hard you stir."]
-	quest.6AA47E0C6C42F0AF.title: "First Draught"
+	quest.6AA47E0C6C42F0AF.quest_desc: ["stir a flask over the plant map until you land inside an effect. miss and you get a dud draft, but a residue mark hints which kind of compound you missed. the pot needs warmth; below a low temperature nothing comes out, however hard you stir."]
+	quest.6AA47E0C6C42F0AF.title: "First Draft"
 	quest.6AB3C6DB45B0AFDB.quest_desc: ["thaumaturge-dependent. each of the 37 aspect alloys, Aerialite to Pteron, gives a perk to any modular tool, weapon, armor piece or pivot mast head with a part made of it. the tooltip lists the perk, such as featherlight, anchor, chill or glide. worn plates may also hit back at whatever strikes them."]
 	quest.6AB3C6DB45B0AFDB.title: "Aspect Alloys (Thaumaturge)"
 	quest.6AE1678E347D298F.quest_desc: ["other attunements need a rite, researched at the research table and shelved on a ring of chiseled bookshelves around the table. the shelves are load-bearing, in a magical sense."]
@@ -906,6 +912,8 @@
 	quest.6D1A98D35E19FC80.title: "Experience, Bottled"
 	quest.6D73FE070DADDF0B.quest_desc: ["a shop &6&lcounter&r with a nine-slot shelf. stock it and villagers walk over and buy at your prices. you are now a shopkeeper, apologies."]
 	quest.6D73FE070DADDF0B.title: "Counter"
+	quest.6E4FB51AE356753C.quest_desc: ["a built heating coil made up to clamp onto a furnace, crucible or boiler, keeping the figures it was built with. use it on a face and run a line to that face: the element heats that vessel alone. a pry bar takes it off. needs &d&o&nelectrical treatise i&r."]
+	quest.6E4FB51AE356753C.title: "Coil Fitting"
 	quest.6E84557FCBC8F3FF.quest_desc: ["&c&oa hot dish burns the hand that serves from it, same as lifting it would.&r notice what the dish was doing before you reached for it."]
 	quest.6E84557FCBC8F3FF.title: "Serving Hot"
 	quest.6EB3711E876C19F1.quest_desc: ["make your first tool or part out of steel, tempered steel, hardened steel or manganese steel, with the carbon under control. chemistry and ender open from here." "" "steel wants more heat than a fuel fire gives up easily, and some care while it cools. it is a bit precious like that."]
@@ -966,7 +974,7 @@
 	quest.747F1C88B4BBEABE.title: "Channels and Moderators"
 	quest.74B63C358E819FA4.quest_desc: ["run a wire to a machine no shaft can reach. freedom, finally." "" "cable comes in gauges, from thin to bus bar. &c&onotice that a cable asked for more current than it can carry heats up, burns off its insulation, and eventually fails.&r &c&obare live cable shocks you, and armor does not help, so do not get brave.&r"]
 	quest.74B63C358E819FA4.title: "Work, Anywhere"
-	quest.74E2CB341CE4E1E4.quest_desc: ["a &6&lcartridge&r is a drawn metal case, a charge and a bullet. learn what each part does: the case holds the pressure, the charge sets the push, the bullet carries it." "" "overpressure damages a gun, and a hot gun can cook a round off on its own. that is called a bad day."]
+	quest.74E2CB341CE4E1E4.quest_desc: ["a &6&lcartridge&r is a drawn metal case, a charge and a bullet. learn what each part does: the case holds the pressure, the charge sets the push, the bullet carries it." "" "overpressure damages a gun, the damage stays with its barrel even when the barrel is swapped out, and a hot gun can cook a round off on its own. that is called a bad day."]
 	quest.74E2CB341CE4E1E4.title: "Rounds Downrange"
 	quest.750A788C860C063C.quest_desc: ["make a &6&lmemory drum&r and a &6&lmemory board&r. they hold program and data beyond what cards alone can, for when the cardboard pile gets embarrassing."]
 	quest.750A788C860C063C.title: "Boards and Drums"
@@ -988,6 +996,8 @@
 	quest.7683F232CBDE1400.title: "Yellow Metal"
 	quest.7694E81268F128DA.quest_desc: ["hold &6&la dynamotor&r and think about which winding suits the engine on the other end of the shaft. slow engines want coarse windings; fast turbines want dense ones. match them like you would shoes."]
 	quest.7694E81268F128DA.title: "A Dynamotor"
+	quest.77754AE773BC3C35.quest_desc: ["the crude blast furnace rebuilt in steel. it holds its heat better and, unlike the crude one, takes a temperature sensor. built at the engineering table, and it needs &d&o&nmaterials treatise ii&r. finally, a furnace that will tell you things."]
+	quest.77754AE773BC3C35.title: "Improved Blast Furnace"
 	quest.77CDEAF642129AE8.quest_desc: ["&6&lelectrical treatise iii: circuits&r. opens vacuum tubes, resonators, lattices, computers and the feedbacker. this is where the wires start to think they are clever." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with electrical ii held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.77CDEAF642129AE8.title: "Electrical Treatise III"
 	quest.77DDFED06211ECE2.quest_desc: ["dissolve salt in water in the reactor, then split the brine in the electrolyser. &c&onotice what comes out: hydrogen, toxic chlorine, and lye that stays in the cell.&r one pot, three outcomes, only one of them friendly. water a pump draws from an ocean or beach pool already carries salt, does not mix with fresh water in a tank, and a vessel boiling it leaves salt behind."]

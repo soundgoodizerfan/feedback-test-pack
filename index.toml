@@ -22,7 +22,7 @@ hash = "ddb87f32438fdae1d2c81f591950ac159897b4e252fac9a31d2123d8cc7bf09c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electricity.snbt"
-hash = "b0998ae877acb65d5f538ec340f51c94747109756ea872a7eb42a4905edb6a68"
+hash = "5271808f2e666cfda8edc2c50b30830cfe97ec69d200902d5d5a10f62af27698"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ender.snbt"
@@ -38,7 +38,7 @@ hash = "7f1e88474eb963e547560444b35ca8d0c0fc33ba65fc90c34eb7f5a3f2eeb517"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heat.snbt"
-hash = "9a40e796008d8c1c4ae7ccf05f311b75e4c3cc71602ce7f2b6d12714c7e7b2fe"
+hash = "3f0fc57cd2185f5c9ea171de18d1b0467faa55cc97a40be67569463748e1f2a5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/logistics.snbt"
@@ -46,11 +46,11 @@ hash = "0a9d83bee42bb0d0c1cac06aec9139bc6d095705aa3f06e7056e388014e91005"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/machine_shop.snbt"
-hash = "0e9783dd09728b6dd3388d528a8ae724c0c2f4b0fe271141c38987da86673cfc"
+hash = "a95c64f5600ef4d7669e1e19cbef54b035b6fb39610e51308a0d41a9879a9360"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "052b47d03fd287f78065311667d5a4405b280252570dbf7b548d5db53c0989f5"
+hash = "66c350d4b02ad4d60b65a66d6b9fba16156ef76e73cd44acaa9e8ff9285a89cf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
@@ -94,7 +94,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4ceceb62c104fd5034cf8f18f06bb9dc8f833ae88cb7bee22d5caaebaad75a2e"
+hash = "9c4be629f60748d7c3f27e0fc97df7ad13422f1aee0e25d0d67d68edc7397a9f"
 
 [[files]]
 file = "mods/aether.pw.toml"

@@ -647,6 +647,23 @@
 			y: 3.4d
 		}
 		{
+			dependencies: ["43DA2EA1811B681A"]
+			icon: { id: "feedback:improved_blast_furnace" }
+			id: "77754AE773BC3C35"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0E6E1F27617C3F58"
+				item: { count: 1, id: "feedback:improved_blast_furnace" }
+				type: "item"
+			}
+			]
+			x: 15.0d
+			y: 1.1d
+		}
+		{
 			dependencies: ["053683ADC78C7420" "03C84BB7A2AA55B0"]
 			icon: { id: "feedback:tungsten_carbide_green_compact" }
 			id: "26D83E436C4FFF2B"
