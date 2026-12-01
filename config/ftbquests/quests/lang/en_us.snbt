@@ -71,7 +71,7 @@
 	quest.02AD290CDCFA751B.title: "Tiny Pieces"
 	quest.02D0B224A2B41524.quest_desc: ["use the pot with a food in your other hand and the dish goes inside. notice what the lid does to spoilage while it is shut. sneak-use takes the dish out again."]
 	quest.02D0B224A2B41524.title: "Sealed In"
-	quest.02D3D53D1A382F6D.quest_desc: ["eight bricks in a ring. feed it fuel and it radiates heat upward. &c&owood fires are too cool for any metalwork; coal and charcoal burn hotter, and a blaze rod hotter again.&r" "" "right-click a material item to lay it in the flame, and an empty hand takes it back out. it warms toward the fire."]
+	quest.02D3D53D1A382F6D.quest_desc: ["eight bricks in a ring. feed it fuel and it radiates heat upward. &c&owood fires are too cool for any metalwork; coal and charcoal burn hotter, and blaze powder hotter again if it is given oxygen or saltpetre; in plain air it only smoulders.&r" "" "right-click a material item to lay it in the flame, and an empty hand takes it back out. it warms toward the fire." "" "&c&ofireboxes set side by side merge into one fire, sharing fuel and air and burning at one temperature.&r a crucible over it heats faster, though no hotter. neighbours that share, imagine."]
 	quest.02D3D53D1A382F6D.title: "Firebox"
 	quest.02D73E38016F635C.quest_desc: ["some rocks give off more than heat, and are not shy about it. find a way to hear it." "" "&c&oradiation is counted in ru.&r below a small threshold it does nothing; above it a dose builds, and sickness comes in three steps: hunger, then weakness and mining fatigue, then wither. it escalates politely, then not."]
 	quest.02D73E38016F635C.title: "Something Is Ticking"
@@ -91,6 +91,8 @@
 	quest.0474158F69CC958A.title: "Soft Spot"
 	quest.04B72CACE79DA952.quest_desc: ["a furnace that cannot overheat, made for tempering. needs &d&o&nmaterials treatise ii&r. the calm one in the family."]
 	quest.04B72CACE79DA952.title: "Annealing Furnace"
+	quest.04D76AF57FBA9EE5.quest_desc: ["every effect draws on one of &6&lseven elements&r: ember, brine, loam, zephyr, fulgur, anima and umbra. the written word loads one side, the mirror the other, and each level loads 10. every material has its own capacity for both sides. a shaped part's tooltip lists the larger ones, shift shows all of them, and the table draws a column for each element. gold takes more than stone, which will still manage a level 1 starter." "" "warning: both sides of one element on one part cancel in part, and their effects act weaker. writing past capacity leaves flaws, one for each started 10 over, and nothing goes more than 20 over; the level is lowered to fit. generosity has limits."]
+	quest.04D76AF57FBA9EE5.title: "Seven Elements"
 	quest.052D43F29EA638A7.quest_desc: ["propellers are drawn at a blueprint table with this volume. light reading, one hopes."]
 	quest.052D43F29EA638A7.title: "Aerospace Treatise I"
 	quest.053683ADC78C7420.quest_desc: ["fresh steel is brittle or soft. heat and cooling decide which. tempering only counts while the metal cools through its band, so the timing is the whole joke."]
@@ -123,7 +125,7 @@
 	quest.0822F078A4D4E4A2.quest_desc: ["keep going until you have spent a good handful of points in the observation tree. some branches are exclusive: choosing one closes its sibling, so read before you learn. fitting advice for this tree, really."]
 	quest.0822F078A4D4E4A2.quest_subtitle: "Spend a fair number of points."
 	quest.0822F078A4D4E4A2.title: "Observation: Spend Points"
-	quest.08429468E6B57DD3.quest_desc: ["copper over iron bends when hot, which is the most dramatic thing either metal does. place a &6&lbimetallic strip&r against a crucible and the thing you want to switch, and it trips at a set temperature." "" "notice that it overshoots. if your batch has a narrow working window, a bare strip may not be good enough."]
+	quest.08429468E6B57DD3.quest_desc: ["two foils of one metal over two foils of another bend when hot, so long as the two expand differently enough. the pair sets the trip point, and a bigger difference trips cooler; copper on wrought iron trips near &b1440 Tu&r. place a &6&lbimetallic strip&r against a crucible and the thing you want to switch, and it trips at a set temperature." "" "notice that it overshoots. if your batch has a narrow working window, a bare strip may not be good enough."]
 	quest.08429468E6B57DD3.title: "Thermostat Strip"
 	quest.08653EB4288F41C0.quest_desc: ["there is also a plain way into the air. gliding works as in the base game, with zero paperwork. notice that in thin air, such as the End, a glide sinks faster: a controlled descent, not a cruise. a glide also sinks with the armor you wear, and the membrane that holds you up wears and can tear past its rating."]
 	quest.08653EB4288F41C0.title: "Elytra"
@@ -635,7 +637,7 @@
 	quest.482E930D62D19277.title: "Materials Treatise II"
 	quest.483635807FBD0F9D.quest_desc: ["gas cells hold lift gas, a &6&lvent valve&r lets it out and a &6&lballast tank&r holds water as weight. a balloon, but with engineering." "" "&c&owarning: hydrogen and some other lift gases burn, and a burning envelope takes the ship with it.&r lift also thins to nothing near the top of the sky, so do not get ambitious."]
 	quest.483635807FBD0F9D.title: "Lighter than Air"
-	quest.4887BC2E781CC79F.quest_desc: ["set a controller into the wall of an open-topped box, 3 to &b9 blocks&r wide, deep and high, built of blocks whose material stands heat, and the whole box becomes a vessel. items dropped in melt, heat sources touching the floor and walls warm it, and a bigger box heats slowly and holds its heat. the weakest wall block sets the limit: past it that block wears, then breaks, and the melt runs out the hole." "" "a faucet set into the wall pours into a casting basin below it. it needs the engineering table, a hammer and a few wrought iron parts."]
+	quest.4887BC2E781CC79F.quest_desc: ["set a controller into the wall of an open-topped box, 3 to &b9 blocks&r wide and deep and 2 to 9 high, built of blocks whose material stands heat, and the whole box becomes a vessel. items dropped in melt, with one charge slot for every floor cell (the screen scrolls), heat sources touching the floor and walls warm it, and a bigger box heats slowly and holds its heat. the weakest wall block sets the limit: past it that block wears, then breaks, and the melt runs out the hole." "" "a faucet set into the wall pours into a casting basin below it. the controller needs the engineering table, a hammer, rivets, bronze rods and a bronze plate; the faucet wants one bronze rod."]
 	quest.4887BC2E781CC79F.title: "Smeltery"
 	quest.48ABA1210FB734F6.quest_desc: ["the ground itself is hot here, and there is no water. go and see what a fire can do with it." "" "&c&owarning: the nether burns and cannot be quenched.&r bring your optimism, leave your water bucket."]
 	quest.48ABA1210FB734F6.title: "A Hotter Place"
@@ -649,7 +651,7 @@
 	quest.4A62ADC8F2D5DBAE.title: "Orb Absorber"
 	quest.4A9F5BB8C3BA0D7E.quest_desc: ["nothing is rolled. an enchantment is an attunement written onto one part by tracing letters with a pen, so handwriting finally matters. edge, ward, yield and hold work at level 1 without a rite."]
 	quest.4A9F5BB8C3BA0D7E.title: "Enchanting Table"
-	quest.4ABFA74C87F277EC.quest_desc: ["an &6&lelectromagnet&r pulls dropped iron and steel toward it, and shoves diamagnetic material away. make one and watch what it picks up. it has strong opinions." "" "warning: it is built for lv. feeding it more only wears it down. it needs &d&o&nelectrical treatise ii&r."]
+	quest.4ABFA74C87F277EC.quest_desc: ["an &6&lelectromagnet&r pulls dropped iron and steel toward it, and shoves diamagnetic material away. magnetism comes in strengths: weakly magnetic things such as nickel drift in more slowly. make one and watch what it picks up. it has strong opinions." "" "warning: it is built for lv. feeding it more only wears it down. it needs &d&o&nelectrical treatise ii&r."]
 	quest.4ABFA74C87F277EC.title: "Iron Hunter"
 	quest.4B3E8636338ECF59.quest_desc: ["current through a bath pulls metal out of solution. an &6&lelectrolytic cell&r can refine an alloy back to a pure metal or plate one metal onto another, a spa day for ingots." "" "hang the anode, fill the bath with water, acid or lye, and keep to lv. it needs both &d&o&nchemical treatise i&r and &d&o&nelectrical treatise i&r."]
 	quest.4B3E8636338ECF59.title: "Plating and Refining"
@@ -657,7 +659,7 @@
 	quest.4B40D895308340D8.title: "Weapons"
 	quest.4BC474359EF5F912.quest_desc: ["wash dirt, gravel or mud in water for clay, then fire it. &6&lbrick&rs are the stuff of nearly every furnace part, so get used to the sight of them."]
 	quest.4BC474359EF5F912.title: "Clay and Brick"
-	quest.4C37DC421C72969E.quest_desc: ["&d&o&nexperience treatise iii&r: spending it opens the &6&ldisenchanting stone&r. the stone does the unmaking, and you get the change back."]
+	quest.4C37DC421C72969E.quest_desc: ["&d&o&nexperience treatise iii&r: spending it opens the &6&ldisenchanting stone&r. the stone does the unmaking, and you get the change back. flaws from an overloaded part leave with the effect that caused them; other flaws stay."]
 	quest.4C37DC421C72969E.title: "Spend It"
 	quest.4D0EA602FA913EBC.quest_desc: ["the &6&lelectric controller&r is a controller you program electrically and that talks to more of the world. it builds on a controller, a memory board and a circuit, so bring your whole résumé."]
 	quest.4D0EA602FA913EBC.title: "Electric Brain"
@@ -673,6 +675,8 @@
 	quest.4DB13A508EF6750A.title: "Off the Floor"
 	quest.4E189D5AA01C6BC0.quest_desc: ["a cat's whisker touching a crystal passes current one way. seat a crystal, then right-click to step among spots on its face, and notice that some are dead and some are sharp. finding a good spot takes patience." "" "   &c&otoo much current burns a spot out.&r"]
 	quest.4E189D5AA01C6BC0.title: "The Whisker"
+	quest.4E78B7B716683E64.quest_desc: ["brick, stick, brick in a row. it fills from a crucible like the ingot mold, and what sets is a rod. notice the stick, doing its one job."]
+	quest.4E78B7B716683E64.title: "Rod Mold"
 	quest.4EE541AC01486CE2.quest_desc: ["a &6&ldifferential&r lets two outputs turn at different speeds and can be set to open, limited slip or locked. it is very good at being diplomatic."]
 	quest.4EE541AC01486CE2.title: "Differential"
 	quest.4F1E41836AC8629A.quest_desc: ["stand within reach of a hearth that is lit and holding heat." "" "the hearth keeps an anvil's stock warm, and keeps you warm too. it is a small domestic miracle."]
@@ -687,7 +691,7 @@
 	quest.4FF83B65BCE51C84.title: "Cogs and Corners"
 	quest.501EBB7F716B3666.quest_desc: ["a node on the xp wire that harvests a ripe culture dish beside it, in the dark, for run xp. it holds none of its own, and the dish sets the pace."]
 	quest.501EBB7F716B3666.title: "Sculk Grower"
-	quest.50CCAA2AA559EC7C.quest_desc: ["copper melts in a fire you can build. find a vessel that holds the melt, set it over a firebox, and put copper in." "" "warning: a cold &6&lpour&r into a brick or glass pot can crack it, so warm the pot first. if the tank is full, extra melt is lost, and it does not apologize."]
+	quest.50CCAA2AA559EC7C.quest_desc: ["copper melts in a fire you can build. find a vessel that holds the melt, set it over a firebox, and put copper in." "" "pieces melting side by side share the heat evenly. hover a slot to see what its piece is up to: melting, waiting for heat, too hot and so on. jade says the same." "" "warning: a cold &6&lpour&r into a brick or glass pot can crack it, so warm the pot first. if the tank is full, extra melt is lost, and it does not apologize."]
 	quest.50CCAA2AA559EC7C.title: "Pour"
 	quest.50CDE297CFB5626D.quest_desc: ["a board of sixteen job slots that a fleet of robots shares over radio. robots with a radio part in range can claim a slot, finish it or post a job, and a claim lapses if the robot goes quiet. it only hears as many robots as its power allows. needs &d&o&nrobotics treatise ii&r: robots." "" "a crowded fleet also steps more slowly. a very small office, with a very small queue."]
 	quest.50CDE297CFB5626D.title: "Robot Job Board"
@@ -756,7 +760,7 @@
 	quest.5C8D7712CBB15731.title: "Echo Crude"
 	quest.5D34168FC4ADB432.quest_desc: ["hand-made parts are loose and rough, a bit like a first pancake. make a machine cut to size." "" "the lathe turns rod, cuts coil springs and makes screws and machine bolts. be aware it needs fasteners itself, so hand-file a few to start, and yes, the irony is noted. cutting a first part on a lathe, drill press or grinding wheel is how you enter the machine age."]
 	quest.5D34168FC4ADB432.title: "Tolerances"
-	quest.5D7FEC27507D5AD7.quest_desc: ["two clay balls and sand, fired in a vessel near &b900 Tu&r, give two of these. four of them make &6&lsmeltery bricks&r, which stand the heat of plain brick and conduct half as much."]
+	quest.5D7FEC27507D5AD7.quest_desc: ["two clay balls and sand, fired in a vessel near &b900 Tu&r, give two of these. four of them make &6&lsmeltery bricks&r, which stand up to &b1300 Tu&r, more than plain brick, and conduct half as much. that is wall enough to melt copper, bronze, brass, gold and cast iron."]
 	quest.5D7FEC27507D5AD7.title: "Smeltery Brick"
 	quest.5D981E09BACA3BA9.quest_desc: ["deliver work a villager calls exceptional." "" "a villager names the one thing furthest off. use that, and try to look like you meant it."]
 	quest.5D981E09BACA3BA9.title: "Master's Mark"
@@ -865,6 +869,8 @@
 	quest.696ADBB37997C4EE.title: "Piton"
 	quest.69866D4867693C05.quest_desc: ["a &6&lclutch&r lets you break a shaft line with a right-click. it does not brake, so the far side coasts on, blissfully unaware." "" "a hand-made clutch needs a coil spring, which is easier to turn once you have a lathe."]
 	quest.69866D4867693C05.title: "Stop That Line"
+	quest.6986DBB9509F6970.quest_desc: ["an effect does not always stay where you wrote it. on an assembled thing it can leak, weaker, into a touching part, if both materials carry its element and the effect does something there. the tooltip says which part it leaked from. notice what your materials pass along." "" "&c&owarning: heat on a head can creep into a copper handle and burn the hand holding it.&r a wooden handle keeps its opinions to itself."]
+	quest.6986DBB9509F6970.title: "Leaks"
 	quest.69F062D9A3486F4D.quest_desc: ["a &6&lredstone coherer&r starts open. a nearby spark welds it shut, though a faint or distant one welds nothing and a fierce one fuses it solid. right-clicking taps it open again. sparks come from breakers, relays and the static generator." "" "try a cell, a coherer and an electromagnet on one line, then crank a generator within earshot. you will hear it work."]
 	quest.69F062D9A3486F4D.title: "Hear the Spark"
 	quest.6A444ABB2CD68E96.quest_desc: ["a &6&lhopper&r moves one item straight into the block it faces. a chain of hoppers is a longer conveyor, and a very patient one."]

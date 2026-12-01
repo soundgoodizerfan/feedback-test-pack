@@ -84,7 +84,8 @@
 			dependencies: ["188F986CFD3165A7"]
 			icon: { id: "minecraft:brick" }
 			id: "4BC474359EF5F912"
-			shape: "circle"
+			size: 1.50d
+			shape: "octagon"
 			tasks: [
 			{
 				id: "58D2DF1811A95582"
@@ -172,6 +173,21 @@
 			]
 			x: 3.0d
 			y: 2.3d
+		}
+		{
+			dependencies: ["4BC474359EF5F912"]
+			icon: { id: "feedback:rod_mold" }
+			id: "4E78B7B716683E64"
+			shape: "circle"
+			tasks: [
+			{
+				id: "45DF779CFAE5FA7C"
+				item: { count: 1, id: "feedback:rod_mold" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["50CCAA2AA559EC7C" "6062E7D8E826525E"]
@@ -399,7 +415,7 @@
 			}
 			]
 			x: 7.5d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["50CCAA2AA559EC7C"]
@@ -446,7 +462,7 @@
 			}
 			]
 			x: 7.5d
-			y: 8.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["3A1297392ACAD267"]
@@ -461,7 +477,7 @@
 			}
 			]
 			x: 9.0d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["3A1297392ACAD267"]
@@ -476,14 +492,13 @@
 			}
 			]
 			x: 9.0d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
-			dependencies: ["24CB2C17D139EC9E" "7534CF0E7D49FB41"]
+			dependencies: ["7534CF0E7D49FB41"]
 			icon: { id: "feedback:wrought_iron_ingot" }
 			id: "71F23EC0CC6438C8"
-			size: 1.50d
-			shape: "octagon"
+			shape: "circle"
 			tasks: [
 			{
 				id: "329C1B01D3817D31"
@@ -718,10 +733,10 @@
 			}
 			]
 			x: 9.0d
-			y: 8.0d
+			y: 5.8d
 		}
 		{
-			dependencies: ["71F23EC0CC6438C8"]
+			dependencies: ["5D7FEC27507D5AD7" "037306F9170B66B4" "18718D11B426AAC1"]
 			icon: { id: "feedback:smeltery_controller" }
 			id: "4887BC2E781CC79F"
 			shape: "circle"
@@ -737,8 +752,8 @@
 				type: "item"
 			}
 			]
-			x: 13.5d
-			y: 1.1d
+			x: 10.5d
+			y: 5.8d
 		}
 		{
 			dependencies: ["4887BC2E781CC79F"]
@@ -754,8 +769,8 @@
 				type: "item"
 			}
 			]
-			x: 15.0d
-			y: 1.1d
+			x: 12.0d
+			y: 5.8d
 		}
 	]
 }

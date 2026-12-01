@@ -248,6 +248,34 @@
 			}
 			]
 			x: 4.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["4A9F5BB8C3BA0D7E"]
+			icon: { id: "minecraft:gold_ingot" }
+			id: "04D76AF57FBA9EE5"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "5FF0279A3043C246"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["04D76AF57FBA9EE5"]
+			icon: { id: "minecraft:copper_ingot" }
+			id: "6986DBB9509F6970"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "61CE9C3B6FE2AFCD"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
 			y: 3.4d
 		}
 		{
@@ -280,7 +308,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 1.1d
 		}
 		{
 			dependencies: ["437513F68489B775"]
@@ -297,7 +325,7 @@
 			}
 			]
 			x: 3.0d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["437513F68489B775"]
@@ -314,7 +342,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 1.1d
 		}
 		{
 			dependencies: ["3F60BA8D27ACE616"]
@@ -331,7 +359,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 1.1d
 		}
 		{
 			dependencies: ["437513F68489B775"]
@@ -385,7 +413,7 @@
 			}
 			]
 			x: 4.5d
-			y: 1.1d
+			y: 0.0d
 		}
 	]
 }

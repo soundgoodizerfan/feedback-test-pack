@@ -38,7 +38,7 @@ hash = "7f1e88474eb963e547560444b35ca8d0c0fc33ba65fc90c34eb7f5a3f2eeb517"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heat.snbt"
-hash = "e54cfdd45bf8c205dbb0ed9283d77c3f207a7d861fed58011d273f38cb7be780"
+hash = "9a40e796008d8c1c4ae7ccf05f311b75e4c3cc71602ce7f2b6d12714c7e7b2fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/logistics.snbt"
@@ -50,7 +50,7 @@ hash = "0e9783dd09728b6dd3388d528a8ae724c0c2f4b0fe271141c38987da86673cfc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "154e1eb67a8cdfa178afd5915c1165be46a3e0b52a4ee8f7f71d6395994bbb50"
+hash = "052b47d03fd287f78065311667d5a4405b280252570dbf7b548d5db53c0989f5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
@@ -94,7 +94,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d9797b76481ba7e059aaa66c2964b9e9bf2e4d5f6c43b27f0964f65abac19326"
+hash = "4ceceb62c104fd5034cf8f18f06bb9dc8f833ae88cb7bee22d5caaebaad75a2e"
 
 [[files]]
 file = "mods/aether.pw.toml"
