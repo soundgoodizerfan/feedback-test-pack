@@ -546,6 +546,11 @@ hash = "1a33e6d64e88ad59b65d126c6457d582e62724167349ea184eb237435298985e"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fluid-foolish.pw.toml"
+hash = "02c774b07b5ef0dce10d0cadb289a1e6c0bd94127dfb2ede1e98e72ac6a309cf"
+metafile = true
+
+[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "98b778842d0f3f6189cfd5bdf7f6cacebd287b47a3cb50b727273a5cbe4f5e7f"
 metafile = true
