@@ -1,0 +1,470 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "spell_mods"
+	group: "30D13E4776495F39"
+	icon: { id: "feedback:enchanting_table" }
+	id: "08576F077DFB8038"
+	images: [ ]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6AE1678E347D298F"]
+			icon: { id: "feedback:enchanting_table" }
+			id: "066B5DC285AD9E16"
+			optional: true
+			size: 1.80d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "4041B6094A2B8495"
+				type: "checkmark"
+			}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:source_gauge" }
+			id: "275AAB139DC9ADB6"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "72A2E3AE77BF7D24"
+				item: { count: 1, id: "feedback:source_gauge" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 6.9d
+		}
+		{
+			dependencies: ["275AAB139DC9ADB6"]
+			icon: { id: "feedback:spell_receiver" }
+			id: "593BCBD996D0A8FC"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "24998C5929696DF3"
+				item: { count: 1, id: "feedback:spell_receiver" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 6.9d
+		}
+		{
+			dependencies: ["275AAB139DC9ADB6"]
+			icon: { id: "feedback:source_hearth" }
+			id: "23F92FAB0BBE247C"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "011C4403FC21397E"
+				item: { count: 1, id: "feedback:source_hearth" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["593BCBD996D0A8FC"]
+			icon: { id: "feedback:source_gauge" }
+			id: "1254399AA9932213"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "345D3BF206360434"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 6.9d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:blank_rite" }
+			id: "47E4F873CDB71B65"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "699B5D4E5B9D08FB"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 9.2d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "541A9CAB4B029154"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5F89B169B793317C"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 5.8d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16" "6AA47E0C6C42F0AF"]
+			icon: { id: "feedback:brewing_stand" }
+			id: "1C3D6077724825EC"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3A3E85D61E4F9B8A"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "3B2F5F1ED31BB62F"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0AD90B3EBEBF94B0"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "32A31887514A52C9"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "42828911D75DE067"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 10.3d
+		}
+		{
+			dependencies: ["32A31887514A52C9"]
+			icon: { id: "feedback:ward_gauge" }
+			id: "14B1566ACCB6016D"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "2A9508CB048634F5"
+				item: { count: 1, id: "feedback:ward_gauge" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 10.3d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16" "16B971BDEB1EA601"]
+			icon: { id: "feedback:deflector_bracer" }
+			id: "46C3F729B9B7E71E"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "41ACC4543371F95B"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 13.8d
+		}
+		{
+			dependencies: ["32A31887514A52C9"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "17276AB97B8C1916"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "26B29E21496D05B2"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:soul_gauge" }
+			id: "058C5A85753545F7"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3956E14AF6621720"
+				item: { count: 1, id: "feedback:soul_gauge" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 12.6d
+		}
+		{
+			dependencies: ["058C5A85753545F7"]
+			icon: { id: "feedback:soul_coil" }
+			id: "14029D9CB93784EC"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "46BC1547C4E6C6B3"
+				item: { count: 1, id: "feedback:soul_coil" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 12.6d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:firebox" }
+			id: "520D0673EE345B41"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4109822F600763C6"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["520D0673EE345B41"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "35CC0262A8649057"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "53892E0499DFB654"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["35CC0262A8649057"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "00307DA01672DCDE"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "014372F0FF6689BC"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16" "6AA47E0C6C42F0AF"]
+			icon: { id: "feedback:brewing_stand" }
+			id: "1A7432E63D1613ED"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5125C0FA51BD7E7B"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:soul_trigger" }
+			id: "26BEE83457B702AA"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "1C1E677BCBFE2416"
+				item: { count: 1, id: "feedback:soul_trigger" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["26BEE83457B702AA"]
+			icon: { id: "feedback:spirit_gauge" }
+			id: "28C838079D9F1213"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "602E4AE9408ED0D5"
+				item: { count: 1, id: "feedback:spirit_gauge" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["26BEE83457B702AA"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "681928F56971ADBB"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "11D1D4DEEB60FA32"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["681928F56971ADBB"]
+			icon: { id: "feedback:firebox" }
+			id: "2081442F650E8803"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0874183D03819334"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["681928F56971ADBB"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "2391FFC7BDDAE410"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "59E78A2CAC65485E"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 9.2d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:matrix_tally" }
+			id: "473BEA0DC0A7AD3D"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "74FA95B60E4B7631"
+				item: { count: 1, id: "feedback:matrix_tally" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 14.9d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:resonator_crystal" }
+			id: "3BF772D0EB6FB330"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "60B4D4A96FC37ACA"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "2C5CEEB3B7CAC1AE"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "404DEEFA53A1D090"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 16.1d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16" "6AA47E0C6C42F0AF"]
+			icon: { id: "feedback:brewing_stand" }
+			id: "6CF502BD9EF3BF41"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "55971F236774585D"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

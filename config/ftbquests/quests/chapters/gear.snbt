@@ -132,6 +132,23 @@
 			y: 5.8d
 		}
 		{
+			dependencies: ["46C278743EDC5F3D" "68C871680B024316"]
+			icon: { id: "feedback:deflector_bracer" }
+			id: "18BDAFDF25E5CFE1"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "47871B7912759C29"
+				item: { count: 1, id: "feedback:deflector_bracer" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 6.9d
+		}
+		{
 			dependencies: ["46C278743EDC5F3D"]
 			icon: { id: "feedback:knuckleblaster" }
 			id: "0682BBC454BFE1E8"
@@ -146,7 +163,7 @@
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 2.3d
 		}
 		{
 			dependencies: ["46C278743EDC5F3D"]
@@ -163,7 +180,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 8.0d
 		}
 		{
 			dependencies: ["6C6DCC82A2C3A0F0" "1959520F5ADC28E4"]

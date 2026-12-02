@@ -1,0 +1,190 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "apothic"
+	group: "30D13E4776495F39"
+	icon: { id: "feedback:raven_enchanting_table" }
+	id: "3FCFABA30A7E9471"
+	images: [ ]
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4A9F5BB8C3BA0D7E"]
+			icon: { id: "feedback:enchanting_table" }
+			id: "0E6ED3E5DA0333F6"
+			optional: true
+			size: 1.80d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "2C8BB986991DFC71"
+				type: "checkmark"
+			}
+			]
+			x: 0.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["0E6ED3E5DA0333F6"]
+			icon: { id: "feedback:enchanting_table" }
+			id: "182EF8362E87316D"
+			optional: true
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "687D024AE8D3EF13"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["182EF8362E87316D"]
+			icon: { id: "feedback:raven_enchanting_table" }
+			id: "122964D6E3EF1395"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "32734757C96F6F5B"
+				item: { count: 1, id: "feedback:raven_enchanting_table" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["182EF8362E87316D"]
+			icon: { id: "feedback:enchanting_table" }
+			id: "61DFD2F71315A2D8"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "096629D01D5403D0"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["182EF8362E87316D"]
+			icon: { id: "feedback:blank_rite" }
+			id: "1E48E44B4139F6F9"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "563E2970668B150D"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["182EF8362E87316D"]
+			icon: { id: "feedback:blank_rite" }
+			id: "6D8B36A11E39E1FE"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0EC09AEE0CACC9C3"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["0E6ED3E5DA0333F6"]
+			icon: { id: "feedback:enchanting_table" }
+			id: "06740D3FCF43B989"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "15DACA0FCA1DBCD6"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["0E6ED3E5DA0333F6" "73CA41E8EF3BB000"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "6276C8B1D6514476"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0067B08FF14E578A"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["0E6ED3E5DA0333F6"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "7F9FE747EA08212A"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3387601E54473020"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["0E6ED3E5DA0333F6" "6AA47E0C6C42F0AF"]
+			icon: { id: "feedback:brewing_stand" }
+			id: "6F05223E7172CCA8"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "1D03B001BBB2E3BE"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E6ED3E5DA0333F6"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "03A6C41AA6A9D939"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3FFE1F9286778696"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 5.8d
+		}
+	]
+}

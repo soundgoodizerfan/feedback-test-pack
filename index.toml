@@ -9,6 +9,10 @@ file = "config/ftbquests/quests/chapters/ages.snbt"
 hash = "f4787e879b3eca07a74fb60299fa35686fc2bbbc238b4bdf8a268c7c0e7bdf21"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/apothic.snbt"
+hash = "33a7dd2be5d5c7ce2052ac801e72df0dbaf57232a1d0420d9810eeae7613516a"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/chemistry.snbt"
 hash = "687b9a88d1b989eac5b059ede32e50af7db43540faabf88fe8c3d7c27ecbe131"
 
@@ -34,7 +38,7 @@ hash = "267376752149b02c9b83e8493dada440a71283c365a52b2ceaaeaee9404551e9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
-hash = "7f1e88474eb963e547560444b35ca8d0c0fc33ba65fc90c34eb7f5a3f2eeb517"
+hash = "994cfe5db1e5eccb530d9d6ef47fb834cdd0cf342496b9461456f26f29165cc7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heat.snbt"
@@ -69,6 +73,10 @@ file = "config/ftbquests/quests/chapters/skills.snbt"
 hash = "88de36eb9371ec4a26793e94a0ff25f3116affdb44b64272125b14b8eb8f5293"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/spell_mods.snbt"
+hash = "2ad2f9870f7df7bcf0b990548b90f9a06b1655271741a7bf8b5c06ce7d9a07bd"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/survival.snbt"
 hash = "f208085bddbf8b671b2c67762b14554836a6174179c6f982d864e9f39c6b8388"
 
@@ -94,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4b2b61a9f3e530bb7a583e59b5f44b59976228b5eda908d175b534c8131d876f"
+hash = "24d87a9f4bba207f4ef118d260caef01d1c308ff23a3955340f35f395c10c8ee"
 
 [[files]]
 file = "mods/aether.pw.toml"
