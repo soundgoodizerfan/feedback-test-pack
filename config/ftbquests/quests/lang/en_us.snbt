@@ -518,6 +518,8 @@
 	quest.30E9A04098C3398A.title: "Belts, Not Shafts"
 	quest.30EF2F72EE3A2D0C.quest_desc: ["the machine-shop consumables, rolls, wire dies, welding dies, lathe bits, drill bits and abrasive wheels, come from &6&lmaterials treatise i&r. the lathe, drill press, rolling mill and wire drawer need both this and &d&o&nmechanical treatise i&r. yes, homework again."]
 	quest.30EF2F72EE3A2D0C.title: "Materials Treatise I"
+	quest.314FF69FD7040881.quest_desc: ["you were handed a book when you first joined the world. right click it to open the whole wiki in game: searchable pages, links between them, and live recipe cards. hold G over any item to open its page." "" "lose it and nothing is lost for good. leather, paper, string and an ink sac, laid out two wide and three tall, make another." "" "you keep it when you die."]
+	quest.314FF69FD7040881.title: "Unified Theory"
 	quest.31DA700788582C28.quest_desc: ["raw is no good and black is worse. take it off at the moment between." "" "raw food can carry something live. cooked through is safe, kept on it dries out, and hotter still it chars. the window is narrow and it is on a timer."]
 	quest.31DA700788582C28.title: "Just Right"
 	quest.3252873A0727ED8B.quest_desc: ["modules fitted to the dock, one per face, read goods on their way in and record the result with the goods. that record stays with them in their bay until a later delivery overwrites it. heads have the weaknesses they have on a belt and misread near a band edge, and a second head on the same property lowers the chance of a mistake." "" "some heads need an LV wire against the dock. optical readers and screens foul and want wiping."]

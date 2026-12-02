@@ -6,7 +6,7 @@ hash = "b23d21ea5382641cfb9847331f53765744b8ab6bc0b8c2b9388476576386526b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ages.snbt"
-hash = "f4787e879b3eca07a74fb60299fa35686fc2bbbc238b4bdf8a268c7c0e7bdf21"
+hash = "2434c87ccc2d68fb7cd327bab7ff35f8a0955273eb91247fc963228af8146646"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apothic.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "24d87a9f4bba207f4ef118d260caef01d1c308ff23a3955340f35f395c10c8ee"
+hash = "bc26c77717083b13b487a41e3ebe7d36a6e0d324044e8544453aafebf6f21d45"
 
 [[files]]
 file = "mods/aether.pw.toml"

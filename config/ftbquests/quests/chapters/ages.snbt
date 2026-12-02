@@ -27,6 +27,21 @@
 		}
 		{
 			dependencies: ["7A18478403772572"]
+			icon: { id: "feedback:unified_theory" }
+			id: "314FF69FD7040881"
+			shape: "circle"
+			tasks: [
+			{
+				id: "4ECF048A2D2AE539"
+				item: { count: 1, id: "feedback:unified_theory" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["7A18478403772572"]
 			icon: { id: "minecraft:flint" }
 			id: "4A10E1BFC1F0C7BC"
 			size: 1.80d
