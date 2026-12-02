@@ -192,13 +192,13 @@
 		}
 		{
 			dependencies: ["74E2CB341CE4E1E4"]
-			icon: { id: "feedback:bullet_mold" }
+			icon: { id: "feedback:pressed_mold" }
 			id: "5BBAB64A70CA5A5C"
 			shape: "circle"
 			tasks: [
 			{
 				id: "4EE5DEE9378013E6"
-				item: { count: 1, id: "feedback:bullet_mold" }
+				item: { count: 1, id: "feedback:pressed_mold" }
 				type: "item"
 			}
 			]

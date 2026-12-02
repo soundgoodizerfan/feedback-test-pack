@@ -253,7 +253,7 @@
 	quest.1743CB8B004AD83B.title: "Count the Fringes"
 	quest.18300EE5A546A45B.quest_desc: ["a drum on a vertical shaft blends powders and molten metals, and washes ore. needs &d&o&nchemical treatise i&r. it is a very serious washing machine."]
 	quest.18300EE5A546A45B.title: "The Mixer"
-	quest.18718D11B426AAC1.quest_desc: ["set bricks under a crucible and it catches the pour: four molds at once, or an open pool that sets to a block. notice that it does not know whether the last pour has set. it is optimistic like that."]
+	quest.18718D11B426AAC1.quest_desc: ["set bricks under a crucible and it catches the pour: four mold slots, or an open pool that sets to a block. notice that it does not know whether the last pour has set. it is optimistic like that."]
 	quest.18718D11B426AAC1.title: "Casting Basin"
 	quest.1873DFD1D676D245.quest_desc: ["&c&ochemical treatise iii: explosives opens the demolition charge.&r a &6&lcreeper pen&r can make a powder stronger than gunpowder. &c&obare powder will not burn under water, but a casing keeps it dry.&r" "" "warning: these hurt you as readily as anything else. the charge has no favourites."]
 	quest.1873DFD1D676D245.title: "Demolition"
@@ -643,7 +643,7 @@
 	quest.482E930D62D19277.title: "Materials Treatise II"
 	quest.483635807FBD0F9D.quest_desc: ["gas cells hold lift gas, a &6&lvent valve&r lets it out and a &6&lballast tank&r holds water as weight. a balloon, but with engineering." "" "&c&owarning: hydrogen and some other lift gases burn, and a burning envelope takes the ship with it.&r lift also thins to nothing near the top of the sky, so do not get ambitious."]
 	quest.483635807FBD0F9D.title: "Lighter than Air"
-	quest.4887BC2E781CC79F.quest_desc: ["set a controller into the wall of an open-topped box, 3 to &b9 blocks&r wide and deep and 2 to 9 high, built of blocks whose material stands heat, and the whole box becomes a vessel. items dropped in melt, with one charge slot for every floor cell (the screen scrolls), heat sources touching the floor and walls warm it, and a bigger box heats slowly and holds its heat. the weakest wall block sets the limit: past it that block wears, then breaks, and the melt runs out the hole." "" "a faucet set into the wall pours into a casting basin below it. the controller needs the engineering table, a hammer, rivets, bronze rods and a bronze plate; the faucet wants one bronze rod."]
+	quest.4887BC2E781CC79F.quest_desc: ["set a controller into the wall of an open-topped box, 3 to &b9 blocks&r wide and deep and 2 to 9 high, built of blocks whose material stands heat, and the whole box becomes a vessel. items dropped in melt, with one charge slot for every floor cell (the screen scrolls), heat sources touching the floor and walls warm it, and a bigger box heats slowly and holds its heat. the weakest wall block sets the limit: past it that block wears, then breaks, and the melt runs out the hole." "" "a drain set into the wall offers the melt, and a faucet against its outer face pours into the block directly below: a casting basin, casting table or tank. the controller needs the engineering table, a hammer, rivets, bronze rods and a bronze plate; the drain wants &6&lsmeltery&r bricks and a bronze plate; the faucet wants one bronze rod."]
 	quest.4887BC2E781CC79F.title: "Smeltery"
 	quest.48ABA1210FB734F6.quest_desc: ["the ground itself is hot here, and there is no water. go and see what a fire can do with it." "" "&c&owarning: the nether burns and cannot be quenched.&r bring your optimism, leave your water bucket."]
 	quest.48ABA1210FB734F6.title: "A Hotter Place"
@@ -681,8 +681,8 @@
 	quest.4DB13A508EF6750A.title: "Off the Floor"
 	quest.4E189D5AA01C6BC0.quest_desc: ["a cat's whisker touching a crystal passes current one way. seat a crystal, then right-click to step among spots on its face, and notice that some are dead and some are sharp. finding a good spot takes patience." "" "   &c&otoo much current burns a spot out.&r"]
 	quest.4E189D5AA01C6BC0.title: "The Whisker"
-	quest.4E78B7B716683E64.quest_desc: ["brick, stick, brick in a row. it fills from a crucible like the ingot mold, and what sets is a rod. notice the stick, doing its one job."]
-	quest.4E78B7B716683E64.title: "Rod Mold"
+	quest.4E78B7B716683E64.quest_desc: ["three bricks over two cobblestones. right-click a clay blank with any part or form of a material and the shape is pressed in, the pattern kept: a pressed mold, which breaks every pour. a pattern on the table poured with metal makes a metal mold, which lasts while its metal melts hotter than what it holds. a part's measurements come along, so a cast makes the same part in the melt's metal. notice that molds are no longer sold by shape."]
+	quest.4E78B7B716683E64.title: "Casting Table"
 	quest.4EE541AC01486CE2.quest_desc: ["a &6&ldifferential&r lets two outputs turn at different speeds and can be set to open, limited slip or locked. it is very good at being diplomatic."]
 	quest.4EE541AC01486CE2.title: "Differential"
 	quest.4F1E41836AC8629A.quest_desc: ["stand within reach of a hearth that is lit and holding heat." "" "the hearth keeps an anvil's stock warm, and keeps you warm too. it is a small domestic miracle."]
@@ -754,7 +754,7 @@
 	quest.5B32C0F8AADE715C.title: "Fertilizer"
 	quest.5B3DF54E8F8E2F79.quest_desc: ["a telescope is an &6&lobjective lens&r, an &6&leyepiece lens&r and a &6&ltelescope tube&r. the tube length matters, since it follows the focal lengths. measure twice, grumble once."]
 	quest.5B3DF54E8F8E2F79.title: "Grind a Lens"
-	quest.5BBAB64A70CA5A5C.quest_desc: ["a &6&lbullet mold&r, a ball mold or a hammered nugget makes bullets. shape matters: round nose, round ball, flat nose, pointed, hollow point. the bullet has a fashion sense. a soft slug is not shy about hardness: a brittle one that meets a harder block, armour or body can break into fragments thrown back off the face, and the round is spent. a bare skeleton or iron golem counts as bone or iron, so a harder bullet sends part of its damage through."]
+	quest.5BBAB64A70CA5A5C.quest_desc: ["a mold pressed from a bullet or ball, or a hammered nugget, makes bullets. shape matters: round nose, round ball, flat nose, pointed, hollow point. the bullet has a fashion sense. a soft slug is not shy about hardness: a brittle one that meets a harder block, armour or body can break into fragments thrown back off the face, and the round is spent. a bare skeleton or iron golem counts as bone or iron, so a harder bullet sends part of its damage through."]
 	quest.5BBAB64A70CA5A5C.title: "Cast a Bullet"
 	quest.5C0679CA97A25064.quest_desc: ["a &6&lcurrent sensor&r bolts to a cable face and lets a controller watch how much current passes, a nosy neighbor with a purpose. it needs &d&o&nelectrical treatise iii&r."]
 	quest.5C0679CA97A25064.title: "Read the Line"
@@ -790,8 +790,8 @@
 	quest.5FD512D276B299FE.title: "Charge Up"
 	quest.602A518B1C000E05.quest_desc: ["the belt slot piece: one plate and two leather. it holds up your dignity, more or less."]
 	quest.602A518B1C000E05.title: "Sash"
-	quest.6062E7D8E826525E.quest_desc: ["three bricks in a row. right-click a crucible with an empty mold to fill it. the most humble piece of equipment in the chapter."]
-	quest.6062E7D8E826525E.title: "Ingot Mold"
+	quest.6062E7D8E826525E.quest_desc: ["two clay balls pressed together. on its own it is a mold with no opinion yet. the most humble piece of equipment in the chapter."]
+	quest.6062E7D8E826525E.title: "Clay Blank"
 	quest.618D82E9909540F5.quest_desc: ["containers decide which dish you get. make a bowl, a plate or a skewer from stock. the plate is doing a lot of the work here."]
 	quest.618D82E9909540F5.title: "Bowls and Skewers"
 	quest.61E193D19E789F30.quest_desc: ["watch a creature take aim at you, and be somewhere else when it lets go. skeletons telegraph; the bow draw is the tell. frankly it is polite of them."]
