@@ -23,7 +23,7 @@
 			}
 			]
 			x: 0.0d
-			y: 9.2d
+			y: 12.6d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -40,7 +40,7 @@
 			}
 			]
 			x: 1.5d
-			y: 8.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["275AAB139DC9ADB6"]
@@ -57,7 +57,7 @@
 			}
 			]
 			x: 3.0d
-			y: 8.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["275AAB139DC9ADB6"]
@@ -74,7 +74,7 @@
 			}
 			]
 			x: 3.0d
-			y: 6.9d
+			y: 10.3d
 		}
 		{
 			dependencies: ["593BCBD996D0A8FC"]
@@ -90,7 +90,7 @@
 			}
 			]
 			x: 4.5d
-			y: 8.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -106,7 +106,7 @@
 			}
 			]
 			x: 1.5d
-			y: 10.3d
+			y: 13.8d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -122,7 +122,7 @@
 			}
 			]
 			x: 1.5d
-			y: 6.9d
+			y: 10.3d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16" "6AA47E0C6C42F0AF"]
@@ -138,7 +138,7 @@
 			}
 			]
 			x: 1.5d
-			y: 12.6d
+			y: 16.1d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -154,7 +154,170 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 8.0d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:thermometer" }
+			id: "7BE6A42EC1732792"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "03957E22E97EFAA3"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 14.9d
+		}
+		{
+			dependencies: ["7BE6A42EC1732792"]
+			icon: { id: "feedback:glyph_invert" }
+			id: "356CB64C79D2EE18"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "284EB91C813FDBCE"
+				item: { count: 1, id: "feedback:glyph_invert" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 14.9d
+		}
+		{
+			dependencies: ["7BE6A42EC1732792"]
+			icon: { id: "feedback:glyph_siphon_heat" }
+			id: "3E193617CF444A7B"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "09E4EFD409E699A9"
+				item: { count: 1, id: "feedback:glyph_siphon_heat" }
+				type: "item"
+			}
+			{
+				id: "252281B08C6F650B"
+				item: { count: 1, id: "feedback:glyph_threshold" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 16.1d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:glyph_strike" }
+			id: "537B6038A21E9C96"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "1DD880AC2C10FE74"
+				item: { count: 1, id: "feedback:glyph_strike" }
+				type: "item"
+			}
+			{
+				id: "36C64A1411690D12"
+				item: { count: 1, id: "feedback:glyph_torque" }
+				type: "item"
+			}
+			{
+				id: "5F59C6D6D77DFCD3"
+				item: { count: 1, id: "feedback:glyph_weld" }
+				type: "item"
+			}
+			{
+				id: "53BF1FA0108E1D5F"
+				item: { count: 1, id: "feedback:glyph_carve" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 6.9d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:glyph_pressurize" }
+			id: "24AA50BE1B77D926"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "57B21F299D63C116"
+				item: { count: 1, id: "feedback:glyph_pressurize" }
+				type: "item"
+			}
+			{
+				id: "081C6654B0A3C7F7"
+				item: { count: 1, id: "feedback:glyph_miasma" }
+				type: "item"
+			}
+			{
+				id: "5B7FA0F6B305A472"
+				item: { count: 1, id: "feedback:glyph_shroud" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 19.5d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:glyph_irradiate" }
+			id: "7B5D22C0C7A7DC28"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3A7CA4F3DA3B27B9"
+				item: { count: 1, id: "feedback:glyph_irradiate" }
+				type: "item"
+			}
+			{
+				id: "1CBD501BFC94034F"
+				item: { count: 1, id: "feedback:glyph_discharge" }
+				type: "item"
+			}
+			{
+				id: "1D639C0E815B7160"
+				item: { count: 1, id: "feedback:glyph_magnetize" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 5.8d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:glyph_weather" }
+			id: "1C2C2C09A76E9CED"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0D3744F6FF797859"
+				item: { count: 1, id: "feedback:glyph_weather" }
+				type: "item"
+			}
+			{
+				id: "2835E7CC96478F21"
+				item: { count: 1, id: "feedback:glyph_unstable_hop" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 20.7d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -170,7 +333,7 @@
 			}
 			]
 			x: 1.5d
-			y: 11.5d
+			y: 9.2d
 		}
 		{
 			dependencies: ["32A31887514A52C9"]
@@ -187,7 +350,7 @@
 			}
 			]
 			x: 3.0d
-			y: 11.5d
+			y: 9.2d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16" "16B971BDEB1EA601"]
@@ -203,7 +366,7 @@
 			}
 			]
 			x: 1.5d
-			y: 14.9d
+			y: 4.6d
 		}
 		{
 			dependencies: ["32A31887514A52C9"]
@@ -219,7 +382,7 @@
 			}
 			]
 			x: 3.0d
-			y: 12.6d
+			y: 8.0d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -236,7 +399,7 @@
 			}
 			]
 			x: 1.5d
-			y: 13.8d
+			y: 18.4d
 		}
 		{
 			dependencies: ["058C5A85753545F7"]
@@ -253,7 +416,7 @@
 			}
 			]
 			x: 3.0d
-			y: 13.8d
+			y: 18.4d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -269,7 +432,7 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 17.2d
 		}
 		{
 			dependencies: ["520D0673EE345B41"]
@@ -285,7 +448,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 17.2d
 		}
 		{
 			dependencies: ["35CC0262A8649057"]
@@ -301,7 +464,7 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 17.2d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16" "6AA47E0C6C42F0AF"]
@@ -317,7 +480,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 21.8d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -334,7 +497,7 @@
 			}
 			]
 			x: 1.5d
-			y: 9.2d
+			y: 12.6d
 		}
 		{
 			dependencies: ["26BEE83457B702AA"]
@@ -351,7 +514,7 @@
 			}
 			]
 			x: 3.0d
-			y: 10.3d
+			y: 13.8d
 		}
 		{
 			dependencies: ["26BEE83457B702AA"]
@@ -367,7 +530,7 @@
 			}
 			]
 			x: 3.0d
-			y: 9.2d
+			y: 12.6d
 		}
 		{
 			dependencies: ["681928F56971ADBB"]
@@ -383,7 +546,7 @@
 			}
 			]
 			x: 4.5d
-			y: 9.2d
+			y: 12.6d
 		}
 		{
 			dependencies: ["681928F56971ADBB"]
@@ -399,7 +562,7 @@
 			}
 			]
 			x: 4.5d
-			y: 10.3d
+			y: 13.8d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -415,7 +578,7 @@
 			}
 			]
 			x: 1.5d
-			y: 16.1d
+			y: 3.4d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -432,7 +595,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 23.0d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -448,7 +611,7 @@
 			}
 			]
 			x: 1.5d
-			y: 17.2d
+			y: 2.3d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16" "5D7FEC27507D5AD7"]
@@ -465,7 +628,7 @@
 			}
 			]
 			x: 1.5d
-			y: 1.1d
+			y: 24.1d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -481,7 +644,7 @@
 			}
 			]
 			x: 1.5d
-			y: 18.4d
+			y: 1.1d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -497,7 +660,7 @@
 			}
 			]
 			x: 1.5d
-			y: 0.0d
+			y: 25.3d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16" "6AA47E0C6C42F0AF"]
@@ -513,7 +676,7 @@
 			}
 			]
 			x: 1.5d
-			y: 19.5d
+			y: 0.0d
 		}
 	]
 }

@@ -42,7 +42,7 @@ hash = "994cfe5db1e5eccb530d9d6ef47fb834cdd0cf342496b9461456f26f29165cc7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heat.snbt"
-hash = "20c11c9fe8fb5f6a42196f716ebae4e141d90b8ba5c151e4a938c2d59f5f7943"
+hash = "06f16ac3e234859f3c4463012a99551afa3b762330c968c929134c853189056f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/logistics.snbt"
@@ -74,7 +74,7 @@ hash = "88de36eb9371ec4a26793e94a0ff25f3116affdb44b64272125b14b8eb8f5293"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/spell_mods.snbt"
-hash = "e6ad11a34ce9e58641fb3b5a6b001aba9348f89f675749971daee1558205685e"
+hash = "f4b7f998ce8782321fc4683ad7bcdaa8d164bbc0537de856ed330a515fccec0c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/survival.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "28728f0e4eefec0fcd5c259c1844792d87fdd9178c540ef03b4ada453bc61b01"
+hash = "4ecf6ec92d8ddd927230fe78b0ff1a6db7f9d766d33d81aca3ea455a2fd2ffba"
 
 [[files]]
 file = "mods/aether.pw.toml"

@@ -342,6 +342,8 @@
 	quest.1C01926EBDFE0F46.title: "Anchor: Spend Points"
 	quest.1C18A5FF6EC799A4.quest_desc: ["the frozen moon holds ilmenite, the crystal world beryl and tourmaline, and the End &6&lrheniite ore&r, a rare metal's ore."]
 	quest.1C18A5FF6EC799A4.title: "Ores Beyond"
+	quest.1C2C2C09A76E9CED.quest_desc: ["weather puts years on a surface: copper greens. cast on a creature, its worn or held magnetic metal corrodes, faster when wet. invert strips patina off copper." "" "unstable hop throws what it strikes a random way off, dropped items included. the destination is a surprise to everyone."]
+	quest.1C2C2C09A76E9CED.title: "Weather and Hop (Ars Nouveau)"
 	quest.1C3D6077724825EC.quest_desc: ["a Potion Jar takes a Feedback potion of a single effect and holds it as the matching vanilla potion, handing back the glass bottle."]
 	quest.1C3D6077724825EC.title: "Potion Jar (Ars Nouveau)"
 	quest.1CB4576B1D85EA64.quest_desc: ["wire a &6&lrefrigeration unit&r against a box and it holds near freezing with no ice. it needs the second &d&o&nchemical treatise&r and power. a condenser beside it takes the box to freezing food. the future, but with cables."]
@@ -394,6 +396,8 @@
 	quest.23D832ECD1F94909.title: "Eyes Open"
 	quest.23F92FAB0BBE247C.quest_desc: ["   &c&oburns Source drawn from a jar or link beside it and warms the thermal vessel it faces.&r &c&oit never turns Source into rotation or electricity, and it only burns while the vessel is cooler than its flame.&r"]
 	quest.23F92FAB0BBE247C.title: "Source Hearth (Ars Nouveau)"
+	quest.24AA50BE1B77D926.quest_desc: ["pressurize conjures air into a tank or pressure holder. &c&omiasma takes up a cloud of fumes, and cast where there is none it lets the held one go, or conjures a weak one.&r shroud raises a ball of inert gas: no fire, no breath, and vessels inside run their airless work." "" "&c&owarning: shroud takes your air too if your head is in it, and inverted it leaves a vacuum, which also hurts.&r invert makes pressurize bleed what is held and miasma only clear the air."]
+	quest.24AA50BE1B77D926.title: "Air Glyphs (Ars Nouveau)"
 	quest.24CB2C17D139EC9E.quest_desc: ["hold iron ore with charcoal in a vessel in the right band and it clots into a bloom full of slag. too hot and it takes carbon and turns to cast iron (the plain iron ingot), which is the wrong kind of overachieving."]
 	quest.24CB2C17D139EC9E.title: "Iron Bloom"
 	quest.24D1B8114133AE84.quest_desc: ["&6&lweapons treatise ii: firearms&r. opens guns, launchers, crossbows and fluid casters, plus magazines, the ammo belt and the reloading press. things get louder from here." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with weapons i held, find it in chests, or buy it from a villager at a high trade level. weaponsmiths sell all three weapons volumes."]
@@ -526,7 +530,7 @@
 	quest.30EF2F72EE3A2D0C.title: "Materials Treatise I"
 	quest.314FF69FD7040881.quest_desc: ["you were handed a book when you first joined the world. right click it to open the whole wiki in game: searchable pages, links between them, and live recipe cards. hold G over any item to open its page." "" "lose it and nothing is lost for good. leather, paper, string and an ink sac, laid out two wide and three tall, make another." "" "you keep it when you die."]
 	quest.314FF69FD7040881.title: "Unified Theory"
-	quest.31DA700788582C28.quest_desc: ["raw is no good and black is worse. take it off at the moment between." "" "raw food can carry something live. cooked through is safe, kept on it dries out, and hotter still it chars. the window is narrow and it is on a timer."]
+	quest.31DA700788582C28.quest_desc: ["raw is no good and black is worse. take it off at the moment between." "" "raw food can carry something live. cooked through is safe, kept on it dries out, and hotter still it chars. the window is narrow and it is on a timer." "" "taking it off is not the end of it. hot food keeps cooking in your pack or on the floor, and hot enough food will happily char there too."]
 	quest.31DA700788582C28.title: "Just Right"
 	quest.3252873A0727ED8B.quest_desc: ["modules fitted to the dock, one per face, read goods on their way in and record the result with the goods. that record stays with them in their bay until a later delivery overwrites it. heads have the weaknesses they have on a belt and misread near a band edge, and a second head on the same property lowers the chance of a mistake." "" "some heads need an LV wire against the dock. optical readers and screens foul and want wiping."]
 	quest.3252873A0727ED8B.title: "Reader Heads"
@@ -549,6 +553,8 @@
 	quest.351A81894454C177.title: "Lighter than Air"
 	quest.3542565DE58225E0.quest_desc: ["paper, an ink sac and an iron nugget make an &6&lunlearning token&r. use it to respec a tree you regret. every build has one of those."]
 	quest.3542565DE58225E0.title: "Change Your Mind"
+	quest.356CB64C79D2EE18.quest_desc: ["an augment that makes the effect before it do the opposite, where an honest opposite exists. it fits many of Ars Nouveau's own glyphs and some of Feedback's, and the spell book says what each does backward. &6&linvert&red smelt takes heat out." "" "where the opposite is another glyph's work, as with harm and heal, the cast pays the dearer mana. a second invert adds nothing. two wrongs make one wrong."]
+	quest.356CB64C79D2EE18.title: "Invert (Ars Nouveau)"
 	quest.35919F58D52D0DEC.quest_desc: ["open the brute tree and learn a node. grab is the root: take hold of what you hit. later nodes need their prerequisites first, and no amount of shoving changes that."]
 	quest.35919F58D52D0DEC.quest_subtitle: "Learn your first node."
 	quest.35919F58D52D0DEC.title: "Brute: First Node"
@@ -626,6 +632,8 @@
 	quest.3DD80F2973F8178B.title: "The Lift"
 	quest.3DFF5CDCFF5BDE56.quest_desc: ["some reactions only go when squeezed, much like some people. make a pressure vessel and contain it, and leave it a way out. &c&owarning: pump too much in and it bursts.&r it will not be gentle about it."]
 	quest.3DFF5CDCFF5BDE56.title: "Under Pressure"
+	quest.3E193617CF444A7B.quest_desc: ["siphon heat is cast twice: once to mark where heat comes from, then on what should receive it. heat only runs downhill, and the mark does not wait long. invert sends it from the second target into the first." "" "threshold lets the rest of the spell go on only if a dropped item or a thermal block reads at least &b200 Tu&r on a thermometer you carry. amplify and dampen move the mark, and invert wants it under. no thermometer, no opinion."]
+	quest.3E193617CF444A7B.title: "Heat Glyphs (Ars Nouveau)"
 	quest.3E306A1468ED2279.quest_desc: ["a &6&lvacuum dryer&r turns a potion into crystals that keep. needs &d&o&nchemical treatise ii&r. warning: it scorches above its limit, so no cranking it to see what happens."]
 	quest.3E306A1468ED2279.title: "Potion Salts"
 	quest.3E5A9F220E315BE6.quest_desc: ["machine heads are drawn at a blueprint table, shaped at a smithing table and put together in a crafting grid. three stations for one little head." "" "misuse wears the head, not the machine, which is generous of it. the edge must be harder than what it cuts."]
@@ -794,6 +802,8 @@
 	quest.521F4FBCFD71471D.quest_desc: ["&c&ochaos points come from causing a new kind of disorder on a target: burning, bleeding, blinding, tripping, stripping armor.&r each kind pays once per target. repeats pay less, and training dummies stop paying. mischief has diminishing returns, sadly." "" "make a note once you hold some points in the chaos tree."]
 	quest.521F4FBCFD71471D.quest_subtitle: "Earn your first points."
 	quest.521F4FBCFD71471D.title: "Chaos: Earn Points"
+	quest.537B6038A21E9C96.quest_desc: ["strike is a hammer blow from nowhere, for workpieces on the ground or on a station. torque kicks a turning part faster. weld joins what it strikes to what lies behind it. carve cuts a mote out of finespace or out of a block that can be cut." "" "inverted, torque brakes, weld cuts the weld and carve sets a mote from your pack. the shop has never been so lazy."]
+	quest.537B6038A21E9C96.title: "Workshop Glyphs (Ars Nouveau)"
 	quest.53D735D818749101.quest_desc: ["&6&lchemical treatise ii: heat and compression&r opens the gas &6&lcompressor&r. it moves gas only, and compressing heats the gas, because physics likes to bill you twice. naphtha vapor is the one to watch."]
 	quest.53D735D818749101.title: "Squeeze"
 	quest.53F81065C2898257.quest_desc: ["a &6&lrotary bearing&r turns whatever you build in front of it. right-click with an empty hand to bring the built piece to life, and again to put it back, like a tiny frankenstein switch." "" "sneak-use cycles its role: turn with the shaft, steer, or work as a roll, pitch or yaw surface." "" "a bearing with nothing to build from, but another body right in front of it, hinges that body as it stands. a held arm can have a second point of support, and putting this one back only lets go."]
@@ -1088,6 +1098,8 @@
 	quest.75C360542D507892.title: "Hotter than Fire"
 	quest.75F093FE062CF6EE.quest_desc: ["steam cracking naphtha gives ethylene, and ethylene under pressure with a catalyst becomes polyethylene melt. polyester and ptfe are longer branches, for when you want a hobby."]
 	quest.75F093FE062CF6EE.title: "Polymers"
+	quest.766A33C4AD7E91F1.quest_desc: ["heat does not care where you put the thing. a hot stack goes on cooking on the ground, in your pocket or in a chest, for as long as it stays hot enough. food does it, and so does work that turns one item into one item with heat alone." "" "a hold that cools before it is done slips back. what finished in a shut chest shows it once handled. melts, reactions and anything fussy about its air or stirring still want a vessel."]
+	quest.766A33C4AD7E91F1.title: "Still Cooking"
 	quest.76765F09BC05E3C5.quest_desc: ["the &6&lcryocooler&r liquefies air in stages, and colder stages separate nitrogen, argon and helium. needs &d&o&nchemical treatise ii&r. helium is the safe lift gas, the one that will not set anything on fire."]
 	quest.76765F09BC05E3C5.title: "Cold Snap"
 	quest.7683F232CBDE1400.quest_desc: ["copper takes a second metal and turns the color of gold. not tin this time. about two parts copper to one of zinc. alchemists would be thrilled, and slightly offended."]
@@ -1140,8 +1152,12 @@
 	quest.7B4C23CED4A90337.title: "Point Taken"
 	quest.7B5346F28EFB8F55.quest_desc: ["soul oil seeps in the nether, or can be retorted from soul sand in the reactor. &c&oit burns hot and brings its own oxygen, so it does not need your permission to burn.&r"]
 	quest.7B5346F28EFB8F55.title: "Soul Cooking"
+	quest.7B5D22C0C7A7DC28.quest_desc: ["&c&oirradiate conjures a dose of radiation; linings and heavy armour stop part of it.&r discharge throws an arc that wet feet and metal armour take worse, and wiring takes as a surge. magnetize drags whatever carries magnetic metal, worn, held or lying loose, unless it is past its curie point." "" "   &c&owarning: your own iron answers magnetize too, and the hot spot that extend time leaves behind irradiate does not spare its author.&r"]
+	quest.7B5D22C0C7A7DC28.title: "Dangerous Glyphs (Ars Nouveau)"
 	quest.7B83BC138D2C2F7A.quest_desc: ["&c&oa tank, a nozzle, a receiver and a valve throw water, hot fluid or burning fluid.&r under a minimum pressure nothing leaves the nozzle. needs &d&o&nweapons treatise ii&r." "" "&c&oburning fluid and hot fluid scald the caster as readily as the target.&r it is not picky about who it is angry at."]
 	quest.7B83BC138D2C2F7A.title: "Fluid Caster"
+	quest.7BE6A42EC1732792.quest_desc: ["the Smelt glyph no longer swaps one item for another. it delivers a dose of heat from a spell flame, shared among what it strikes. machines, loose items and stored items warm toward the flame and cook as hot things do. &c&ocreatures burn, ice melts and what burns catches.&r" "" "amplify brings more heat from a hotter flame, dampen a gentler one. aoe and pierce reach further and spread it thinner. sensitive heats only dropped items, for those who like their walls unlit."]
+	quest.7BE6A42EC1732792.title: "Smelt Brings Heat (Ars Nouveau)"
 	quest.7C053E54FFEF4495.quest_desc: ["a &6&lcontroller&r reads cards and signals and tells machines what to do. &d&o&nmechanical treatise ii&r covers it. finally, something in this pack that takes orders."]
 	quest.7C053E54FFEF4495.title: "Controller"
 	quest.7D0106CA2B287909.quest_desc: ["several cells wired in series push harder, like a very patient choir. pack them and notice how many it takes to climb a band."]

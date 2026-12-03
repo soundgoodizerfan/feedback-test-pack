@@ -46,7 +46,23 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 1.1d
+		}
+		{
+			dependencies: ["10A4E51862D9F0AD"]
+			icon: { id: "feedback:thermometer" }
+			id: "766A33C4AD7E91F1"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "75B6F4C833D51D40"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 1.1d
 		}
 		{
 			dependencies: ["188F986CFD3165A7"]
@@ -63,7 +79,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["188F986CFD3165A7"]
@@ -78,7 +94,7 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 2.3d
 		}
 		{
 			dependencies: ["188F986CFD3165A7"]
