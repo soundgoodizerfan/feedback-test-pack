@@ -52,7 +52,7 @@
 	quest.001F833861288838.title: "Relay Station"
 	quest.0023AC4B0A98ED49.quest_desc: ["a &6&lpropeller&r on a turning shaft pushes a craft through air. facing up it becomes a rotor. blade tips that run too fast wear out, and the reaction torque rolls the craft. the aircraft is not thrilled about this either."]
 	quest.0023AC4B0A98ED49.title: "Propeller"
-	quest.00307DA01672DCDE.quest_desc: ["the frozen blade, stormlander, philosopher's mace and dark scythe can be rebuilt as parts, with hammer, mace and scythe designs for the heavy ones. a few abilities, such as the blade of ender's dash, do not survive. becoming a lich halves the trained stamina bar."]
+	quest.00307DA01672DCDE.quest_desc: ["the frozen blade, stormlander, philosopher's mace, dark scythe, blade of ender, death scythe, great hammer and bonehead hammer can be rebuilt as relic parts. a found one converts. becoming a lich halves the trained stamina bar." "" "the blade of ender still hops back on use, charges if you are sprinting, marks what it hits and throws a void slash on a full swing. the death scythe throws its own slash and saps. the slashes cost stamina. the great hammer smashes whatever stands beside its target, and the bonehead hammer also drags the neighbours in. a machine head can smash, pull and sap, but it cannot dash or slash."]
 	quest.00307DA01672DCDE.title: "Goety Relics"
 	quest.00B0D32E99DABB35.quest_desc: ["where a robot rests and recharges. a bed, in other words, with extra steps."]
 	quest.00B0D32E99DABB35.title: "Robot Dock"
@@ -109,11 +109,13 @@
 	quest.057F4A942EFF432B.title: "Slept Through"
 	quest.058C5A85753545F7.quest_desc: ["a sensor beside a Cursed Cage: the share of its soul ceiling, whether any soul is held, and the fill in fourteenths. it is made at a ritual site."]
 	quest.058C5A85753545F7.title: "Soul Gauge (Goety)"
+	quest.0598499AA1F7971F.quest_desc: ["some metals refuse to share a melt. lead &6&lwill not mix&r with zinc, aluminium, iron or steel. bismuth refuses zinc and aluminium, cadmium refuses aluminium, and silver and magnesium refuse iron and steel." "" "when no alloy names a mix holding such a pair, it settles into layers in a heated vessel such as a crucible or smeltery, the densest at the bottom. the crucible and smeltery screens show them, and a pour takes the top one. a layer that is itself no named alloy will not pour. oil and water, but heavier."]
+	quest.0598499AA1F7971F.title: "Will Not Mix"
 	quest.05F0FF3B164E5E8A.quest_desc: ["powder, a barrel and a steady hand (the hand is the hard part). shape the parts at a smithing table, woodworking table or stonecutter and assemble a gun at the engineering table." "" "guns are a tool type, not a list of items. see the weapons chapter for the road there."]
 	quest.05F0FF3B164E5E8A.title: "Armed"
 	quest.06419F0120483C04.quest_desc: ["&d&o&nelectrical treatise iii&r covers tubes, resonators, controllers and the first real circuits. this is where things start to look like a plan."]
 	quest.06419F0120483C04.title: "Treatise: Circuits"
-	quest.0645C3FC0A5F009A.quest_desc: ["some alloys only come right with nothing pulling the melt apart. an aluminium and lead melt in a thermal vessel standing in the gap resolves into aluminium lead. on the ground it gives nothing." "" "vessels in the gap or the end run airless, so nothing oxidises away. notice what that does to your yields."]
+	quest.0645C3FC0A5F009A.quest_desc: ["some alloys only come right with nothing pulling the melt apart. an aluminium and lead melt in a thermal vessel standing in the gap resolves into aluminium lead. on the ground the two only settle into layers, the lead underneath." "" "vessels in the gap or the end run airless, so nothing oxidises away. notice what that does to your yields."]
 	quest.0645C3FC0A5F009A.title: "Casting in Free Fall"
 	quest.066B5DC285AD9E16.quest_desc: ["hub for the spell mods Feedback talks to. each branch below only does anything when that mod is in the pack. none of it is required."]
 	quest.066B5DC285AD9E16.title: "Other Magics"
@@ -234,7 +236,7 @@
 	quest.11B76452AAC87C22.title: "Piece Work"
 	quest.122964D6E3EF1395.quest_desc: ["a table with three dials in place of shelves: Eterna, Quanta, Arcana."]
 	quest.122964D6E3EF1395.title: "Raven Enchanting Table"
-	quest.1254399AA9932213.quest_desc: ["a glyph that reads temperature, scribed from cheap gauge parts rather than real instruments. cast at a vessel it shows the reading; struck on a Spell Receiver it writes the figure of the block behind the face."]
+	quest.1254399AA9932213.quest_desc: ["a glyph that reads what it strikes, scribed from cheap gauge parts rather than real instruments. plain, it reads temperature, and it is never finer than the instruments you carry. struck on a Spell Receiver it writes the temperature of the block behind the face, and nothing else." "" "augments change the question: AOE asks mass, Pierce pressure, Amplify fill, Dampen wear and Extend Time how fast it warms or cools. they stack, and Sensitive makes the figures finer. nosiness, itemised."]
 	quest.1254399AA9932213.title: "Glyph of Gauge (Ars Nouveau)"
 	quest.127CF99D498EEF14.quest_desc: ["write an effect in a script that is not yours. the enchanting table writes attunements onto single parts; nothing is rolled, so the dice can stay home."]
 	quest.127CF99D498EEF14.title: "Say the Magic Word"
@@ -246,7 +248,7 @@
 	quest.14029D9CB93784EC.title: "Soul Coil (Goety)"
 	quest.14B1566ACCB6016D.quest_desc: ["a sensor that reads the mana of the nearest player in reach: how full, and whether anyone is there. it reads the pool that is real under the current mana mode."]
 	quest.14B1566ACCB6016D.title: "Ward Gauge (Iron's Spells)"
-	quest.14BEAAFB50388969.quest_desc: ["a wheel is a tire hub inside a body turned by a rotary bearing. a hub fixed to a body with no bearing is not a wheel, it is a decoration." "" "tires are shaped from stock with a tire trait such as rubber. they wear with distance and skidding, so show-offs pay more."]
+	quest.14BEAAFB50388969.quest_desc: ["a block-sized tire hub with a tire, on a lifted body, is a wheel. a shaft along its axle drives it and pushes the body, no bearing required. the hub has been promoted from decoration." "" "a fine hub, placed as a voxel, still wants a body turned by a rotary bearing. block-sized hubs do not yet take a bearing's brake or wear their tread." "" "tires are shaped from stock with a tire trait such as rubber. on fine hubs they wear with distance and skidding, so show-offs pay more."]
 	quest.14BEAAFB50388969.title: "Wheels"
 	quest.14F4F19F812A9F3C.quest_desc: ["&6&lexperience treatise ii: taps&r. opens the ore, trade and smelter taps, catalyst tap and sculk relay. plumbing, but for enthusiasm." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with experience i held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.14F4F19F812A9F3C.title: "Experience Treatise II"
@@ -273,7 +275,7 @@
 	quest.16B971BDEB1EA601.title: "Hold the Line"
 	quest.16F50C5464E88E5B.quest_desc: ["touch a live conductor, and walk away from it. preferably upright." "" "&c&oa powered cable shocks anyone who grabs it bare.&r insulation and rated gloves are what stand between you and the current, so consider them friends."]
 	quest.16F50C5464E88E5B.title: "Live Wire"
-	quest.17276AB97B8C1916.quest_desc: ["the magehunter, spellbreaker, amethyst rapier and keeper's flamberge can be rebuilt as blade parts, and their spell resistance and cooldown bonuses survive the conversion."]
+	quest.17276AB97B8C1916.quest_desc: ["the magehunter, spellbreaker, amethyst rapier and keeper's flamberge can be rebuilt as blade parts, and their spell resistance and cooldown bonuses survive the conversion." "" "relic parts also come from the hellrazor, misery, the boreal blade, the twilight gale, the legionnaire flamberge, the tarnished crown and the infernal sorcerer chestplate. a found one converts, or the part is drawn at the engineering table with hammer and file, &d&o&nweapons treatise&r in hand. the first four hold a spell of their own, and the gale can also be thrown: hold use, let go, then give it ten seconds." "" "the flamberge adds armor in the hand. the infernal plate feeds mana and spell power, and fire magic cast while wearing it stacks immolation. the crown is generous with mana and makes your blows weaker. royalty has terms."]
 	quest.17276AB97B8C1916.title: "Spell Blades (Iron's Spells)"
 	quest.1743CB8B004AD83B.quest_desc: ["an &6&linterferometer&r counts light fringes to read a length a hundred times finer than calipers. carry it and every length figure a part shows prints to the finer step. it reads nothing else, is hand-held and needs no battery. made at the engineering table, and it needs &d&o&nelectrical treatise iv&r: lasers."]
 	quest.1743CB8B004AD83B.title: "Count the Fringes"
@@ -449,14 +451,18 @@
 	quest.2949F54C63C68B4B.title: "Weapons Treatise III"
 	quest.2984609CA157C059.quest_desc: ["&c&oa leyden jar holds charge and releases it as a burst.&r charge leaks away on its own, so use it soon, before it loses interest. a jar of radioactive glass leaks faster, since the glass ionises the gas inside." "" "   &c&owarning: a jar rated mv or above shocks you while charged, and a jar fed a band above its rating cracks and shocks everything nearby.&r"]
 	quest.2984609CA157C059.title: "Store the Charge"
+	quest.29B83149265D73B3.quest_desc: ["both saps count as polymers. they make pipe, grips and cable insulation rated for high voltage, but no ingots, plates or rods. neither is fond of heat."]
+	quest.29B83149265D73B3.title: "Runic and Cursed Sap (Malum)"
 	quest.29F505259DD46349.quest_desc: ["some food wants hours and more than one ingredient. patience, as a recipe." "" "a &6&lstockpot&r cooks a batch as one mixture, including modded fruit, vegetables, meat and grain. while there is water it stays at boiling; boil it dry and it climbs fast. so top it up, or watch it become a problem."]
 	quest.29F505259DD46349.title: "Slow Simmer"
-	quest.2A33FE8D79515479.quest_desc: ["there is no iron sword, only a blade of one metal on a grip of another. shape a head at the smithing table, a handle at the woodworking table (or a stone head at the stonecutter), add a binding, and put them together in the crafting grid." "" "names follow measurements. one blade is a knife, a sword, a spear or a glaive according to its length and the haft under it, and one hammer head is a small bench tool, a fighting maul or a machine's striker according to size and handle." "" "a handle or stone head is made in a session, not one click. with an axe in the woodworking table's slot, aim at the ghost cut line, hold to charge and let go to swing: more charge shakes the landing marker more, and too light a swing does not cut through. with a saw (at the woodworking table, or the stonecutter's saw), hold and draw the piece through the blade steadily along the guide. set the piece's orientation first if you like, or press Auto for a quick, sloppy job. a better session keeps the part nearer the aimed dimensions. plain planks, slabs and vanilla stonecutting stay one click." "" "pick the pieces for what they are made of: hardness, mass and balance decide what the tool does. yes, there is homework."]
+	quest.2A33FE8D79515479.quest_desc: ["there is no iron sword, only a blade of one metal on a grip of another. shape a head at the smithing table, a handle at the woodworking table (or a stone head at the stonecutter), add a binding, and put them together in the crafting grid." "" "names follow measurements. one blade is a knife, a sword, a spear or a glaive according to its length and the haft under it, and one hammer head is a small bench tool, a fighting maul or a machine's striker according to size and handle." "" "a handle or stone head is made in a session, not one click. with an axe in the woodworking table's slot, aim at the ghost cut line, hold to charge and let go to swing: more charge shakes the landing marker more, and too light a swing does not cut through. with a saw (at the woodworking table, or the stonecutter's saw), hold and draw the piece through the blade steadily along the guide. set the piece's orientation first if you like, or press Auto for a quick, sloppy job. a better session keeps the part nearer the aimed dimensions. plain planks, slabs and vanilla stonecutting stay one click." "" "pick the pieces for what they are made of: hardness, mass and balance decide what the tool does. yes, there is homework." "" "a tip that expands unlike its head strains the join when the piece swings hot, and the tool loses condition."]
 	quest.2A33FE8D79515479.title: "A Head on a Handle"
 	quest.2A506440198D8ACC.quest_desc: ["a &6&llaser&r seats a crystal that lases, such as ruby or emerald, and wants an mv line. &c&oswitched on, by a controller switch card or redstone, it fires a beam that cuts blocks by hardness and burns whatever lives in it.&r switched off, it only measures the distance ahead." "" "a firing laser also marks made parts lying in its beam, stamping their axes exact." "" "notice that the crystal heats while it fires and cracks if you push it, so hard cuts are done in pulses. made at the engineering table, and it needs &d&o&nelectrical treatise iv&r: lasers."]
 	quest.2A506440198D8ACC.title: "Light, Pumped"
 	quest.2A6AB12936D97AE4.quest_desc: ["an &6&lelectroscope&r tells you the band of a line and a &6&lgalvanometer&r its current. neither is required, but guessing on a live line is how you get hurt." "" "&c&owarning: touching either to a bare live wire shocks you.&r the tool is not a magic wand."]
 	quest.2A6AB12936D97AE4.title: "Meter Everything"
+	quest.2A71F1F56C886C5B.quest_desc: ["use one corner, then another, and everything in the box between becomes one weld group, up to &b32 blocks&r a side. a bearing with a welded front moves that group alone, and the lift keeps it together, gaps and all." "" "sneak-use something welded to cut its whole group. &d&o&nmechanical treatise i&r covers the tool." "" "used across two physics bodies, it joins them into one. they need to be nearly lined up, and a body hanging on a bearing cannot be the one that gives way. used between a body and the ground, the body becomes ordinary blocks again."]
+	quest.2A71F1F56C886C5B.title: "Weld Tool"
 	quest.2A7C1AE7ABA3D9A6.quest_desc: ["&6&lnuclear treatise i: reactors and fuel&r. opens the gas centrifuge, the chemical reactor, the fission reactor core and fuel rods. read it with respect, and possibly from a distance." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with chemical ii and electrical ii held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.2A7C1AE7ABA3D9A6.title: "Nuclear Treatise I"
 	quest.2A91852D562C237F.quest_desc: ["a barbed spear on a lanyard from the wrist. needs &d&o&nweapons treatise i&r: blades and heads. it comes back, which is more than can be said for most borrowed tools."]
@@ -476,7 +482,7 @@
 	quest.2C349A27B29FDEF0.title: "Anchor: Earn Points"
 	quest.2C4866A70BAB0533.quest_desc: ["exosuit upgrades are modules built from casing, wiring and attachments: optic, filter, thermal, plating, actuator, spring, tread, thruster, coil, dispenser. needs &d&o&nrobotics treatise i&r: &6&lsuit module&rs. it reads like a shopping list for a very odd shopper."]
 	quest.2C4866A70BAB0533.title: "Suit Module"
-	quest.2C5CEEB3B7CAC1AE.quest_desc: ["iesnium tools uncover otherworld blocks. spirit attuned crystal in a dowsing needle lengthens its reach."]
+	quest.2C5CEEB3B7CAC1AE.quest_desc: ["a modular tool with a part of iesnium or another Occultism material uncovers otherworld blocks, and digging with it takes a covered one whole. a bench knife with such a part takes the head of a player it kills. spirit attuned crystal in a dowsing needle lengthens its reach."]
 	quest.2C5CEEB3B7CAC1AE.title: "Iesnium and Spirit Crystal (Occultism)"
 	quest.2C5DAA4A49E4E758.quest_desc: ["hold a sharp telescope on a planet on a clear night and see it as a disc. a small disc, but a real one. the End's gas giant is the biggest and slowest of them, and shows at the lowest magnification, around 6x." "" "keep the planet in the middle of the view. planets come back on their own schedule, so be patient. they are not on your clock." "" "the sky notebook keeps a line for each planet you have sighted, saying when its next transfer window opens, or that it is open now. it is only a note; nothing depends on it."]
 	quest.2C5DAA4A49E4E758.title: "A Light That Wanders"
@@ -512,7 +518,7 @@
 	quest.30A38593274786FF.title: "Spent Fuel"
 	quest.30AAC9DE9C6AEC18.quest_desc: ["many parts want a &d&o&ntreatise&r on the shelf before you can draw or assemble them. &d&o&ntreatises&r are kept, never used up, and each volume stands alone, so no cliffhangers." "" "&6&lmechanical treatise i&r covers engines, flywheels, bearings, clutches, the steam engine, the mechanical hammer and press, and the machines of the shop. it is a lot of reading for a book about spinning things."]
 	quest.30AAC9DE9C6AEC18.title: "Mechanical Treatise I"
-	quest.30BCCB533161179C.quest_desc: ["make a &6&lgas tank&r. &c&ohoop bands and a relief valve can be fitted as add-ons, and a compressor can fill a tank past its danger line.&r note what happens if you try. it is educational, in the way a dropped anvil is educational."]
+	quest.30BCCB533161179C.quest_desc: ["make a &6&lgas tank&r. &c&ohoop bands and a relief valve can be fitted as add-ons, and a compressor can fill a tank past its danger line.&r note what happens if you try. it is educational, in the way a dropped anvil is educational." "" "hoop bands are not a shrunk-on hoop, and a shell can carry both. bands that expand unlike the shell under them strain the joint on a big temperature swing, here as on a pressure vessel or boiler."]
 	quest.30BCCB533161179C.title: "Hold the Gas"
 	quest.30E9A04098C3398A.quest_desc: ["when the machine is too far for a shaft, a &6&lbelt&r between two pulleys carries the turning instead. the long-distance relationship of mechanics." "" "a belt only carries so much. past that it slips, so the driven side slows down. slipping is also what wears a belt out, so it is not a free lunch."]
 	quest.30E9A04098C3398A.title: "Belts, Not Shafts"
@@ -584,7 +590,7 @@
 	quest.3B1368368B9BFE0C.title: "Cut It Off"
 	quest.3B15B7A6610DB1B4.quest_desc: ["a small battery-powered crawler built from a chassis, a drive and a tool head. it needs a battery and a punch card with its program. needs &6&lrobot&rics &d&o&ntreatise ii&r: &6&lrobot&rs. it is small, earnest and not very bright."]
 	quest.3B15B7A6610DB1B4.title: "Robot"
-	quest.3B2F5F1ED31BB62F.quest_desc: ["the Enchanter's Sword can be rebuilt as a blade part. a blow from a modular weapon carrying an Ars spell casts that spell on whatever it hit."]
+	quest.3B2F5F1ED31BB62F.quest_desc: ["the Enchanter's Sword can be rebuilt as a blade part, and the blade can also be made at the engineering table with &d&o&nWeapons Treatise I&r. a modular build carrying that blade takes a spell on a Scribe's Table, by the sword's own scribing rules. a blow from a modular weapon carrying an Ars spell casts that spell on whatever it hit."]
 	quest.3B2F5F1ED31BB62F.title: "Enchanter's Sword (Ars Nouveau)"
 	quest.3B54FD369A3E9261.quest_desc: ["paper and crafting tables make the table where drawings are made. it shows a build's figures before you commit to it, and blueprints can be copied. a village house chest will now and then hold a ready-made starter design, if you would rather not trade for one. measure twice, craft once."]
 	quest.3B54FD369A3E9261.title: "Blueprint Table"
@@ -616,7 +622,7 @@
 	quest.3DB4F595FC177F18.title: "Market Cross"
 	quest.3DBAA307E2DEF9E1.quest_desc: ["&d&o&nnuclear treatise i&r covers reactors, fuel and enrichment. studying it needs &d&o&nchemical treatise ii&r and &d&o&nelectrical treatise ii&r held. light reading, with prerequisites."]
 	quest.3DBAA307E2DEF9E1.title: "Treatise: Reactors and Fuel"
-	quest.3DD80F2973F8178B.quest_desc: ["&6&lthe lift&r picks up a build and makes it a single moving thing. build on top of it so that it touches nothing else, then right-click to &6&llift&r. a lifted build can be set down again as blocks, so nothing is permanent, least of all your mistakes."]
+	quest.3DD80F2973F8178B.quest_desc: ["&6&lthe lift&r picks up a build and makes it a single moving thing. build on top of it so that it touches nothing else, then right-click to &6&llift&r. a lifted build can be set down again as blocks, so nothing is permanent, least of all your mistakes." "" "it remembers the order your bearings were assembled in. lower a vehicle, lift it again, and they come back in that order. a bearing you put back by hand is forgotten."]
 	quest.3DD80F2973F8178B.title: "The Lift"
 	quest.3DFF5CDCFF5BDE56.quest_desc: ["some reactions only go when squeezed, much like some people. make a pressure vessel and contain it, and leave it a way out. &c&owarning: pump too much in and it bursts.&r it will not be gentle about it."]
 	quest.3DFF5CDCFF5BDE56.title: "Under Pressure"
@@ -647,6 +653,8 @@
 	quest.41C2D8147187DAF1.title: "Gearbox"
 	quest.41CB250A07BD36AF.quest_desc: ["get &6&la timer&r. notice how long it runs after a wind, and what it can switch: clutches, valves and breakers among them. a tiny clockwork boss."]
 	quest.41CB250A07BD36AF.title: "A Timer"
+	quest.4201BF82B2FED8EB.quest_desc: ["a hoop is a metal ring, turned from a pipe on the lathe. heated in tongs and put on a piece clamped in a vice, it cools tight around it. one that is too cool will not go on, and a new hoop replaces the old one, which is lost." "" "a gun's chamber takes more pressure, at the price of weight. a pressure vessel, boiler or gas tank, hooped as an item before it is placed, holds more. a handled tool wears more slowly. a hotter fit and a stronger ring grip harder." "" "warning: a ring that expands more than the part under it slackens when the whole piece is hot, and working it slack wears it. a very hot ring also chars a wooden handle on the way on."]
+	quest.4201BF82B2FED8EB.title: "Shrink to Fit"
 	quest.42077C44CFE51F02.quest_desc: ["stack a &6&lreboiler&r, heated from below, with at least one &6&lcolumn tray&r. crude splits by boiling point into naphtha, kerosene and diesel." "" "warning: an open hot vessel past the flash point makes a flash fire. close the lid, or enjoy the eyebrow situation."]
 	quest.42077C44CFE51F02.title: "Distillation"
 	quest.421F33D73E72DEFD.quest_desc: ["every hammer head staggers by the weight of its blow. fall onto something to smash it, or swing fully charged at the top of a block while standing to slam a ring of shove out of the ground." "" "smash and slam grow with the head's mass and cost stamina to match. short of it, the blow lands plain, and a light head makes no ring at all. a small striking face goes through armor instead. big and small, each with its own way of being rude."]
@@ -709,7 +717,7 @@
 	quest.482E930D62D19277.title: "Materials Treatise II"
 	quest.483635807FBD0F9D.quest_desc: ["gas cells hold lift gas, a &6&lvent valve&r lets it out and a &6&lballast tank&r holds water as weight. a balloon, but with engineering." "" "&c&owarning: hydrogen and some other lift gases burn, and a burning envelope takes the ship with it.&r lift also thins to nothing near the top of the sky, so do not get ambitious."]
 	quest.483635807FBD0F9D.title: "Lighter than Air"
-	quest.4887BC2E781CC79F.quest_desc: ["set a controller into the wall of an open-topped box, 3 to &b9 blocks&r wide and deep and 2 to 9 high, built of blocks whose material stands heat, and the whole box becomes a vessel. items dropped in melt, with one charge slot for every floor cell (the screen scrolls), heat sources touching the floor and walls warm it, and a bigger box heats slowly and holds its heat. the weakest wall block sets the limit: past it that block wears, then breaks, and the melt runs out the hole." "" "a drain set into the wall offers the melt, and a faucet against its outer face pours into the block directly below: a casting basin, casting table or tank. the controller needs the engineering table, a hammer, rivets, bronze rods and a bronze plate; the drain wants &6&lsmeltery&r bricks and a bronze plate; the faucet wants one bronze rod."]
+	quest.4887BC2E781CC79F.quest_desc: ["set a controller into the wall of an open-topped box, 3 to &b9 blocks&r wide and deep and 2 to 9 high, built of blocks whose material stands heat, and the whole box becomes a vessel. items dropped in melt, with one charge slot for every floor cell (the screen scrolls), heat sources touching the floor and walls warm it, and a bigger box heats slowly and holds its heat. the weakest wall block sets the limit: past it that block wears, then breaks, and the melt runs out the hole." "" "a drain set into the wall offers the melt, and a faucet against its outer face pours into the block directly below: a casting basin, casting table or tank. the controller needs the engineering table, a hammer, rivets, bronze rods and a bronze plate; the drain wants &6&lsmeltery&r bricks and a bronze plate; the faucet wants one bronze rod." "" "a melt that has settled into layers gives a drain the layer standing at the drain's own height in the wall, or the top one if the melt sits lower."]
 	quest.4887BC2E781CC79F.title: "Smeltery"
 	quest.48ABA1210FB734F6.quest_desc: ["the ground itself is hot here, and there is no water. go and see what a fire can do with it." "" "&c&owarning: the nether burns and cannot be quenched.&r bring your optimism, leave your water bucket."]
 	quest.48ABA1210FB734F6.title: "A Hotter Place"
@@ -725,7 +733,7 @@
 	quest.4A9F5BB8C3BA0D7E.title: "Enchanting Table"
 	quest.4ABFA74C87F277EC.quest_desc: ["an &6&lelectromagnet&r pulls dropped iron and steel toward it, and shoves diamagnetic material away. magnetism comes in strengths: weakly magnetic things such as nickel drift in more slowly. make one and watch what it picks up. it has strong opinions." "" "warning: it is built for lv. feeding it more only wears it down. it needs &d&o&nelectrical treatise ii&r."]
 	quest.4ABFA74C87F277EC.title: "Iron Hunter"
-	quest.4B3E8636338ECF59.quest_desc: ["current through a bath pulls metal out of solution. an &6&lelectrolytic cell&r can refine an alloy back to a pure metal or plate one metal onto another, a spa day for ingots." "" "hang the anode, fill the bath with water, acid or lye, and keep to lv. it needs both &d&o&nchemical treatise i&r and &d&o&nelectrical treatise i&r."]
+	quest.4B3E8636338ECF59.quest_desc: ["current through a bath pulls metal out of solution. an &6&lelectrolytic cell&r can refine an alloy back to a pure metal or plate one metal onto another, a spa day for ingots." "" "hang the anode, fill the bath with water, acid or lye, and keep to lv. it needs both &d&o&nchemical treatise i&r and &d&o&nelectrical treatise i&r." "" "warning: on a modular piece, a coat that expands unlike the metal under its main wearing part crazes under big temperature swings, a little more with each fresh heating."]
 	quest.4B3E8636338ECF59.title: "Plating and Refining"
 	quest.4B40D895308340D8.quest_desc: ["Built from parts, not picked from a list."]
 	quest.4B40D895308340D8.title: "Weapons"
@@ -788,7 +796,7 @@
 	quest.521F4FBCFD71471D.title: "Chaos: Earn Points"
 	quest.53D735D818749101.quest_desc: ["&6&lchemical treatise ii: heat and compression&r opens the gas &6&lcompressor&r. it moves gas only, and compressing heats the gas, because physics likes to bill you twice. naphtha vapor is the one to watch."]
 	quest.53D735D818749101.title: "Squeeze"
-	quest.53F81065C2898257.quest_desc: ["a &6&lrotary bearing&r turns whatever you build in front of it. right-click with an empty hand to bring the built piece to life, and again to put it back, like a tiny frankenstein switch." "" "sneak-use cycles its role: turn with the shaft, steer, or work as a roll, pitch or yaw surface."]
+	quest.53F81065C2898257.quest_desc: ["a &6&lrotary bearing&r turns whatever you build in front of it. right-click with an empty hand to bring the built piece to life, and again to put it back, like a tiny frankenstein switch." "" "sneak-use cycles its role: turn with the shaft, steer, or work as a roll, pitch or yaw surface." "" "a bearing with nothing to build from, but another body right in front of it, hinges that body as it stands. a held arm can have a second point of support, and putting this one back only lets go."]
 	quest.53F81065C2898257.title: "Rotary Bearing"
 	quest.53FCF31BE2083FFE.quest_desc: ["eat food that was &6&lkept cold&r and is still sound. a small victory, served chilled."]
 	quest.53FCF31BE2083FFE.title: "Kept Cold"
@@ -868,8 +876,12 @@
 	quest.618D82E9909540F5.title: "Bowls and Skewers"
 	quest.61DFD2F71315A2D8.quest_desc: ["a second tab on the table. the seated item is infused by writing the word 'infusion', for experience scaled by the Eterna it needs, with no lapis."]
 	quest.61DFD2F71315A2D8.title: "Infusion Tab"
+	quest.61E10C6137814E08.quest_desc: ["use a metal coil spring on one mount, then on another no more than &b8 blocks&r away. use a mount with an empty hand to take the spring back. the spring only acts between two different bodies, or a body and the ground. &d&o&nmechanical treatise i&r covers the mount." "" "the metal matters: it decides how stiff the spring is, how quickly a bounce dies and how far it can move and still return." "" "overload it and a ductile metal stays bent, and eventually parts. a brittle one just breaks. fine voxels can hold a spring too, with no mount at all."]
+	quest.61E10C6137814E08.title: "Spring Mount"
 	quest.61E193D19E789F30.quest_desc: ["watch a creature take aim at you, and be somewhere else when it lets go. skeletons telegraph; the bow draw is the tell. frankly it is polite of them."]
 	quest.61E193D19E789F30.title: "Read the Draw"
+	quest.626231AFF3BA2406.quest_desc: ["an afrit caged in iesnium, made by ritual on the afrit crafting pentacle. place it against a vessel and load it with afrit essence, by hand or hopper; it holds 16. it heats that vessel at &b1850 Tu&r, past what steel melts at." "" "&c&oit only burns while the vessel is colder than its flame, and one essence lasts 120 s of burning.&r a vessel already at heat costs nothing. sneak with an empty hand to take the essence back."]
+	quest.626231AFF3BA2406.title: "Binding Brazier (Occultism)"
 	quest.6276C8B1D6514476.quest_desc: ["guns can roll a few affixes (nimble, marksman, steady) and take a gunsmith's gem. they act on the holder, not the gun's own figures. affixes and gems ride the primary part through take-apart."]
 	quest.6276C8B1D6514476.title: "Gun Affixes and Gem"
 	quest.628D750EE641B7B5.quest_desc: ["distill the slurry in a fractionating column to unstable &6&lsolvent&r, then damp it in the reactor with lapis and a trace of heavy water." "" "warning: solvent vapor teleports things at random. that includes you, and it will not ask where you wanted to go."]
@@ -984,6 +996,8 @@
 	quest.6C7D15FE7D905AD0.title: "Counted Down"
 	quest.6CAB0D61B3E339EC.quest_desc: ["have a villager buy from a counter you keep." "" "a villager needs a path to the front of the counter, and something it wants on the shelf. a sign saying \"open\" is not in the requirements."]
 	quest.6CAB0D61B3E339EC.title: "Open for Business"
+	quest.6CDBA4D084AB51C6.quest_desc: ["a drilled plate, hammered at a smithing table or anvil, becomes a &6&ldraw plate&r. a hand drill can open the plate, so no shaft is required." "" "seated in the die slot beside the hammer, it lets a work session draw a rod into wire, and wire on into fine wire. it must be at least as hard as the stock, and each session wears it. wire, the long way round."]
+	quest.6CDBA4D084AB51C6.title: "Draw Plate"
 	quest.6CEB83D33A911A22.quest_desc: ["a &6&lcomponent tester&r reads whiskers, coherers, relays, boards and circuits. optional, but useful before you hand-solder a dozen boards and find out the hard way."]
 	quest.6CEB83D33A911A22.title: "Check Your Work"
 	quest.6CF502BD9EF3BF41.quest_desc: ["datura sits with the alkaloids, near blindness. demon's dream sits with the sedatives."]
@@ -1115,6 +1129,8 @@
 	quest.7A18478403772572.title: "Technology"
 	quest.7A251582C448924A.quest_desc: ["a thruster carries all it throws. a jet borrows the rest from the sky, which is thrifty." "" "needs &d&o&naerospace treatise iii&r. it cannot light itself from standstill: it wants a turning shaft or fast air. slamming the throttle stalls it, so be gentle with the lever."]
 	quest.7A251582C448924A.title: "Breathing Fire"
+	quest.7B30F3D709D1E014.quest_desc: ["an anima attunement for a blade, head or tip, researched as a rite or read from a Fracture Soul book. a kill may leave the victim behind as a shattered soul shard, which Occultism's resurrection ritual takes: 17% for each level. players and familiars are spared. a pivot mast head does the same for what it strikes dead."]
+	quest.7B30F3D709D1E014.title: "Fracture (Occultism)"
 	quest.7B3B6E5D6ECA8432.quest_desc: ["fuel is wood and coal. the ground has more, and has been quietly sitting on it. oil basins hide in the overworld underground, and tar seeps mark them. place a wellhead to claim some."]
 	quest.7B3B6E5D6ECA8432.title: "Black Gold"
 	quest.7B40851AEADBF414.quest_desc: ["exhaust steam vents to the air and is lost, which is a bit sad. a &6&lcondenser&r turns it back into water so a pump can feed the boiler again." "" "it only works below boiling, so the heat has to go somewhere. think about how you cool it, because the condenser certainly is."]

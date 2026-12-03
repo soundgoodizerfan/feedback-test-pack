@@ -300,6 +300,22 @@
 			y: 2.3d
 		}
 		{
+			dependencies: ["7683F232CBDE1400"]
+			icon: { id: "feedback:crucible" }
+			id: "0598499AA1F7971F"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "734A7CD638AFE080"
+				type: "checkmark"
+			}
+			]
+			x: 9.0d
+			y: 2.3d
+		}
+		{
 			dependencies: ["037306F9170B66B4" "4738E0EFDF12225E"]
 			icon: { id: "feedback:smithing_table" }
 			id: "78418E720DEDA4BB"
@@ -316,6 +332,20 @@
 		}
 		{
 			dependencies: ["78418E720DEDA4BB"]
+			icon: { id: "feedback:wrought_iron_draw_plate" }
+			id: "6CDBA4D084AB51C6"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "37E979DDB6ACAAF4"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["78418E720DEDA4BB"]
 			icon: { id: "feedback:hafted_tool" }
 			id: "0E6662C6387F4D51"
 			optional: true
@@ -328,7 +358,7 @@
 			}
 			]
 			x: 10.5d
-			y: 4.6d
+			y: 2.3d
 		}
 		{
 			dependencies: ["78418E720DEDA4BB"]

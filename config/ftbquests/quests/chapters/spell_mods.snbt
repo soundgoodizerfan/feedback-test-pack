@@ -23,7 +23,7 @@
 			}
 			]
 			x: 0.0d
-			y: 8.0d
+			y: 9.2d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -40,7 +40,7 @@
 			}
 			]
 			x: 1.5d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["275AAB139DC9ADB6"]
@@ -57,7 +57,7 @@
 			}
 			]
 			x: 3.0d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["275AAB139DC9ADB6"]
@@ -74,7 +74,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["593BCBD996D0A8FC"]
@@ -90,7 +90,7 @@
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -106,7 +106,7 @@
 			}
 			]
 			x: 1.5d
-			y: 9.2d
+			y: 10.3d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -122,7 +122,7 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16" "6AA47E0C6C42F0AF"]
@@ -138,7 +138,7 @@
 			}
 			]
 			x: 1.5d
-			y: 11.5d
+			y: 12.6d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -154,7 +154,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -170,7 +170,7 @@
 			}
 			]
 			x: 1.5d
-			y: 10.3d
+			y: 11.5d
 		}
 		{
 			dependencies: ["32A31887514A52C9"]
@@ -187,7 +187,7 @@
 			}
 			]
 			x: 3.0d
-			y: 10.3d
+			y: 11.5d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16" "16B971BDEB1EA601"]
@@ -203,7 +203,7 @@
 			}
 			]
 			x: 1.5d
-			y: 13.8d
+			y: 14.9d
 		}
 		{
 			dependencies: ["32A31887514A52C9"]
@@ -219,7 +219,7 @@
 			}
 			]
 			x: 3.0d
-			y: 11.5d
+			y: 12.6d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -236,7 +236,7 @@
 			}
 			]
 			x: 1.5d
-			y: 12.6d
+			y: 13.8d
 		}
 		{
 			dependencies: ["058C5A85753545F7"]
@@ -253,7 +253,7 @@
 			}
 			]
 			x: 3.0d
-			y: 12.6d
+			y: 13.8d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -269,7 +269,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["520D0673EE345B41"]
@@ -285,7 +285,7 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["35CC0262A8649057"]
@@ -301,7 +301,7 @@
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16" "6AA47E0C6C42F0AF"]
@@ -317,7 +317,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -334,7 +334,7 @@
 			}
 			]
 			x: 1.5d
-			y: 8.0d
+			y: 9.2d
 		}
 		{
 			dependencies: ["26BEE83457B702AA"]
@@ -351,7 +351,7 @@
 			}
 			]
 			x: 3.0d
-			y: 9.2d
+			y: 10.3d
 		}
 		{
 			dependencies: ["26BEE83457B702AA"]
@@ -367,7 +367,7 @@
 			}
 			]
 			x: 3.0d
-			y: 8.0d
+			y: 9.2d
 		}
 		{
 			dependencies: ["681928F56971ADBB"]
@@ -383,7 +383,7 @@
 			}
 			]
 			x: 4.5d
-			y: 8.0d
+			y: 9.2d
 		}
 		{
 			dependencies: ["681928F56971ADBB"]
@@ -399,7 +399,23 @@
 			}
 			]
 			x: 4.5d
-			y: 9.2d
+			y: 10.3d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:runic_sap_pipe" }
+			id: "29B83149265D73B3"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4C55B30A49BA2DF2"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 16.1d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -416,7 +432,7 @@
 			}
 			]
 			x: 1.5d
-			y: 14.9d
+			y: 2.3d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -429,6 +445,23 @@
 			{
 				id: "60B4D4A96FC37ACA"
 				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 17.2d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16" "5D7FEC27507D5AD7"]
+			icon: { id: "feedback:binding_brazier" }
+			id: "626231AFF3BA2406"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5F89BC6F0FF7FD33"
+				item: { count: 1, id: "feedback:binding_brazier" }
+				type: "item"
 			}
 			]
 			x: 1.5d
@@ -448,7 +481,23 @@
 			}
 			]
 			x: 1.5d
-			y: 16.1d
+			y: 18.4d
+		}
+		{
+			dependencies: ["066B5DC285AD9E16"]
+			icon: { id: "feedback:blank_rite" }
+			id: "7B30F3D709D1E014"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "33C08593FA519148"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16" "6AA47E0C6C42F0AF"]
@@ -464,7 +513,7 @@
 			}
 			]
 			x: 1.5d
-			y: 0.0d
+			y: 19.5d
 		}
 	]
 }

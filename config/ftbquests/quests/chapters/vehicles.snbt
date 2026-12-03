@@ -72,7 +72,41 @@
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 6.9d
+		}
+		{
+			dependencies: ["53F81065C2898257"]
+			icon: { id: "feedback:weld_tool" }
+			id: "2A71F1F56C886C5B"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5794ACD93F71488D"
+				item: { count: 1, id: "feedback:weld_tool" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["265735852860E161"]
+			icon: { id: "feedback:spring_mount" }
+			id: "61E10C6137814E08"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5A84E6A6F4EFDC5C"
+				item: { count: 1, id: "feedback:spring_mount" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 6.9d
 		}
 		{
 			dependencies: ["3DD80F2973F8178B"]
@@ -92,7 +126,7 @@
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3DD80F2973F8178B" "68C871680B024316"]
@@ -107,7 +141,7 @@
 			}
 			]
 			x: 4.5d
-			y: 8.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["7C053E54FFEF4495" "14BEAAFB50388969"]
@@ -123,7 +157,7 @@
 			}
 			]
 			x: 6.0d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["7C053E54FFEF4495"]
@@ -140,7 +174,7 @@
 			}
 			]
 			x: 6.0d
-			y: 8.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["3DD80F2973F8178B"]
@@ -189,7 +223,7 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 9.2d
 		}
 		{
 			dependencies: ["052D43F29EA638A7"]
@@ -204,7 +238,7 @@
 			}
 			]
 			x: 6.0d
-			y: 5.8d
+			y: 9.2d
 		}
 		{
 			dependencies: ["3DD80F2973F8178B"]
@@ -245,7 +279,7 @@
 			}
 			]
 			x: 4.5d
-			y: 9.2d
+			y: 4.6d
 		}
 		{
 			dependencies: ["388B901EFC2DE7E6"]
@@ -261,7 +295,7 @@
 			}
 			]
 			x: 6.0d
-			y: 9.2d
+			y: 4.6d
 		}
 		{
 			dependencies: ["70B03227BAC523B7" "03C84BB7A2AA55B0"]
@@ -397,7 +431,7 @@
 			}
 			]
 			x: 6.0d
-			y: 4.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2C5DAA4A49E4E758"]

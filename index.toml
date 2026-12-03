@@ -42,7 +42,7 @@ hash = "994cfe5db1e5eccb530d9d6ef47fb834cdd0cf342496b9461456f26f29165cc7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heat.snbt"
-hash = "7cf6d678ff8d198fd1ba7a27cd5f3d2eab280358392924ce3fae3bd34325e983"
+hash = "20c11c9fe8fb5f6a42196f716ebae4e141d90b8ba5c151e4a938c2d59f5f7943"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/logistics.snbt"
@@ -50,7 +50,7 @@ hash = "0a9d83bee42bb0d0c1cac06aec9139bc6d095705aa3f06e7056e388014e91005"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/machine_shop.snbt"
-hash = "a95c64f5600ef4d7669e1e19cbef54b035b6fb39610e51308a0d41a9879a9360"
+hash = "14d41487f1bc071aca00a3c5774f69b7572530300981ce1f05cd2e0a169d669a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
@@ -74,7 +74,7 @@ hash = "88de36eb9371ec4a26793e94a0ff25f3116affdb44b64272125b14b8eb8f5293"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/spell_mods.snbt"
-hash = "2ad2f9870f7df7bcf0b990548b90f9a06b1655271741a7bf8b5c06ce7d9a07bd"
+hash = "e6ad11a34ce9e58641fb3b5a6b001aba9348f89f675749971daee1558205685e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/survival.snbt"
@@ -90,7 +90,7 @@ hash = "efbc0b1d398ff02e19cff4b59ff6584869674acc033613656c60edc9044a79f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/vehicles.snbt"
-hash = "a9757709712a31f212fc13c3575f78caedae821add5ed2a278a01ff142bff092"
+hash = "46a69b75b226e4cc0d97931ae20088279c2cb586cc687c31825743f656a80485"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "bc26c77717083b13b487a41e3ebe7d36a6e0d324044e8544453aafebf6f21d45"
+hash = "28728f0e4eefec0fcd5c259c1844792d87fdd9178c540ef03b4ada453bc61b01"
 
 [[files]]
 file = "mods/aether.pw.toml"
