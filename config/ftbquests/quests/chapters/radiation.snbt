@@ -90,7 +90,7 @@
 		}
 		{
 			dependencies: ["6F38AC1A6BB646C4"]
-			icon: { id: "feedback:radiation_sensor" }
+			icon: { id: "feedback:leaf_detector" }
 			id: "409144DDD0AEDF57"
 			optional: true
 			size: 0.85d
@@ -98,7 +98,7 @@
 			tasks: [
 			{
 				id: "2C5EA24439504F87"
-				item: { count: 1, id: "feedback:radiation_sensor" }
+				item: { count: 1, id: "feedback:leaf_detector" }
 				type: "item"
 			}
 			]

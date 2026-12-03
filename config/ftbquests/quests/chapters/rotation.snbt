@@ -127,7 +127,24 @@
 			}
 			]
 			x: 3.0d
-			y: 0.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["30AAC9DE9C6AEC18"]
+			icon: { id: "feedback:flyball_tachometer" }
+			id: "00072FDF47983122"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "72E475B7D64C2541"
+				item: { count: 1, id: "feedback:flyball_tachometer" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 3.4d
 		}
 		{
 			dependencies: ["0A5408F197C740BF"]
@@ -144,10 +161,10 @@
 			}
 			]
 			x: 4.5d
-			y: 0.0d
+			y: 5.8d
 		}
 		{
-			dependencies: ["0A5408F197C740BF" "30AAC9DE9C6AEC18"]
+			dependencies: ["30AAC9DE9C6AEC18"]
 			icon: { id: "feedback:flywheel" }
 			id: "155958BCB0377DF6"
 			shape: "circle"
@@ -159,7 +176,7 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 1.1d
 		}
 		{
 			dependencies: ["668F7D1EE6B7EC9F"]
@@ -206,7 +223,7 @@
 			}
 			]
 			x: 4.5d
-			y: 1.1d
+			y: 0.0d
 		}
 		{
 			dependencies: ["668F7D1EE6B7EC9F" "6EB3711E876C19F1"]
@@ -273,7 +290,7 @@
 			y: 2.3d
 		}
 		{
-			dependencies: ["2AE380C7E24931FD" "0A5408F197C740BF"]
+			dependencies: ["2AE380C7E24931FD"]
 			icon: { id: "feedback:boiler" }
 			id: "187A2D7058F88557"
 			shape: "circle"

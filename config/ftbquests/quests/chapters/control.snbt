@@ -24,7 +24,7 @@
 			}
 			]
 			x: 0.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["1A96C4BEDB9F42DA"]
@@ -39,7 +39,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["1A96C4BEDB9F42DA"]
@@ -54,7 +54,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["1A96C4BEDB9F42DA"]
@@ -69,7 +69,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["001F833861288838"]
@@ -84,7 +84,7 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["69F062D9A3486F4D"]
@@ -101,7 +101,7 @@
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["69F062D9A3486F4D"]
@@ -116,7 +116,7 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["1A96C4BEDB9F42DA"]
@@ -133,7 +133,7 @@
 			}
 			]
 			x: 1.5d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["54ECA7CE07A3BA48"]
@@ -148,7 +148,7 @@
 			}
 			]
 			x: 3.0d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["016DD0AF07D0A28F"]
@@ -168,7 +168,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["016DD0AF07D0A28F"]
@@ -183,6 +183,52 @@
 			}
 			]
 			x: 4.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["0A24D5E0742A3FC6"]
+			icon: { id: "feedback:thermometer" }
+			id: "736172CA83596986"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "63F868B2AFE27B39"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["736172CA83596986"]
+			icon: { id: "feedback:iron_machine_casing" }
+			id: "02099817555BAFA7"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "580DA7324FC75358"
+				type: "checkmark"
+			}
+			]
+			x: 7.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["736172CA83596986"]
+			icon: { id: "feedback:bourdon_standard" }
+			id: "703DEDFF50840C92"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "6CDCBF53176222BE"
+				type: "checkmark"
+			}
+			]
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -200,7 +246,7 @@
 			}
 			]
 			x: 4.5d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["47BB1F198AC92DB6"]
@@ -220,7 +266,7 @@
 			}
 			]
 			x: 6.0d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["750A788C860C063C"]
@@ -235,7 +281,7 @@
 			}
 			]
 			x: 7.5d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["001F833861288838"]
@@ -250,7 +296,7 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["7DEAA4FFB7092ADA"]
@@ -265,7 +311,7 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["646843916B048173"]
@@ -282,7 +328,7 @@
 			}
 			]
 			x: 6.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["646843916B048173"]
@@ -297,7 +343,7 @@
 			}
 			]
 			x: 6.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["7083ACA00499FF96"]
@@ -314,7 +360,7 @@
 			}
 			]
 			x: 7.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["7083ACA00499FF96"]
@@ -336,7 +382,7 @@
 			}
 			]
 			x: 7.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["2A6AB12936D97AE4"]
@@ -353,11 +399,11 @@
 			}
 			]
 			x: 9.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["7083ACA00499FF96" "4D0EA602FA913EBC"]
-			icon: { id: "feedback:current_sensor" }
+			icon: { id: "feedback:multimeter" }
 			id: "5C0679CA97A25064"
 			optional: true
 			size: 0.85d
@@ -365,12 +411,12 @@
 			tasks: [
 			{
 				id: "04614A0A272BF65A"
-				item: { count: 1, id: "feedback:current_sensor" }
+				item: { count: 1, id: "feedback:multimeter" }
 				type: "item"
 			}
 			]
 			x: 9.0d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["4D0EA602FA913EBC"]
@@ -387,7 +433,7 @@
 			}
 			]
 			x: 9.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["7083ACA00499FF96"]
@@ -409,7 +455,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 3.4d
 		}
 	]
 }
