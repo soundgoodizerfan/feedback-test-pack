@@ -134,6 +134,8 @@
 	quest.070E69AEE9364565.quest_desc: ["all of this is hand work, and your arm is the only power plant on site. turn it into a shaft." "" "build a hand crank from a crank arm and hold right-click to turn it. notice how little it can carry: fine for learning and for small loads, but a workshop machine will just strain and politely refuse to move."]
 	quest.070E69AEE9364565.quest_subtitle: "Your arm is the first engine"
 	quest.070E69AEE9364565.title: "Crank It"
+	quest.073993E290C8EC14.quest_desc: ["an optional piece for the bottom of a staff. a ferrule is a spike for a harder blow, a counterweight a fat pommel for faster swings and more weight. for when the other end has opinions too."]
+	quest.073993E290C8EC14.title: "Staff Butt (Iron's Spells)"
 	quest.07828FB75E773972.quest_desc: ["&6&laerospace treatise iii: jets&r. opens jets. subtle they are not." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with aerospace ii held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.07828FB75E773972.title: "Aerospace Treatise III"
 	quest.07BB96B1E237E75F.quest_desc: ["one bonded data port and a metal plate make an &6&lendernet upgrade&r, which leashes an electric controller or computer to a data port. a leash, but for electronics."]
@@ -650,6 +652,8 @@
 	quest.3E5A9F220E315BE6.title: "Rolls and Dies"
 	quest.3E772FCE1BE2AB3C.quest_desc: ["a &6&ldosimeter&r keeps a running dose. a rate means little by itself; what matters is rate times time. loitering has a price."]
 	quest.3E772FCE1BE2AB3C.title: "Dosimeter"
+	quest.3F32AFC70979FEBA.quest_desc: ["two optional additions to a spellbook. ribbon markers shorten cooldowns and cost a little mana." "" "a spine inlay turns the book's general spell power into power for the one school its material conducts best, and every other school pays for it. a book with no general power to spare gives it nothing to work with."]
+	quest.3F32AFC70979FEBA.title: "Ribbons and Spine Inlay (Iron's Spells)"
 	quest.3F60BA8D27ACE616.quest_desc: ["thaumaturge. turns essentia from a store into gas, one way only. no returns. made at the arcane workbench once its thaumonomicon research is done."]
 	quest.3F60BA8D27ACE616.title: "Essentia Adapter (Thaumaturge)"
 	quest.3F986C8C5899A97A.quest_desc: ["hit armor with a weapon harder than what it wears, and let it show. material choice is a weapon choice, so the smugness is earned."]
@@ -715,8 +719,8 @@
 	quest.45EFBFF645CD0C42.title: "Cold Room"
 	quest.45F21D3701CEC41D.quest_desc: ["sodium melts below the boiling point of water and carries heat without boiling. electrolysing hot lye in an electrolyser leaves molten sodium at the cathode, and a &6&lcoolant port&r accepts it as a liquid-metal coolant: it enters cold, the core heats it, and it leaves hot." "" "warning: notice that sodium and water do not mix. sodium meeting water in the same port blasts it."]
 	quest.45F21D3701CEC41D.title: "A Metal That Flows"
-	quest.462D7BA7AF8B30F2.quest_desc: ["a spellbook is a cover, pages and an optional clasp, laid in a crafting grid. the cover's material lends school power and mana, more pages hold more spells and cast a touch slower, and a conducting clasp brings mana back faster." "" "a staff is a focus, a rod and a grip. a rod that drinks neutrons shortens cooldowns, and the whole thing hits as hard as it weighs."]
-	quest.462D7BA7AF8B30F2.title: "Modular Spellbook and Staff (Iron's Spells)"
+	quest.462D7BA7AF8B30F2.quest_desc: ["a spellbook is a cover, pages and an optional clasp, laid in a crafting grid and worn in the spellbook slot, where it hangs on your hip. the cover's material lends school power and mana, a dense one such as lead wards off nuclear magic, and a conducting clasp brings mana back faster." "" "spell slots are a setting on the pages. the page material decides the most they hold, from 4 up to 12, and each slot you bind below that gives a little general spell power instead. a thin book, it turns out, can be a loud one." "" "covers come as bound boards, limp wrap or box case, and pages are written as a codex, grimoire, primer, concordance, breviary or bestiary. most of them give one thing and take another. the blueprint table lists the figures, so the bargain is at least in writing."]
+	quest.462D7BA7AF8B30F2.title: "Modular Spellbook (Iron's Spells)"
 	quest.46B783B83A2BD46F.quest_desc: ["a lens can be polished by hand. hold the lens in one hand and grit in the other, then use it. hold the button and sweep circles round the lens, working every part of the face alike." "" "a lopsided sweep scratches the glass, and each lapping costs a piece of grit. the polish stays on the lens, and a telescope's blur falls with the polish of its objective."]
 	quest.46B783B83A2BD46F.title: "Lap the Glass"
 	quest.46C278743EDC5F3D.quest_desc: ["plates of one metal plus leather, shapeless, make a &6&lbracer&r for the curios &6&lbracer&r slot. it widens your parry window a little. combat gear appears once you have wrought iron plate. a small upgrade with a big forearm energy."]
@@ -872,6 +876,8 @@
 	quest.5C8D7712CBB15731.title: "Echo Crude"
 	quest.5D34168FC4ADB432.quest_desc: ["hand-made parts are loose and rough, a bit like a first pancake. make a machine cut to size." "" "the lathe turns rod, cuts coil springs and makes screws and machine bolts. be aware it needs fasteners itself, so hand-file a few to start, and yes, the irony is noted. cutting a first part on a lathe, drill press or grinding wheel is how you enter the machine age."]
 	quest.5D34168FC4ADB432.title: "Tolerances"
+	quest.5D65CCF713BD6362.quest_desc: ["a &6&lstaff&r is a focus, a rod and a grip. the rod runs from 40 to 180 cm, making a wand, a staff or a greatstaff: longer lends more school power and melee reach, shorter casts faster. a rod that drinks neutrons shortens cooldowns, and a heavier staff hits harder, up to a point." "" "the focus head comes as a block, cage, braced, pronged or fin, each with its own trade. the blueprint table lists the figures before you commit your gems to any of them."]
+	quest.5D65CCF713BD6362.title: "Modular Staff (Iron's Spells)"
 	quest.5D7FEC27507D5AD7.quest_desc: ["two clay balls and sand, fired in a vessel near &b900 Tu&r, give two of these. four of them make &6&lsmeltery bricks&r, which stand up to &b1300 Tu&r, more than plain brick, and conduct half as much. that is wall enough to melt copper, bronze, brass, gold and cast iron."]
 	quest.5D7FEC27507D5AD7.title: "Smeltery Brick"
 	quest.5D981E09BACA3BA9.quest_desc: ["deliver work a villager calls exceptional." "" "a villager names the one thing furthest off. use that, and try to look like you meant it."]
