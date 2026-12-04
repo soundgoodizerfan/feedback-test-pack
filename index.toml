@@ -38,7 +38,7 @@ hash = "267376752149b02c9b83e8493dada440a71283c365a52b2ceaaeaee9404551e9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
-hash = "ef3228533bfa48c5457fa94b276707fb134b1ca9849bd740c0958ded3bccc209"
+hash = "aef52cd9893fa7aff88710ee3ff2854bfaa2c8d82c4ead3a4d071645c5b05707"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heat.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "0032bbc90ba5cf88947cb5608ec2bfa959fefcd93ad70eb8f879228cfc0612b8"
+hash = "c7de113d7cde9048ba0fd524fab50961fa0b64d2cbda64b90fbe524dbbac9ab5"
 
 [[files]]
 file = "mods/aether.pw.toml"

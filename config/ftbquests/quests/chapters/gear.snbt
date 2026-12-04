@@ -36,7 +36,7 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 1.1d
 		}
 		{
 			dependencies: ["1B8B4D8305F1C1A7"]
@@ -51,7 +51,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 1.1d
 		}
 		{
 			dependencies: ["1B8B4D8305F1C1A7"]
@@ -65,13 +65,14 @@
 			}
 			]
 			x: 3.0d
-			y: 6.9d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6C6DCC82A2C3A0F0" "1959520F5ADC28E4"]
 			icon: { id: "feedback:chestplate" }
 			id: "0B1DA0DC782CF2B8"
-			shape: "circle"
+			size: 1.50d
+			shape: "octagon"
 			tasks: [
 			{
 				id: "0CF5133B96D65230"
@@ -81,6 +82,22 @@
 			]
 			x: 1.5d
 			y: 3.4d
+		}
+		{
+			dependencies: ["0B1DA0DC782CF2B8"]
+			icon: { id: "feedback:helmet" }
+			id: "66D03DD9420277CA"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "256FFB0CA3A73947"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["0B1DA0DC782CF2B8"]
@@ -95,7 +112,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0B1DA0DC782CF2B8" "558657879EC52D94"]

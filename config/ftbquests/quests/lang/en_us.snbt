@@ -753,7 +753,7 @@
 	quest.48F829CC00DB284A.title: "Charcoal Without Air"
 	quest.49143639F74F58E9.quest_desc: ["a salted dish can be put right. soak it in a stockpot of plain water and the salt leaches out into the water." "" "notice what the water is like afterwards."]
 	quest.49143639F74F58E9.title: "Too Salty"
-	quest.497B60C3DCFD7866.quest_desc: ["a &6&lstaff&r is a &6&lstaff&r rod and a grip (a stick, rod or bone), with an optional butt piece. it strikes and it parries. the rod runs from 40 to 180 cm, making a wand, a staff or a greatstaff: longer reaches further and is slower to bring round, and a heavier staff hits harder, up to a point." "" "with Iron's Spells in the pack it casts as well, and takes a focus for the purpose. without it, a very respectable stick."]
+	quest.497B60C3DCFD7866.quest_desc: ["a &6&lstaff&r is a &6&lstaff&r rod and a grip (a stick, rod or bone), with an optional butt piece. it strikes and it parries, and it is swung in both hands: a sweep, a sweep back and a slam, wide enough to catch several creatures at once. the rod runs from 40 to 180 cm, making a wand, a staff or a greatstaff: longer reaches further and is slower to bring round, and a heavier staff hits harder, up to a point." "" "with Iron's Spells in the pack it casts as well, and takes a focus for the purpose. without it, a very respectable stick."]
 	quest.497B60C3DCFD7866.title: "The Long and Short of It"
 	quest.4A10E1BFC1F0C7BC.quest_desc: ["make your first tool or part out of stone, wood or bone. the &6&lstone age&r covers wood, bone, stone, granite, diorite, andesite, basalt, deepslate, tuff and obsidian." "" "finding a tool lying around does not count. you get into an age by making something, in the crafting grid, at a part bench or at the engineering table."]
 	quest.4A10E1BFC1F0C7BC.title: "Stone Age"
@@ -967,6 +967,8 @@
 	quest.668F7D1EE6B7EC9F.title: "Less Friction"
 	quest.66B73035DDD8E8F8.quest_desc: ["   &c&obreathe air a hot toxic metal has fouled.&r" "" "&c&osome metals give off fume when worked hot.&r open air and a respirator are kinder than a closed shed, and your lungs agree."]
 	quest.66B73035DDD8E8F8.title: "Cough"
+	quest.66D03DD9420277CA.quest_desc: ["a helmet plate can also be shaped as a pointed hat or a hood. both are lighter and thinner than a round shell, and the hood is lightest of all. notice what the finished piece is called, then put it on." "" "a pointed hat is a wizard hat on the strength of its shape alone. no exam required."]
+	quest.66D03DD9420277CA.title: "Hats Off"
 	quest.66EF47A785FCFF05.quest_desc: ["fit a head to a handle and build a tool. the oldest trick there is." "" "the parts and how they are shaped decide what the tool does."]
 	quest.66EF47A785FCFF05.title: "Handy"
 	quest.6714029728CEF6F8.quest_desc: ["wheat and water, worked by hand. raw &6&ldough&r is barely food: bake it into a &6&lloaf&r, or knead it at the prep table and see how it turns out. a bit of a gamble, as bread goes."]
