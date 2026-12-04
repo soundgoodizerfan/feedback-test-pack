@@ -103,7 +103,7 @@
 	quest.0474158F69CC958A.title: "Soft Spot"
 	quest.04B72CACE79DA952.quest_desc: ["a furnace that cannot overheat, made for tempering. needs &d&o&nmaterials treatise ii&r. the calm one in the family."]
 	quest.04B72CACE79DA952.title: "Annealing Furnace"
-	quest.04D76AF57FBA9EE5.quest_desc: ["every effect draws on one of &6&lseven elements&r: ember, brine, loam, zephyr, fulgur, anima and umbra. the written word loads one side, the mirror the other, and each level loads 10. every material has its own capacity for both sides. a shaped part's tooltip lists the larger ones, shift shows all of them, and the table draws a column for each element. gold takes more than stone, which will still manage a level 1 starter." "" "warning: both sides of one element on one part cancel in part, and their effects act weaker. writing past capacity leaves flaws, one for each started 10 over, and nothing goes more than 20 over; the level is lowered to fit. generosity has limits."]
+	quest.04D76AF57FBA9EE5.quest_desc: ["every effect draws on one of &6&lseven elements&r: ember, brine, loam, zephyr, fulgur, anima and umbra. the written word loads one side, the mirror the other, and each level loads 10. every material has its own capacity for both sides. a shaped part's tooltip lists the larger ones, ctrl shows all of them, and the table draws a column for each element. gold takes more than stone, which will still manage a level 1 starter." "" "warning: both sides of one element on one part cancel in part, and their effects act weaker. writing past capacity leaves flaws, one for each started 10 over, and nothing goes more than 20 over; the level is lowered to fit. generosity has limits."]
 	quest.04D76AF57FBA9EE5.title: "Seven Elements"
 	quest.052D43F29EA638A7.quest_desc: ["propellers are drawn at a blueprint table with this volume. light reading, one hopes."]
 	quest.052D43F29EA638A7.title: "Aerospace Treatise I"
@@ -134,8 +134,6 @@
 	quest.070E69AEE9364565.quest_desc: ["all of this is hand work, and your arm is the only power plant on site. turn it into a shaft." "" "build a hand crank from a crank arm and hold right-click to turn it. notice how little it can carry: fine for learning and for small loads, but a workshop machine will just strain and politely refuse to move."]
 	quest.070E69AEE9364565.quest_subtitle: "Your arm is the first engine"
 	quest.070E69AEE9364565.title: "Crank It"
-	quest.073993E290C8EC14.quest_desc: ["an optional piece for the bottom of a staff. a ferrule is a spike for a harder blow, a counterweight a fat pommel for faster swings and more weight. for when the other end has opinions too."]
-	quest.073993E290C8EC14.title: "Staff Butt (Iron's Spells)"
 	quest.07828FB75E773972.quest_desc: ["&6&laerospace treatise iii: jets&r. opens jets. subtle they are not." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with aerospace ii held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.07828FB75E773972.title: "Aerospace Treatise III"
 	quest.07BB96B1E237E75F.quest_desc: ["one bonded data port and a metal plate make an &6&lendernet upgrade&r, which leashes an electric controller or computer to a data port. a leash, but for electronics."]
@@ -279,7 +277,7 @@
 	quest.165775E24D7C3853.title: "Sear"
 	quest.168AA6C711A09A5B.quest_desc: ["&c&ocarbon comes in a form that marks paper and does not burn in a fire you can build.&r it is the one thing here that does not mind the heat."]
 	quest.168AA6C711A09A5B.title: "Soft Carbon"
-	quest.16A390A41D787428.quest_desc: ["several skills ask for a feature in hand, not an item name. passing cut wants a blade, bash a shield, fan a revolver, and yank guard a hooked edge such as a bearded axe, a war pick or a barbed point." "" "others reward a habit: follow-through readies the next swing after a kill by hand, return fire sends arrows back from a weapon or shield parry, and running start gets a faster start in rowelled spurs. the screen tells you what is missing. it does not lend it."]
+	quest.16A390A41D787428.quest_desc: ["several skills ask for a feature in hand, not an item name. passing cut wants a blade, bash a shield, fan a revolver, yank guard a hooked edge such as a bearded axe, a war pick or a barbed point, and staff guard a staff." "" "others reward a habit: follow-through readies the next swing after a kill by hand, return fire sends arrows back from a weapon or shield parry, and running start gets a faster start in rowelled spurs. the screen tells you what is missing. it does not lend it."]
 	quest.16A390A41D787428.title: "Tricks Need Tools"
 	quest.16B971BDEB1EA601.quest_desc: ["use a technique from the anchor tree. stand your ground, and ideally keep standing on it."]
 	quest.16B971BDEB1EA601.title: "Hold the Line"
@@ -345,7 +343,7 @@
 	quest.1BAA61B1CDF7452E.title: "Synthetic Pearl"
 	quest.1BADC7C2557DDAA0.quest_desc: ["melt copper and pour it into a mold to get an ingot. a mold takes the full amount or nothing, so no half measures. an ingot can be knocked out once it has set."]
 	quest.1BADC7C2557DDAA0.title: "Copper Ingot"
-	quest.1C0067045883D04D.quest_desc: ["get a &6&lpallet rack&r. read its tooltip for bay strength and the heat its shelves stand. a rack with stock in it cannot be taken apart, so empty it first."]
+	quest.1C0067045883D04D.quest_desc: ["get a &6&lpallet rack&r. hold calipers in your main hand and the rack in your off hand, then use them: bay strength and the heat its shelves stand are printed on it. a rack with stock in it cannot be taken apart, so empty it first."]
 	quest.1C0067045883D04D.title: "A Rack to Fill"
 	quest.1C01926EBDFE0F46.quest_desc: ["keep going until you have spent a good handful of points in the anchor tree. some branches are exclusive: choosing one closes its sibling, so read before you learn. the sibling will remember this."]
 	quest.1C01926EBDFE0F46.quest_subtitle: "Spend a fair number of points."
@@ -408,6 +406,8 @@
 	quest.23F92FAB0BBE247C.title: "Source Hearth (Ars Nouveau)"
 	quest.24AA50BE1B77D926.quest_desc: ["pressurize conjures air into a tank or pressure holder. &c&omiasma takes up a cloud of fumes, and cast where there is none it lets the held one go, or conjures a weak one.&r shroud raises a ball of inert gas: no fire, no breath, and vessels inside run their airless work." "" "&c&owarning: shroud takes your air too if your head is in it, and inverted it leaves a vacuum, which also hurts.&r invert makes pressurize bleed what is held and miasma only clear the air."]
 	quest.24AA50BE1B77D926.title: "Air Glyphs (Ars Nouveau)"
+	quest.24C56FB920535FDB.quest_desc: ["an optional piece for the bottom of a staff. a ferrule is a spike for a harder blow, a counterweight a fat pommel for faster swings and more weight. for when &6&lthe other end&r has opinions too."]
+	quest.24C56FB920535FDB.title: "The Other End"
 	quest.24CB2C17D139EC9E.quest_desc: ["hold iron ore with charcoal in a vessel in the right band and it clots into a bloom full of slag. too hot and it takes carbon and turns to cast iron (the plain iron ingot), which is the wrong kind of overachieving."]
 	quest.24CB2C17D139EC9E.title: "Iron Bloom"
 	quest.24D1B8114133AE84.quest_desc: ["&6&lweapons treatise ii: firearms&r. opens guns, launchers, crossbows and fluid casters, plus magazines, the ammo belt and the reloading press. things get louder from here." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with weapons i held, find it in chests, or buy it from a villager at a high trade level. weaponsmiths sell all three weapons volumes."]
@@ -610,7 +610,7 @@
 	quest.3B15B7A6610DB1B4.title: "Robot"
 	quest.3B2F5F1ED31BB62F.quest_desc: ["the Enchanter's Sword can be rebuilt as a blade part, and the blade can also be made at the engineering table with &d&o&nWeapons Treatise I&r. a modular build carrying that blade takes a spell on a Scribe's Table, by the sword's own scribing rules. a blow from a modular weapon carrying an Ars spell casts that spell on whatever it hit."]
 	quest.3B2F5F1ED31BB62F.title: "Enchanter's Sword (Ars Nouveau)"
-	quest.3B54FD369A3E9261.quest_desc: ["paper and crafting tables make the table where drawings are made. it shows a build's figures before you commit to it, and blueprints can be copied. a village house chest will now and then hold a ready-made starter design, if you would rather not trade for one. measure twice, craft once."]
+	quest.3B54FD369A3E9261.quest_desc: ["paper and crafting tables make the table where drawings are made. it shows a build's figures before you commit to it, and blueprints can be copied. right-click a finished blueprint to read its card: the parts, then the nominal figures as drawn. a village house chest will now and then hold a ready-made starter design, if you would rather not trade for one. measure twice, craft once."]
 	quest.3B54FD369A3E9261.title: "Blueprint Table"
 	quest.3B598DAAC1C01146.quest_desc: ["with no &6&ltrade tap&r within reach, a counter pays no experience at all. you get the coins of the sale, but not the sparkle."]
 	quest.3B598DAAC1C01146.title: "Trade Tap"
@@ -753,6 +753,8 @@
 	quest.48F829CC00DB284A.title: "Charcoal Without Air"
 	quest.49143639F74F58E9.quest_desc: ["a salted dish can be put right. soak it in a stockpot of plain water and the salt leaches out into the water." "" "notice what the water is like afterwards."]
 	quest.49143639F74F58E9.title: "Too Salty"
+	quest.497B60C3DCFD7866.quest_desc: ["a &6&lstaff&r is a &6&lstaff&r rod and a grip (a stick, rod or bone), with an optional butt piece. it strikes and it parries. the rod runs from 40 to 180 cm, making a wand, a staff or a greatstaff: longer reaches further and is slower to bring round, and a heavier staff hits harder, up to a point." "" "with Iron's Spells in the pack it casts as well, and takes a focus for the purpose. without it, a very respectable stick."]
+	quest.497B60C3DCFD7866.title: "The Long and Short of It"
 	quest.4A10E1BFC1F0C7BC.quest_desc: ["make your first tool or part out of stone, wood or bone. the &6&lstone age&r covers wood, bone, stone, granite, diorite, andesite, basalt, deepslate, tuff and obsidian." "" "finding a tool lying around does not count. you get into an age by making something, in the crafting grid, at a part bench or at the engineering table."]
 	quest.4A10E1BFC1F0C7BC.title: "Stone Age"
 	quest.4A62ADC8F2D5DBAE.quest_desc: ["draws nearby orbs into your vessels, so you stop chasing glowing dots. pair it with an &6&lxp meter&r to read what you have."]
@@ -779,7 +781,7 @@
 	quest.4D67C70FD4A2C46F.title: "Cell on the Bench"
 	quest.4D9912C3F2925E59.quest_desc: ["&6&laerospace treatise ii: thrusters&r. opens thrusters. propellers were the warm-up act." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with aerospace i held and mechanical ii held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.4D9912C3F2925E59.title: "Aerospace Treatise II"
-	quest.4DB13A508EF6750A.quest_desc: ["build a bed: a mattress on a frame, set down as a place you can respawn. fancy." "" "a frame adds comfort and warmth, and weight. nothing is free, not even a nap."]
+	quest.4DB13A508EF6750A.quest_desc: ["build a bed: a mattress on a frame, set down as a place you can respawn. fancy." "" "a frame adds comfort and warmth, and weight. a strong one also makes the bed last more nights. nothing is free, not even a nap."]
 	quest.4DB13A508EF6750A.title: "Off the Floor"
 	quest.4E189D5AA01C6BC0.quest_desc: ["a cat's whisker touching a crystal passes current one way. seat a crystal, then right-click to step among spots on its face, and notice that some are dead and some are sharp. finding a good spot takes patience." "" "   &c&otoo much current burns a spot out.&r"]
 	quest.4E189D5AA01C6BC0.title: "The Whisker"
@@ -834,6 +836,8 @@
 	quest.541A9CAB4B029154.title: "Mage Armour (Ars Nouveau)"
 	quest.5425EA12527503A4.quest_desc: ["a &d&o&ntreatise&r is a numbered book on one school of engineering. you keep it forever, and every volume is its own subject: holding ii does not magically hand you i. craft a &6&lblank treatise&r from two paper, leather and an ink sac, shapeless. yes, it is a diary for machines."]
 	quest.5425EA12527503A4.title: "Blank Treatise"
+	quest.54462BE323DE3EAD.quest_desc: ["&c&othe irradiated ghoul focus raises a ghoul that stays and serves like any of Goety's zombies, up to four of them.&r a contamination focus taints the ground, and a creature that dies there gets up as yours." "" "&c&oradiation heals them.&r one that has soaked up enough over its life becomes a super mutant, a slow, broad brute with a ground slam. you only get one of those at a time, and a ghoul in a space too tight for that bulk stays a ghoul until it has room." "" "warning: a ghoul doses whatever it is fighting up close, and a super mutant that is struck down gets up again unless it is set alight where it lies."]
+	quest.54462BE323DE3EAD.title: "Ghouls (Goety)"
 	quest.54D88CEEE882B369.quest_desc: ["three of one material in a row make &6&lxp wire&r: paper, quartz, amethyst and others carry it differently. some of them are better at it than others, and paper has noticeably tried."]
 	quest.54D88CEEE882B369.title: "XP Wire"
 	quest.54ECA7CE07A3BA48.quest_desc: ["reflexes are fixed. build something you can tell what to do, then give it something to read." "" "the mechanical controller runs on a turning shaft and reads programs from punch cards. it is a switch, not a dial. it needs &d&o&nmechanical treatise ii&r."]
@@ -876,8 +880,8 @@
 	quest.5C8D7712CBB15731.title: "Echo Crude"
 	quest.5D34168FC4ADB432.quest_desc: ["hand-made parts are loose and rough, a bit like a first pancake. make a machine cut to size." "" "the lathe turns rod, cuts coil springs and makes screws and machine bolts. be aware it needs fasteners itself, so hand-file a few to start, and yes, the irony is noted. cutting a first part on a lathe, drill press or grinding wheel is how you enter the machine age."]
 	quest.5D34168FC4ADB432.title: "Tolerances"
-	quest.5D65CCF713BD6362.quest_desc: ["a &6&lstaff&r is a focus, a rod and a grip. the rod runs from 40 to 180 cm, making a wand, a staff or a greatstaff: longer lends more school power and melee reach, shorter casts faster. a rod that drinks neutrons shortens cooldowns, and a heavier staff hits harder, up to a point." "" "the focus head comes as a block, cage, braced, pronged or fin, each with its own trade. the blueprint table lists the figures before you commit your gems to any of them."]
-	quest.5D65CCF713BD6362.title: "Modular Staff (Iron's Spells)"
+	quest.5D65CCF713BD6362.quest_desc: ["with Iron's Spells every staff casts, but one with a focus on its rod casts better. a longer rod lends more school power, a shorter one casts faster, and a rod that drinks neutrons shortens cooldowns." "" "the focus head comes as a block, cage, braced, pronged or fin, each with its own trade. every head is shaped from a frame and a core: the core decides what school power the focus lends, the frame only holds it, and both add weight. leave the core slot empty and it is cut from the frame's stock." "" "the blueprint table lists the figures before you commit your gems to any of them."]
+	quest.5D65CCF713BD6362.title: "Staff Focus (Iron's Spells)"
 	quest.5D7FEC27507D5AD7.quest_desc: ["two clay balls and sand, fired in a vessel near &b900 Tu&r, give two of these. four of them make &6&lsmeltery bricks&r, which stand up to &b1300 Tu&r, more than plain brick, and conduct half as much. that is wall enough to melt copper, bronze, brass, gold and cast iron."]
 	quest.5D7FEC27507D5AD7.title: "Smeltery Brick"
 	quest.5D981E09BACA3BA9.quest_desc: ["deliver work a villager calls exceptional." "" "a villager names the one thing furthest off. use that, and try to look like you meant it."]
@@ -941,6 +945,8 @@
 	quest.6408CCDFD43EBA76.title: "Carry the Heat Away"
 	quest.646843916B048173.quest_desc: ["a &6&lsoldering iron&r joins a pasted board by hand: heat it at a fire, hold the board in the other hand, and drag along the pads. &c&oshiny joints are good, dull ones cold, dark ones burnt.&r parts held hot too long strain and add noise to the finished circuit. a pasted board can be reworked: with a wick in your pack, dragging the iron lifts the parts back off the paste." "" "&c&owarning: leaded solder poisons you while it is worked or molten.&r your hobby is technically a health hazard."]
 	quest.646843916B048173.title: "Hot Iron"
+	quest.646FEB870064313B.quest_desc: ["a made thing's tooltip gives words and state. hold ctrl for its parts and what the words mean. figures wait for an instrument: hold it in your main hand and the thing in your off hand, then use it, and the reading is printed on the item." "" "a balance scale takes mass, calipers dimensions and fit, a draw gauge what a bow or gun throws, a pressure gauge the pressures of a gun or vessel, and scratch files hardness. a print is a past reading, and stays as it was while the thing wears."]
+	quest.646FEB870064313B.title: "Take Its Measure"
 	quest.64ACD780CE1D0648.quest_desc: ["a finished thing is named by what it is made of and how it is built, read off by rule. notice what your piece gets called. it may not be what you called it."]
 	quest.64ACD780CE1D0648.title: "Designations"
 	quest.6508144C4BE3DC6D.quest_desc: ["potions can be poured into a stockpot or onto a dish. fine palate and assay reveal what has been &6&llaced&r. trust, but verify, then trust a bit less."]
@@ -977,6 +983,8 @@
 	quest.676B1FCA974B29A3.title: "A Cell"
 	quest.679F18CC9784ADED.quest_desc: ["a &6&lrespirator&r takes a face piece, a strap and a filter or an air cylinder. &c&oa filter cuts the poison from fumes; it does not make radiation go away.&r do not mistake it for a force field."]
 	quest.679F18CC9784ADED.title: "Breathe Easy"
+	quest.680F90DC70F6F874.quest_desc: ["staff guard is a technique in the observation tree, past read the draw. hold its cast with a staff in your main hand and the staff spins before you: blows and projectiles from the front count as parried, though bullets do not. a staff with a focus turns spells too." "" "it costs stamina while held and more for each blow it stops, by the blow's force. you walk slowly and cannot strike while it spins. very impressive, briefly."]
+	quest.680F90DC70F6F874.title: "Round and Round"
 	quest.681928F56971ADBB.quest_desc: ["soul-stained steel exposes a creature's soul on a blow, whether from a held tool, worn armour or a machine head, and Malum's own tools and armour convert. wrought iron can be infused into it with three refined soulstone. &c&osoul ward absorbs scalds, shocks and burns poorly.&r"]
 	quest.681928F56971ADBB.title: "Soul Edge (Malum)"
 	quest.68A818E5F6A42A60.quest_desc: ["other foci do shop work: soul-fire heat on a vessel, a quench, fangs that hammer a workpiece, a poor sort of dynamo, fluid siphoned from tank to tank, loose items relayed to a chest." "" "the avaricious eye focus marks, through walls, blocks of the same material as what your other hand holds. greed, with a lens."]
@@ -1086,7 +1094,7 @@
 	quest.71C236855B06CB65.title: "Anchor: First Node"
 	quest.71F23EC0CC6438C8.quest_desc: ["beat the slag out of a hot bloom at an anvil or smithing table: light and heavy blows, turn it, and finish. heavy blows split the piece, and each reheat loses iron as scale. a hearth keeps it warm. it is a lot of hitting with a lot of rules."]
 	quest.71F23EC0CC6438C8.title: "Wrought Iron"
-	quest.7214DAC1E7B2AD0B.quest_desc: ["a spring or steam &6&llauncher&r throws shells and rockets. the fuse decides when they go off: a wick, a striker, impact or proximity. needs &d&o&nweapons treatise ii&r: firearms." "" "&c&oexplosives hurt whoever stands next to them.&r that includes you, and you were standing next to you."]
+	quest.7214DAC1E7B2AD0B.quest_desc: ["a spring or steam &6&llauncher&r throws shells and rockets. the fuse pressed into a shell decides when it goes off: a delay, an impact, an inertia or a proximity fuse, shaped at a part bench. needs &d&o&nweapons treatise ii&r: firearms." "" "&c&oexplosives hurt whoever stands next to them.&r that includes you, and you were standing next to you."]
 	quest.7214DAC1E7B2AD0B.title: "Launcher"
 	quest.7233379C8E9CF69C.quest_desc: ["&c&oproficiency points are for deliberate acts: aiding an ally, handling a fume or radiation dose with protection, eating a well-cooked meal.&r taking a blow pays nothing. repeats pay less, and training dummies stop paying. pain is not a skill, whatever it feels like." "" "make a note once you hold some points in the proficiency tree."]
 	quest.7233379C8E9CF69C.quest_subtitle: "Earn your first points."
@@ -1192,7 +1200,7 @@
 	quest.7BE6A42EC1732792.title: "Smelt Brings Heat (Ars Nouveau)"
 	quest.7C053E54FFEF4495.quest_desc: ["a &6&lcontroller&r reads cards and signals and tells machines what to do. &d&o&nmechanical treatise ii&r covers it. finally, something in this pack that takes orders."]
 	quest.7C053E54FFEF4495.title: "Controller"
-	quest.7C09330719AB9F2E.quest_desc: ["&c&ofoci built on radiation, filed under void, so void robes and crown help them.&r made by ritual, then cast from a wand or staff, or loaded into a weapon with a soul channeler." "" "warning: a criticality flash doses you a little too. read the others before pointing them anywhere near yourself."]
+	quest.7C09330719AB9F2E.quest_desc: ["&c&ofoci built on radiation, filed under void, so void robes and crown help them.&r made by ritual, then cast from a wand or staff, or loaded into a weapon with a soul channeler." "" "a held gamma lance drags toward where you look. a fission bomb plants a core that pulls things in before it blows, or, cast crouching, leaves a hot spot instead. a decay ward draws your dose into the focus, and a crouching cast lets all of it out around you. transfusion moves your own dose into whatever you look at." "" "   &c&owarning: your dose climbs for as long as you hold the lance, and neither a fallout cloud nor a bursting core cares who cast it.&r"]
 	quest.7C09330719AB9F2E.title: "Nuclear Foci (Goety)"
 	quest.7D0106CA2B287909.quest_desc: ["several cells wired in series push harder, like a very patient choir. pack them and notice how many it takes to climb a band."]
 	quest.7D0106CA2B287909.title: "Cells in Series"

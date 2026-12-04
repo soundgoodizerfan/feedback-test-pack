@@ -54,6 +54,20 @@
 			y: 5.8d
 		}
 		{
+			dependencies: ["1B8B4D8305F1C1A7"]
+			icon: { id: "feedback:calipers" }
+			id: "646FEB870064313B"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "262C3A650EB51D6E"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 6.9d
+		}
+		{
 			dependencies: ["6C6DCC82A2C3A0F0" "1959520F5ADC28E4"]
 			icon: { id: "feedback:chestplate" }
 			id: "0B1DA0DC782CF2B8"

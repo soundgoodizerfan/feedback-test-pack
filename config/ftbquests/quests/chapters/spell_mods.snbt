@@ -329,7 +329,7 @@
 			}
 			]
 			x: 1.5d
-			y: 26.4d
+			y: 6.9d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -378,7 +378,7 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 26.4d
 		}
 		{
 			dependencies: ["32A31887514A52C9"]
@@ -411,7 +411,7 @@
 			}
 			]
 			x: 1.5d
-			y: 27.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -477,7 +477,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 27.6d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -518,8 +518,8 @@
 			y: 24.1d
 		}
 		{
-			dependencies: ["066B5DC285AD9E16"]
-			icon: { id: "feedback:staff" }
+			dependencies: ["066B5DC285AD9E16" "497B60C3DCFD7866"]
+			icon: { id: "feedback:staff_focus" }
 			id: "5D65CCF713BD6362"
 			optional: true
 			size: 0.85d
@@ -527,29 +527,12 @@
 			tasks: [
 			{
 				id: "256F3192F8363979"
-				item: { count: 1, id: "feedback:staff" }
+				item: { count: 1, id: "feedback:staff_focus" }
 				type: "item"
 			}
 			]
 			x: 1.5d
-			y: 25.3d
-		}
-		{
-			dependencies: ["5D65CCF713BD6362"]
-			icon: { id: "feedback:staff_butt" }
-			id: "073993E290C8EC14"
-			optional: true
-			size: 0.85d
-			shape: "rdiamond"
-			tasks: [
-			{
-				id: "0DB2A3F8FB1979AB"
-				item: { count: 1, id: "feedback:staff_butt" }
-				type: "item"
-			}
-			]
-			x: 3.0d
-			y: 25.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -566,7 +549,7 @@
 			}
 			]
 			x: 1.5d
-			y: 6.9d
+			y: 25.3d
 		}
 		{
 			dependencies: ["058C5A85753545F7"]
@@ -583,7 +566,7 @@
 			}
 			]
 			x: 3.0d
-			y: 6.9d
+			y: 25.3d
 		}
 		{
 			dependencies: ["066B5DC285AD9E16"]
@@ -648,11 +631,11 @@
 			}
 			]
 			x: 3.0d
-			y: 17.2d
+			y: 14.9d
 		}
 		{
 			dependencies: ["520D0673EE345B41"]
-			icon: { id: "feedback:alpha_dart_focus" }
+			icon: { id: "feedback:gamma_lance_focus" }
 			id: "7C09330719AB9F2E"
 			optional: true
 			size: 0.85d
@@ -664,7 +647,24 @@
 			}
 			]
 			x: 3.0d
-			y: 14.9d
+			y: 17.2d
+		}
+		{
+			dependencies: ["7C09330719AB9F2E"]
+			icon: { id: "feedback:irradiated_ghoul_focus" }
+			id: "54462BE323DE3EAD"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5B6CCB2BA0313795"
+				item: { count: 1, id: "feedback:irradiated_ghoul_focus" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 17.2d
 		}
 		{
 			dependencies: ["520D0673EE345B41"]
