@@ -54,7 +54,7 @@ hash = "14d41487f1bc071aca00a3c5774f69b7572530300981ce1f05cd2e0a169d669a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "66c350d4b02ad4d60b65a66d6b9fba16156ef76e73cd44acaa9e8ff9285a89cf"
+hash = "3bba5cd4646259a6b6fed0c930813dc9f0a65c127a7a9d3a76c0d2c3623945d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "1c1668d574f05ab589130f43b4e807ce29a39f230b5234ae6779e50c1fdffdf1"
+hash = "6e59dd64ae9b539c4050b5d1ed4ae448895574af0b77ac3fab3a6a646bbd7d2a"
 
 [[files]]
 file = "mods/aether.pw.toml"

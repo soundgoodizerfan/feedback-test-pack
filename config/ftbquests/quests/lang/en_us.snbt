@@ -87,6 +87,8 @@
 	quest.02D73E38016F635C.title: "Something Is Ticking"
 	quest.02E0F7272B435A0F.quest_desc: ["a heap of chests is storage in the way a heap of laundry is a wardrobe. a &6&lwarehouse dock&r is the end of an aisle: goods go in at any side by belt or hopper, retrieved goods come out the front, and its screen lists everything on the racks. it needs &d&o&nmechanical treatise i&r." "" "right-click it, click the title and name it. you will want to tell your docks apart."]
 	quest.02E0F7272B435A0F.title: "The Dock"
+	quest.02F4F16B678D3BE3.quest_desc: ["some materials are null to one element: they hold neither of its sides and resist both. quartz is null to ember and stasis, glass to brine and oleum, obsidian to loam and plastos, lead to zephyr and desmos, argon to fulgur and obex, stone to anima and eidolon. diamond, graphite, coal and charcoal want nothing to do with moros or thelema. jei's magic figures tab crosses the pair out." "" "modular armor wards by its plate, and only a null plate does it. against modded magic damage of that element, either side, each such piece takes 7.5% off, up to 30% for a full set. merely holding the opposite side does nothing, and vanilla damage does not notice this unwritten kind; that takes a written ward. indifference, it turns out, is wearable."]
+	quest.02F4F16B678D3BE3.title: "Nothing Doing"
 	quest.0311209E1B8B1F72.quest_desc: ["use a technique from the onslaught tree. keep the rhythm, and try not to stop and admire it."]
 	quest.0311209E1B8B1F72.title: "Relentless"
 	quest.0342E33230F35140.quest_desc: ["a &6&lwinch&r draws a grapple line in, so a vehicle can climb or be hauled. it is the polite way to get out of a ditch."]
@@ -103,7 +105,7 @@
 	quest.0474158F69CC958A.title: "Soft Spot"
 	quest.04B72CACE79DA952.quest_desc: ["a furnace that cannot overheat, made for tempering. needs &d&o&nmaterials treatise ii&r. the calm one in the family."]
 	quest.04B72CACE79DA952.title: "Annealing Furnace"
-	quest.04D76AF57FBA9EE5.quest_desc: ["every effect draws on one of &6&lseven elements&r: ember, brine, loam, zephyr, fulgur, anima and moros. the written word loads one side, the mirror the other, and each level loads 10. the mirror sides have names of their own, in the same order: stasis, oleum, plastos, desmos, obex, eidolon and thelema. every material has its own capacity for both sides. a shaped part's tooltip lists the larger ones, ctrl shows all of them, and the table draws a column for each element. gold takes more than stone, which will still manage a level 1 starter. lead leans to moros, and anything radioactive holds thelema." "" "warning: both sides of one element on one part cancel in part, and their effects act weaker. writing past capacity leaves flaws, one for each started 10 over, and nothing goes more than 20 over; the level is lowered to fit. generosity has limits."]
+	quest.04D76AF57FBA9EE5.quest_desc: ["every effect draws on one of &6&lseven elements&r: ember, brine, loam, zephyr, fulgur, anima and moros. the written word loads one side, the mirror the other, and each level loads 10. the mirror sides have names of their own, in the same order: stasis, oleum, plastos, desmos, obex, eidolon and thelema. every material leans one way on each pair, toward either side by up to 100, or sits in the middle. capacity follows the lean: 25 for both sides at the middle, up to 55 on the favoured side and down to 10 on the other. a null pair holds nothing. jei's magic figures tab draws all seven as split bars. a shaped part's tooltip lists the larger ones, ctrl shows all of them, and the table draws a column for each element. even the poor side of a pair will still manage a level 1 starter. lead leans to moros, and radioactive things lean to thelema." "" "warning: both sides of one element on one part cancel in part, and their effects act weaker. writing past capacity leaves flaws, one for each started 10 over, and nothing goes more than 20 over; the level is lowered to fit. generosity has limits."]
 	quest.04D76AF57FBA9EE5.title: "Seven Elements"
 	quest.052D43F29EA638A7.quest_desc: ["propellers are drawn at a blueprint table with this volume. light reading, one hopes."]
 	quest.052D43F29EA638A7.title: "Aerospace Treatise I"
@@ -299,7 +301,7 @@
 	quest.187A2D7058F88557.title: "Pressure Cooker"
 	quest.188F986CFD3165A7.quest_desc: ["stone and wood only. make a fire that stays where you put it, which is already more than most fires manage." "" "   &c&oa campfire is the simplest: it holds a fixed heat, warms and cooks food, and burns whatever you leave on it.&r"]
 	quest.188F986CFD3165A7.title: "First Fire"
-	quest.18BDAFDF25E5CFE1.quest_desc: ["a bracer-slot piece made at an engineering table from lead plates, copper wire, an electromagnet and leather. press parry with an empty hand to turn magic aside: a solid spell flies back along your look, a beam or curse is negated and staggers its caster. the shell's attunement sets the window, and a shell that holds magic deflects nothing. a spell is only as sticky as the thing it lands on."]
+	quest.18BDAFDF25E5CFE1.quest_desc: ["a bracer-slot piece made at an engineering table from lead plates, copper wire, an electromagnet and leather. press parry with an empty hand to turn magic aside: a solid spell flies back along your look, a beam or curse is negated and staggers its caster. the shell sets the window: the less capacity it has across all the element sides, the longer, and a shell that holds a great deal deflects nothing. a spell is only as sticky as the thing it lands on."]
 	quest.18BDAFDF25E5CFE1.title: "Deflector Bracer"
 	quest.190E29F3D38A0E3E.quest_desc: ["a &6&lcrank linkage&r turns a turning shaft into strokes for the machine in front of it. shaft behind, machine in front, like a very orderly queue." "" "right-click toggles the throw: long is gentle, short is hard. gearing the line down trades rate for strength."]
 	quest.190E29F3D38A0E3E.title: "Make It Swing"
@@ -526,7 +528,7 @@
 	quest.2F0D4EA98BD3FE00.title: "Something to React In"
 	quest.2F4365F617AB8FA3.quest_desc: ["milk has more in it than a drink. pour a bucket into a &6&lchurn&r and work it empty-handed, and the fat clumps into &6&lbutter&r. the buttermilk is not kept." "" "butter is a fat, and fat is useful in bread."]
 	quest.2F4365F617AB8FA3.title: "Churn"
-	quest.2FFB0A1ECF667D40.quest_desc: ["every material has a figure for how much mana it holds and one for how freely mana flows through it. a spellbook cover reads the first, a clasp and a staff rod the second." "" "the arcane ingot works as a metal for modular parts, listed as Arcane, and bloody vellum as a leather. both were made with mana in mind, which is more than can be said for lead."]
+	quest.2FFB0A1ECF667D40.quest_desc: ["every material has a figure for how much mana it holds and one for how freely mana flows through it. a spellbook cover reads the first, a clasp and a staff rod the second. jei's magic figures tab shows both, along with the school the material suits best, if it suits any." "" "the arcane ingot works as a metal for modular parts, listed as Arcane, and bloody vellum as a leather. both were made with mana in mind, which is more than can be said for lead."]
 	quest.2FFB0A1ECF667D40.title: "Arcane and Bloody Vellum (Iron's Spells)"
 	quest.2FFEE5651FBA9F68.quest_desc: ["hammer a copper ingot into a plate. let go in time; the next stage is foil, and foil is where plates go to be disappointing."]
 	quest.2FFEE5651FBA9F68.title: "Copper Plate"
@@ -721,7 +723,7 @@
 	quest.45EFBFF645CD0C42.title: "Cold Room"
 	quest.45F21D3701CEC41D.quest_desc: ["sodium melts below the boiling point of water and carries heat without boiling. electrolysing hot lye in an electrolyser leaves molten sodium at the cathode, and a &6&lcoolant port&r accepts it as a liquid-metal coolant: it enters cold, the core heats it, and it leaves hot." "" "warning: notice that sodium and water do not mix. sodium meeting water in the same port blasts it."]
 	quest.45F21D3701CEC41D.title: "A Metal That Flows"
-	quest.462D7BA7AF8B30F2.quest_desc: ["a spellbook is a cover, pages and an optional clasp, laid in a crafting grid and worn in the spellbook slot, where it hangs on your hip. the cover's material lends school power and sets how much mana the book stores, and a clasp that lets mana flow brings it back faster." "" "spell slots are a setting on the pages. the page material decides the most they hold, from 4 up to 12, and each slot you bind below that gives a little general spell power instead. a thin book, it turns out, can be a loud one." "" "covers come as bound boards, limp wrap or box case, and pages are written as a codex, grimoire, primer, concordance, breviary or bestiary. most of them give one thing and take another. the blueprint table lists the figures, so the bargain is at least in writing."]
+	quest.462D7BA7AF8B30F2.quest_desc: ["a spellbook is a cover, pages and an optional clasp, laid in a crafting grid and worn in the spellbook slot, where it hangs on your hip. the cover's material lends power to any school whose side it holds more than 25 of, and sets how much mana the book stores, and a clasp that lets mana flow brings it back faster." "" "spell slots are a setting on the pages. the page material decides the most they hold, from 4 up to 12 and more the harder it leans across the element pairs, and each slot you bind below that gives a little general spell power instead. a thin book, it turns out, can be a loud one." "" "covers come as bound boards, limp wrap or box case, and pages are written as a codex, grimoire, primer, concordance, breviary or bestiary. most of them give one thing and take another. the blueprint table lists the figures, so the bargain is at least in writing."]
 	quest.462D7BA7AF8B30F2.title: "Modular Spellbook (Iron's Spells)"
 	quest.46B783B83A2BD46F.quest_desc: ["a lens can be polished by hand. hold the lens in one hand and grit in the other, then use it. hold the button and sweep circles round the lens, working every part of the face alike." "" "a lopsided sweep scratches the glass, and each lapping costs a piece of grit. the polish stays on the lens, and a telescope's blur falls with the polish of its objective."]
 	quest.46B783B83A2BD46F.title: "Lap the Glass"
@@ -737,7 +739,7 @@
 	quest.4738E0EFDF12225E.title: "A Hand Hammer"
 	quest.473BEA0DC0A7AD3D.quest_desc: ["an instrument that mounts on a storage actuator or an accessor linked to one, or on a machine casing facing it: the share of item types used, the share of capacity, and the rest lighting as it fills."]
 	quest.473BEA0DC0A7AD3D.title: "Matrix Tally (Occultism)"
-	quest.477D24A280AEDBAB.quest_desc: ["&d&o&nexperience treatise i&r: orbs and &6&lvessels&r opens the &6&lcrystal holder&r. containers come in vial, flask and carboy sizes, which is cosmopolitan for jars."]
+	quest.477D24A280AEDBAB.quest_desc: ["&d&o&nexperience treatise i&r: orbs and &6&lvessels&r opens the &6&lcrystal holder&r. containers come in vial, flask and carboy sizes, which is cosmopolitan for jars. any crystal that leans to thelema can hold experience, and so can paper, lapis, sculk and a few others. the further it leans, the higher a vessel's level can stand, 40 at the very most, and the more points it holds. not every rock has ambitions."]
 	quest.477D24A280AEDBAB.title: "Vessels"
 	quest.47BB1F198AC92DB6.quest_desc: ["one program fills a controller. store more than it holds, because ambition has to live somewhere." "" "a &6&lmemory&r drum needs &d&o&nelectrical treatise iii&r."]
 	quest.47BB1F198AC92DB6.title: "Memory"
@@ -791,6 +793,8 @@
 	quest.4E78B7B716683E64.title: "Casting Table"
 	quest.4EE541AC01486CE2.quest_desc: ["a &6&ldifferential&r lets two outputs turn at different speeds and can be set to open, limited slip or locked. it is very good at being diplomatic."]
 	quest.4EE541AC01486CE2.title: "Differential"
+	quest.4EFE5B8110478C39.quest_desc: ["some trophies are strong stuff. a nether star leans wholly to thelema, a wither skeleton skull wholly to moros and well toward eidolon, and a sculk shrieker wholly to anima. each is a material in its own right, worth a thought when an attunement wants room or the research table wants an offering. the previous owners were not consulted."]
+	quest.4EFE5B8110478C39.title: "Strong Stock"
 	quest.4F1E41836AC8629A.quest_desc: ["stand within reach of a hearth that is lit and holding heat." "" "the hearth keeps an anvil's stock warm, and keeps you warm too. it is a small domestic miracle."]
 	quest.4F1E41836AC8629A.title: "Warm Room"
 	quest.4F639FCBD0437179.quest_desc: ["the spark reader records the &6&lkind&r of the goods, one more band to sort on."]
@@ -840,7 +844,7 @@
 	quest.5425EA12527503A4.title: "Blank Treatise"
 	quest.54462BE323DE3EAD.quest_desc: ["&c&othe irradiated ghoul focus raises a ghoul that stays and serves like any of Goety's zombies, up to four of them.&r a contamination focus taints the ground, and a creature that dies there gets up as yours." "" "&c&oradiation heals them.&r one that has soaked up enough over its life becomes a super mutant, a slow, broad brute with a ground slam. you only get one of those at a time, and a ghoul in a space too tight for that bulk stays a ghoul until it has room." "" "warning: a ghoul doses whatever it is fighting up close, and a super mutant that is struck down gets up again unless it is set alight where it lies."]
 	quest.54462BE323DE3EAD.title: "Ghouls (Goety)"
-	quest.54D88CEEE882B369.quest_desc: ["three of one material in a row make &6&lxp wire&r: paper, quartz, amethyst and others carry it differently. some of them are better at it than others, and paper has noticeably tried."]
+	quest.54D88CEEE882B369.quest_desc: ["three of one material in a row make &6&lxp wire&r, if the material can hold experience and pass it on: paper, quartz, amethyst and others carry it differently. fulgur sets how fast it moves, and a material that corrodes or soaks things up too much for its thelema makes the wire leak. paper has noticeably tried."]
 	quest.54D88CEEE882B369.title: "XP Wire"
 	quest.54ECA7CE07A3BA48.quest_desc: ["reflexes are fixed. build something you can tell what to do, then give it something to read." "" "the mechanical controller runs on a turning shaft and reads programs from punch cards. it is a switch, not a dial. it needs &d&o&nmechanical treatise ii&r."]
 	quest.54ECA7CE07A3BA48.title: "A Thermostat"
@@ -1017,7 +1021,7 @@
 	quest.6986DBB9509F6970.title: "Leaks"
 	quest.69F062D9A3486F4D.quest_desc: ["a &6&lredstone coherer&r starts open. a nearby spark welds it shut, though a faint or distant one welds nothing and a fierce one fuses it solid. right-clicking taps it open again. sparks come from breakers, relays and the static generator." "" "try a cell, a coherer and an electromagnet on one line, then crank a generator within earshot. you will hear it work."]
 	quest.69F062D9A3486F4D.title: "Hear the Spark"
-	quest.6A17B05A74B53DC4.quest_desc: ["&c&oa tenth school of magic, built on radiation.&r the scroll forge takes a uranium glass block as its focus. it runs from a cheap alpha dart to a fission bomb. among the elements it answers to thelema, the mirror of moros." "" "warning: some of it does not spare the caster. a criticality flash doses you a little too, and uranium has opinions about being carried."]
+	quest.6A17B05A74B53DC4.quest_desc: ["&c&oa tenth school of magic, built on radiation.&r the scroll forge takes a uranium glass block as its focus. it runs from a cheap alpha dart to a fission bomb. among the elements it answers to thelema, the mirror of moros, and only radioactive materials give it more than the barest minimum. evocation answers to thelema too, drawing fully on the quiet kind, as in many crystals, and weakly on the radioactive." "" "warning: some of it does not spare the caster. a criticality flash doses you a little too, and uranium has opinions about being carried."]
 	quest.6A17B05A74B53DC4.title: "The Nuclear School (Iron's Spells)"
 	quest.6A444ABB2CD68E96.quest_desc: ["a &6&lhopper&r moves one item straight into the block it faces. a chain of hoppers is a longer conveyor, and a very patient one."]
 	quest.6A444ABB2CD68E96.title: "Hop Along"
@@ -1220,6 +1224,8 @@
 	quest.7DF81153094E66D8.title: "Freewheel"
 	quest.7E1345D57EA0162A.quest_desc: ["&6&laerospace treatise iv: the wandering lights&r. it opens no types; it is a record of what you saw in the sky. all that staring up finally gets you a souvenir." "" "comes with your first resolved telescope sighting of a planet, together with a sky notebook."]
 	quest.7E1345D57EA0162A.title: "Aerospace Treatise IV"
+	quest.7E5EB801A29DD187.quest_desc: ["ward has relatives. offer the research table a material holding 40 or more of an element, on a side such a ward can be written on, and ward's entry writes an elemental ward rite. the screen names it. a toughness offering still writes plain ward, and an offering that qualifies both ways goes where it is strongest." "" "written on an armor plate or a shield face, it loads one side and cuts damage of the opposite one, vanilla or modded: 5% a level over all worn armor and a raised shield, 60% at most. frost ward written with the flip box ticked is fire ward, soul ward flipped is life ward, and arcane ward flipped is decay ward. water, nature, wind and lightning ward exist only flipped, so their offerings need oleum, plastos, desmos or obex. written the normal way they take nothing, with great dignity."]
+	quest.7E5EB801A29DD187.title: "Opposite Number"
 	quest.7E635D5E86C39D54.quest_desc: ["Machines that cut, press and draw metal"]
 	quest.7E635D5E86C39D54.title: "Machine Shop"
 	quest.7ED51153DEFF9BC9.quest_desc: ["&c&oa fuse holder takes a length of fine wire that carries current up to a point and then burns through.&r choose the metal so the fuse blows before the cable does. be the cheap thing that dies first."]
