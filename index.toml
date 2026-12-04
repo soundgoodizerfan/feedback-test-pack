@@ -74,7 +74,7 @@ hash = "88de36eb9371ec4a26793e94a0ff25f3116affdb44b64272125b14b8eb8f5293"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/spell_mods.snbt"
-hash = "65c71ddbfd0f3779fc0caaae7c38ec06da8d39fd616e972ede282cf07d03aecd"
+hash = "3a6da4f9691c3ce3018c92ef1c45f010f3c37865d1b9c2d2e033c3de0ffccb3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/survival.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c7de113d7cde9048ba0fd524fab50961fa0b64d2cbda64b90fbe524dbbac9ab5"
+hash = "1c1668d574f05ab589130f43b4e807ce29a39f230b5234ae6779e50c1fdffdf1"
 
 [[files]]
 file = "mods/aether.pw.toml"
