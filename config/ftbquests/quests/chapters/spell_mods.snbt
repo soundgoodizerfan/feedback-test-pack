@@ -366,7 +366,7 @@
 		}
 		{
 			dependencies: ["066B5DC285AD9E16" "16B971BDEB1EA601"]
-			icon: { id: "feedback:deflector_bracer" }
+			icon: { id: "feedback:bracer" }
 			id: "46C3F729B9B7E71E"
 			optional: true
 			size: 0.85d

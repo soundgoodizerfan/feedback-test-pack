@@ -21,7 +21,7 @@
 			}
 			]
 			x: 0.0d
-			y: 2.3d
+			y: 5.8d
 		}
 		{
 			dependencies: ["380B5FD56F79044C" "558657879EC52D94"]
@@ -41,7 +41,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["7DDD38791AA20037"]
@@ -56,7 +56,7 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["6AA47E0C6C42F0AF"]
@@ -70,7 +70,7 @@
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["6AA47E0C6C42F0AF"]
@@ -106,7 +106,7 @@
 			}
 			]
 			x: 4.5d
-			y: 9.2d
+			y: 4.6d
 		}
 		{
 			dependencies: ["380B5FD56F79044C" "558657879EC52D94"]
@@ -121,7 +121,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 5.8d
 		}
 		{
 			dependencies: ["3C2289E89E9544E2"]
@@ -141,7 +141,7 @@
 			}
 			]
 			x: 3.0d
-			y: 1.1d
+			y: 9.2d
 		}
 		{
 			dependencies: ["477D24A280AEDBAB"]
@@ -157,7 +157,7 @@
 			}
 			]
 			x: 4.5d
-			y: 0.0d
+			y: 10.3d
 		}
 		{
 			dependencies: ["477D24A280AEDBAB"]
@@ -177,7 +177,7 @@
 			}
 			]
 			x: 4.5d
-			y: 1.1d
+			y: 9.2d
 		}
 		{
 			dependencies: ["4A62ADC8F2D5DBAE"]
@@ -202,7 +202,7 @@
 			}
 			]
 			x: 6.0d
-			y: 1.1d
+			y: 9.2d
 		}
 		{
 			dependencies: ["5C130D124152051E"]
@@ -217,7 +217,7 @@
 			}
 			]
 			x: 7.5d
-			y: 1.1d
+			y: 9.2d
 		}
 		{
 			dependencies: ["3C2289E89E9544E2"]
@@ -232,7 +232,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 5.8d
 		}
 		{
 			dependencies: ["4A9F5BB8C3BA0D7E"]
@@ -247,7 +247,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["6AE1678E347D298F"]
@@ -261,7 +261,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["7E5EB801A29DD187"]
@@ -277,13 +277,14 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["4A9F5BB8C3BA0D7E"]
 			icon: { id: "minecraft:gold_ingot" }
 			id: "04D76AF57FBA9EE5"
-			shape: "rsquare"
+			size: 1.50d
+			shape: "octagon"
 			tasks: [
 			{
 				id: "5FF0279A3043C246"
@@ -291,7 +292,37 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 5.8d
+		}
+		{
+			dependencies: ["04D76AF57FBA9EE5"]
+			icon: { id: "minecraft:copper_ingot" }
+			id: "76A56D25926B4DD2"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "09B3918F9F66ED8B"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["04D76AF57FBA9EE5"]
+			icon: { id: "minecraft:amethyst_shard" }
+			id: "086DCF89DBE2D3AA"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5672A1F855B5F453"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 6.9d
 		}
 		{
 			dependencies: ["04D76AF57FBA9EE5"]
@@ -305,7 +336,7 @@
 			}
 			]
 			x: 6.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["04D76AF57FBA9EE5"]
@@ -319,10 +350,10 @@
 			}
 			]
 			x: 6.0d
-			y: 4.6d
+			y: 8.0d
 		}
 		{
-			dependencies: ["5C130D124152051E" "4A9F5BB8C3BA0D7E"]
+			dependencies: ["5C130D124152051E"]
 			icon: { id: "feedback:disenchant_stone" }
 			id: "4C37DC421C72969E"
 			shape: "circle"
@@ -334,7 +365,7 @@
 			}
 			]
 			x: 7.5d
-			y: 0.0d
+			y: 10.3d
 		}
 		{
 			dependencies: ["380B5FD56F79044C" "558657879EC52D94"]
@@ -351,7 +382,7 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 2.3d
 		}
 		{
 			dependencies: ["0911B5BD34011BE8"]
@@ -368,7 +399,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 2.3d
 		}
 		{
 			dependencies: ["0911B5BD34011BE8"]
@@ -385,7 +416,7 @@
 			}
 			]
 			x: 3.0d
-			y: 6.9d
+			y: 3.4d
 		}
 		{
 			dependencies: ["437513F68489B775"]
@@ -402,7 +433,7 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 2.3d
 		}
 		{
 			dependencies: ["3F60BA8D27ACE616"]
@@ -419,7 +450,7 @@
 			}
 			]
 			x: 6.0d
-			y: 5.8d
+			y: 2.3d
 		}
 		{
 			dependencies: ["437513F68489B775"]
@@ -441,10 +472,10 @@
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 1.1d
 		}
 		{
-			dependencies: ["6AA47E0C6C42F0AF" "3F60BA8D27ACE616"]
+			dependencies: ["3F60BA8D27ACE616"]
 			icon: { id: "feedback:brewing_stand" }
 			id: "78DDBFB84F6C8568"
 			optional: true
@@ -457,7 +488,7 @@
 			}
 			]
 			x: 6.0d
-			y: 6.9d
+			y: 1.1d
 		}
 		{
 			dependencies: ["3F60BA8D27ACE616"]
@@ -473,7 +504,7 @@
 			}
 			]
 			x: 6.0d
-			y: 8.0d
+			y: 0.0d
 		}
 	]
 }
