@@ -105,6 +105,10 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "d558187694813a80647a5cbbaa0e05a148c2f7e4fff47dce9a20cc35e99b01c4"
 
 [[files]]
+file = "config/jei/recipe-category-sort-order.ini"
+hash = "19ad6de21c90d4eb2e68ab43ccaa4a8a3b24e225f523155acd61466fe70cf685"
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "59c9a1f969edd0ba1da9ba5ad6975951513225d0304a692c3d4c862e2360940c"
 metafile = true
