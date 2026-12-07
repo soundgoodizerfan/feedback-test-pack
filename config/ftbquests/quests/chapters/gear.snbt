@@ -51,7 +51,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 1.1d
 		}
 		{
 			dependencies: ["1B8B4D8305F1C1A7"]
@@ -65,7 +65,7 @@
 			}
 			]
 			x: 3.0d
-			y: 1.1d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6C6DCC82A2C3A0F0" "1959520F5ADC28E4"]
@@ -116,7 +116,7 @@
 			y: 3.4d
 		}
 		{
-			dependencies: ["1B8B4D8305F1C1A7"]
+			dependencies: ["0B1DA0DC782CF2B8" "1B8B4D8305F1C1A7"]
 			icon: { id: "minecraft:string" }
 			id: "73D6EE67C40FD674"
 			optional: true
@@ -129,7 +129,23 @@
 			}
 			]
 			x: 3.0d
-			y: 0.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["73D6EE67C40FD674"]
+			icon: { id: "minecraft:red_dye" }
+			id: "791DB1728B66E3DD"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5B8009258A8645DB"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 2.3d
 		}
 		{
 			dependencies: ["0B1DA0DC782CF2B8"]
@@ -257,6 +273,22 @@
 			]
 			x: 7.5d
 			y: 8.0d
+		}
+		{
+			dependencies: ["4667BB4719A1769B"]
+			icon: { id: "feedback:amulet" }
+			id: "52426234C382776D"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "576E11E3EA75734D"
+				type: "checkmark"
+			}
+			]
+			x: 7.5d
+			y: 9.2d
 		}
 		{
 			dependencies: ["46C278743EDC5F3D"]

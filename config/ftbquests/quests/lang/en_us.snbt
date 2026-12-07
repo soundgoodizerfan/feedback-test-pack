@@ -771,7 +771,7 @@
 	quest.4A10E1BFC1F0C7BC.title: "Stone Age"
 	quest.4A62ADC8F2D5DBAE.quest_desc: ["draws nearby orbs into your vessels, so you stop chasing glowing dots. pair it with an &6&lxp meter&r to read what you have."]
 	quest.4A62ADC8F2D5DBAE.title: "Orb Absorber"
-	quest.4A9F5BB8C3BA0D7E.quest_desc: ["nothing is rolled. an enchantment is an attunement written onto one part by tracing letters with a pen, so handwriting finally matters. edge, ward, yield and free work at level 1 without a rite."]
+	quest.4A9F5BB8C3BA0D7E.quest_desc: ["nothing is rolled. an enchantment is an attunement written onto one part by tracing letters with a pen, so handwriting finally matters. edge, ward, yield and free work at level 1 without a rite." "" "an attuned stack glints, tinted by the average colour of its attunements."]
 	quest.4A9F5BB8C3BA0D7E.title: "Enchanting Table"
 	quest.4ABFA74C87F277EC.quest_desc: ["an &6&lelectromagnet&r pulls dropped iron and steel toward it, and shoves diamagnetic material away. magnetism comes in strengths: weakly magnetic things such as nickel drift in more slowly. make one and watch what it picks up. it has strong opinions." "" "warning: it is built for lv. feeding it more only wears it down. it needs &d&o&nelectrical treatise ii&r."]
 	quest.4ABFA74C87F277EC.title: "Iron Hunter"
@@ -838,6 +838,8 @@
 	quest.521F4FBCFD71471D.quest_desc: ["&c&ochaos points come from causing a new kind of disorder on a target: burning, bleeding, blinding, tripping, stripping armor.&r each kind pays once per target. repeats pay less, and training dummies stop paying. mischief has diminishing returns, sadly." "" "make a note once you hold some points in the chaos tree."]
 	quest.521F4FBCFD71471D.quest_subtitle: "Earn your first points."
 	quest.521F4FBCFD71471D.title: "Chaos: Earn Points"
+	quest.52426234C382776D.quest_desc: ["an amulet is a necklace built like a pendant from a setting, a cord, a stone and an optional accent, and shares the pendant's slot. a stone attuned to a cast side gives it &6&la held cast&r: hold the cast key to charge, release to cast, stronger the longer you hold up to two seconds, and a blow taken breaks the charge. sustained acts (heat, rile, gleam, sponge, tide, charge, impulse, mend, hunger, bloom, fury, wards, dowsing) are channelled while the key is held instead, at a quarter of a cast's experience per half second. it sits on a cast key like a ring or bangle cast."]
+	quest.52426234C382776D.title: "A Held Cast"
 	quest.537B6038A21E9C96.quest_desc: ["strike is a hammer blow from nowhere, for workpieces on the ground or on a station. torque kicks a turning part faster, or spins a creature around. weld joins what it strikes to what lies behind it. carve cuts a mote out of finespace or out of a block that can be cut." "" "inverted, torque brakes a part or spins a creature the other way, weld cuts the weld and carve sets a mote from your pack. the shop has never been so lazy."]
 	quest.537B6038A21E9C96.title: "Workshop Glyphs (Ars Nouveau)"
 	quest.53D735D818749101.quest_desc: ["&6&lchemical treatise ii: heat and compression&r opens the gas &6&lcompressor&r. it moves gas only, and compressing heats the gas, because physics likes to bill you twice. naphtha vapor is the one to watch."]
@@ -1182,6 +1184,8 @@
 	quest.788E1A7BF5A5DCE5.title: "Scram Trip"
 	quest.78DDBFB84F6C8568.quest_desc: ["each essentia crystal is a brewing stand ingredient too. on the alchemy map it walks toward the node of its own effect."]
 	quest.78DDBFB84F6C8568.title: "Crystals in the Pot (Thaumaturge)"
+	quest.791DB1728B66E3DD.quest_desc: ["a modular part of a cloth material can be dyed: put it in the crafting grid with one or more vanilla dyes. the dyes mix the way leather armour's do, a dyed part can be dyed again, and the colour carries into the finished tool, curio, shield or bed." "" "wool, arcane cloth, manaweave, polyester and aramid take dye, and leather does too. coated cloth does not. the cloth was already coated, so it is past caring."]
+	quest.791DB1728B66E3DD.title: "Dyed in the Cloth"
 	quest.793388EC7C1F0A58.quest_desc: ["the frozen moon has &6&lnitrogen ice&r in its ground. warm it to about minus &b205 tu&r and it melts into nitrogen. the crystal world is rich in amethyst geodes." "" "each of the three worlds has its own ground: regolith on the moon, pale bleached rock patched with rust-stained rock on the acid-cloud world, teal crystal rock on the crystal world." "" "on the acid-cloud world the rain eats exposed hull blocks of metals that do not resist it, such as steel, iron and tin, over minutes. stainless steel, titanium and the noble metals shrug it off. a hull is only as good as its cheapest block." "" "on the crystal world the geodes ring, and the ringing cracks brittle blocks on a craft, glass and thin crystal first, now and then. tougher parts are left alone. the damage is a lost block, so it is easy to see and patch."]
 	quest.793388EC7C1F0A58.title: "Planet Prizes"
 	quest.79419957CE54EF03.quest_desc: ["&c&ochemical treatise iii: explosives.&r opens the demolition charge. it is the short chapter, and the loudest one." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with chemical ii held, find it in chests, or buy it from a villager at a high trade level."]
