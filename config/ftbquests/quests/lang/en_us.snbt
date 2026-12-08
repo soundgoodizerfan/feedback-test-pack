@@ -422,6 +422,8 @@
 	quest.253C58D34DFE1DE0.title: "Temperature"
 	quest.25575B743258CDBF.quest_desc: ["a &6&lwelding die&r in the wire drawer turns rod into welding rods instead of wire. same machine, different hole. it comes from &d&o&nmaterials treatise i&r like the other heads."]
 	quest.25575B743258CDBF.title: "Welding Die"
+	quest.2559488D9870A0A9.quest_desc: ["some frames are sealed: the visored and fishbowl helms, the hardshell chest, the sealed boot. &c&oa sealed helm and chest together keep out fumes, smoke and water, and breathe from a fitted air cylinder under water.&r a filter cartridge works there too. &6&lsealed suit&rs shed heat more slowly, which a heat plate and coolant loop can offset. a very tidy bottle with you in it."]
+	quest.2559488D9870A0A9.title: "Sealed Suit"
 	quest.25610486151EC877.quest_desc: ["&6&lrobotics treatise ii: robots&r. opens robots, robot arm, beacon and dock, radio mast, tether reel and the auto engineer. congratulations, you are now somebody's employer." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with robotics i held and mechanical ii and electrical iii held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.25610486151EC877.title: "Robotics Treatise II"
 	quest.2573A0D7811B5814.quest_desc: ["three villagers of one profession with job sites close together form a &6&lguild&r. it posts a bigger daily order. notice when one forms. they do not send invitations."]
@@ -556,6 +558,8 @@
 	quest.32A31887514A52C9.title: "Mithril and Arcane Cloth Linings (Iron's Spells)"
 	quest.32BFCABBAAABE490.quest_desc: ["use a technique from the chaos tree. leave them with what you did, plus a little something to talk about."]
 	quest.32BFCABBAAABE490.title: "Leave a Mark"
+	quest.32F927222D3C6699.quest_desc: ["the frame is the powered core of an exosuit, one for the head, chest, legs and feet, each in five shapes from light and open to heavy and plated. built at the blueprint table with an underlayer lining, carbon fibre unless you choose another, whose colour shows in the suit's dark cubes. carbon fibre, fibreglass and basalt fibre all work as lining. needs &d&o&nrobotics treatise i&r. the shape decides how much it weighs and how much it turns aside."]
+	quest.32F927222D3C6699.title: "Exo Frame"
 	quest.334FD6300216DB92.quest_desc: ["a &6&lshield&r is six faces and a rim. a small face makes a buckler that parries. a large one guards every angle once raised, but slows you and wears faster. these are builds, not separate items, so the shield shop is you." "" "shape matters too. arrows meeting a raised kite face at a slant skid off and fly on, into whatever is that way. a tall rectangular one can be stood on the ground as cover: sneak and use it, then use it again to take it back."]
 	quest.334FD6300216DB92.title: "Guard Up"
 	quest.33A0B7C4227EE7B4.quest_desc: ["set against a crucible side; open ones double the heat loss. needs &d&o&nmechanical treatise i&r. think of it as a window you can leave open on purpose."]
@@ -654,7 +658,7 @@
 	quest.3E193617CF444A7B.title: "Heat Glyphs (Ars Nouveau)"
 	quest.3E306A1468ED2279.quest_desc: ["a &6&lvacuum dryer&r turns a potion into crystals that keep. needs &d&o&nchemical treatise ii&r. warning: it scorches above its limit, so no cranking it to see what happens."]
 	quest.3E306A1468ED2279.title: "Potion Salts"
-	quest.3E5A9F220E315BE6.quest_desc: ["machine heads are drawn at a blueprint table, shaped at a smithing table and put together in a crafting grid. three stations for one little head." "" "misuse wears the head, not the machine, which is generous of it. the edge must be harder than what it cuts."]
+	quest.3E5A9F220E315BE6.quest_desc: ["machine heads are drawn at a blueprint table, shaped at a smithing table and put together in a crafting grid. three stations for one little head." "" "misuse wears the head, not the machine, which is generous of it. the edge must be harder than what it cuts." "" "the deforming machines (press, &6&lroll&ring mill, wire drawer, lathe, drill press, grinding wheel), the part bench and the vice also take a die item, which picks what a step makes. a swage block or draw plate is such a die. a die must be at least as hard as the stock, and it wears with every finished piece."]
 	quest.3E5A9F220E315BE6.title: "Rolls and Dies"
 	quest.3E772FCE1BE2AB3C.quest_desc: ["a &6&ldosimeter&r keeps a running dose. a rate means little by itself; what matters is rate times time. loitering has a price."]
 	quest.3E772FCE1BE2AB3C.title: "Dosimeter"
@@ -733,6 +737,8 @@
 	quest.4667BB4719A1769B.title: "A Stone to Cast"
 	quest.46B783B83A2BD46F.quest_desc: ["a lens can be polished by hand. hold the lens in one hand and grit in the other, then use it. hold the button and sweep circles round the lens, working every part of the face alike." "" "a lopsided sweep scratches the glass, and each lapping costs a piece of grit. the polish stays on the lens, and a telescope's blur falls with the polish of its objective."]
 	quest.46B783B83A2BD46F.title: "Lap the Glass"
+	quest.46C0A20AB10F250F.quest_desc: ["the &6&lreactor chest&r frame has a battery bay that can seat a nether star. it trickles charge into the suit battery while the suit runs, and it heats the suit the whole time: there is no off switch. after about ten hours the star is spent and the bay is empty. a heat plate and coolant loop carry the heat away. a very small sun worn on the chest."]
+	quest.46C0A20AB10F250F.title: "Reactor Chest"
 	quest.46C278743EDC5F3D.quest_desc: ["plates of one metal plus leather, shapeless, make a &6&lbracer&r for the curios &6&lbracer&r slot. it widens your parry window a little. combat gear appears once you have wrought iron plate. a small upgrade with a big forearm energy."]
 	quest.46C278743EDC5F3D.title: "Bracer"
 	quest.46C3F729B9B7E71E.quest_desc: ["a parry or kick that staggers a caster cancels the spell mid-cast. casting costs no stamina."]
@@ -779,6 +785,8 @@
 	quest.4B3E8636338ECF59.title: "Plating and Refining"
 	quest.4B40D895308340D8.quest_desc: ["Built from parts, not picked from a list."]
 	quest.4B40D895308340D8.title: "Weapons"
+	quest.4B6ADF1EF6BCA54A.quest_desc: ["frames carry hooks of their own. stomper legs land a slam, the sabatons' trample. strut legs lengthen the stride. talon boots grip ice, and hold or climb a wall when you sneak against it, drawing battery from a powered suit while they do. the helm takes an optional glass pane that trades some protection for less weight." "" "a titan frame is the heaviest and best armoured, and very slow without power. a suit that holds a matching upgrade module takes a set name: Stark, Marine, Mecha, Gapnaut's or Brotherhood."]
+	quest.4B6ADF1EF6BCA54A.title: "Legs, Boots and Glass"
 	quest.4BC474359EF5F912.quest_desc: ["wash dirt, gravel or mud in water for clay, then fire it. &6&lbrick&rs are the stuff of nearly every furnace part, so get used to the sight of them."]
 	quest.4BC474359EF5F912.title: "Clay and Brick"
 	quest.4C37DC421C72969E.quest_desc: ["&d&o&nexperience treatise iii&r: spending it opens the &6&ldisenchanting stone&r. the stone does the unmaking, and you get the change back. flaws from an overloaded part leave with the effect that caused them; other flaws stay."]
@@ -787,7 +795,7 @@
 	quest.4D0EA602FA913EBC.title: "Electric Brain"
 	quest.4D1678088F6B0EE8.quest_desc: ["buy from a villager, or sell it something. capitalism, but small and green." "" "standing with the village sets the prices."]
 	quest.4D1678088F6B0EE8.title: "Fair Trade"
-	quest.4D18E2ED429337DB.quest_desc: ["an exosuit is ordinary modular armor with fittings added at the engineering table's fit tab: a servo (a finished dynamotor), a &6&lbattery&r bay in the chestplate, and a sensor head in the helmet. the battery powers strength, jump and dash, plating, night sight and thermal view." "" "without a battery or with it flat, the suit is dead weight, never a lock. a very expensive coat rack, but never a locked door."]
+	quest.4D18E2ED429337DB.quest_desc: ["an exosuit is built on an exo frame, one per slot, with fittings added at the blueprint table: a servo (a finished dynamotor), a &6&lbattery&r bay in the chestplate, and a sensor head in the helmet. the battery powers strength, jump and dash, plating, night sight and thermal view." "" "without a battery or with it flat, the suit is dead weight, never a lock. a very expensive coat rack, but never a locked door."]
 	quest.4D18E2ED429337DB.title: "Battery for the Suit"
 	quest.4D67C70FD4A2C46F.quest_desc: ["get a &6&lgalvanic cell&r item in hand. notice that the anode wears away as it works, and that its shape trades current against lifetime. everything is a trade, even the chemistry."]
 	quest.4D67C70FD4A2C46F.title: "Cell on the Bench"
@@ -860,6 +868,10 @@
 	quest.54ECA7CE07A3BA48.title: "A Thermostat"
 	quest.558657879EC52D94.quest_desc: ["make your first tool or part out of wrought or cast iron. the prologue ends here and the sciences open up: electricity, heat and blaze, xp and sculk." "" "notice that iron is the first metal a plain fire cannot work. it has opinions about your campfire."]
 	quest.558657879EC52D94.title: "Iron Age"
+	quest.559534AA5D9327F9.quest_desc: ["most curios take a &6&ltrim plate&r in their accent slot: amulet, back ornament, back plate, bangle, bracer, charm, circlet, cloak, glove, head ornament, mask, pendant, quiver, scarf, spectacles and waist belt. rings take none." "" "the pattern shows as light and shade in the trim pieces. a gem trim still adds mana capacity and flow."]
+	quest.559534AA5D9327F9.title: "Trimmed Curios"
+	quest.55C589C5241A240E.quest_desc: ["a &6&ltrim plate&r is shaped at the part bench from a cord, skin, nugget or ingot. the stock is its colour. the standard shape is a plain band, and there are eighteen pattern shapes besides: sentry, dune, coast, wild, ward, eye, vex, tide, snout, rib, spire, wayfinder, shaper, silence, raiser, host, flow and bolt. the pattern is simply the shape you cut. each costs its own amount of stock, and silence the most." "" "fit it in the accent slot of a helmet, chestplate, leggings or boots, or of an exo frame's helm, chest, legs and boots. worn armour shows it as bands and an emblem, an exosuit as something more sci-fi, and the titan frame as a paint job. notice that the sleek exo helm gets a faceplate design per pattern."]
+	quest.55C589C5241A240E.title: "Trim Plate"
 	quest.563AB428B0FFAA56.quest_desc: ["a &6&lconveyor belt&r carries things at the speed of the shaft behind its head. modules on top of it sort, weigh, cool and count what rides. it is basically a tiny airport."]
 	quest.563AB428B0FFAA56.title: "Belt Line"
 	quest.56650DFDC3221BB5.quest_desc: ["&6&lelectrical treatise i: cells and static charge&r. opens batteries, galvanic cells, leyden jars, generators and several instruments. you start out gently, with a small spark and a smaller ego." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp, find it in chests, or buy it from a villager at a high trade level."]

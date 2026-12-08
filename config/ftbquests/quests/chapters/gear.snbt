@@ -21,7 +21,7 @@
 			}
 			]
 			x: 0.0d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["6C6DCC82A2C3A0F0"]
@@ -36,7 +36,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 6.9d
 		}
 		{
 			dependencies: ["1B8B4D8305F1C1A7"]
@@ -51,7 +51,7 @@
 			}
 			]
 			x: 3.0d
-			y: 1.1d
+			y: 6.9d
 		}
 		{
 			dependencies: ["1B8B4D8305F1C1A7"]
@@ -65,7 +65,7 @@
 			}
 			]
 			x: 3.0d
-			y: 0.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["6C6DCC82A2C3A0F0" "1959520F5ADC28E4"]
@@ -81,7 +81,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 3.4d
 		}
 		{
 			dependencies: ["0B1DA0DC782CF2B8"]
@@ -97,7 +97,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 4.6d
 		}
 		{
 			dependencies: ["0B1DA0DC782CF2B8"]
@@ -113,10 +113,10 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 2.3d
 		}
 		{
-			dependencies: ["0B1DA0DC782CF2B8" "1B8B4D8305F1C1A7"]
+			dependencies: ["1B8B4D8305F1C1A7"]
 			icon: { id: "minecraft:string" }
 			id: "73D6EE67C40FD674"
 			optional: true
@@ -129,7 +129,41 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 9.2d
+		}
+		{
+			dependencies: ["73D6EE67C40FD674"]
+			icon: { id: "feedback:armour_trim" }
+			id: "55C589C5241A240E"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "449C4B5D74522F5D"
+				item: { count: 1, id: "feedback:armour_trim" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 9.2d
+		}
+		{
+			dependencies: ["55C589C5241A240E"]
+			icon: { id: "feedback:amulet" }
+			id: "559534AA5D9327F9"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "44EB824415AAFA1E"
+				item: { count: 1, id: "feedback:armour_trim" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 9.2d
 		}
 		{
 			dependencies: ["73D6EE67C40FD674"]
@@ -145,7 +179,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 10.3d
 		}
 		{
 			dependencies: ["0B1DA0DC782CF2B8"]
@@ -160,7 +194,7 @@
 			}
 			]
 			x: 3.0d
-			y: 6.9d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0B1DA0DC782CF2B8" "558657879EC52D94"]
@@ -176,7 +210,7 @@
 			}
 			]
 			x: 3.0d
-			y: 8.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["46C278743EDC5F3D"]
@@ -191,7 +225,7 @@
 			}
 			]
 			x: 4.5d
-			y: 9.2d
+			y: 4.6d
 		}
 		{
 			dependencies: ["46C278743EDC5F3D" "68C871680B024316"]
@@ -208,7 +242,7 @@
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 2.3d
 		}
 		{
 			dependencies: ["46C278743EDC5F3D"]
@@ -224,7 +258,7 @@
 			}
 			]
 			x: 4.5d
-			y: 10.3d
+			y: 5.8d
 		}
 		{
 			dependencies: ["46C278743EDC5F3D"]
@@ -240,7 +274,7 @@
 			}
 			]
 			x: 4.5d
-			y: 8.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["5A1DCC10EB537776"]
@@ -256,7 +290,7 @@
 			}
 			]
 			x: 6.0d
-			y: 8.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["4667BB4719A1769B"]
@@ -272,7 +306,7 @@
 			}
 			]
 			x: 7.5d
-			y: 8.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["4667BB4719A1769B"]
@@ -288,7 +322,7 @@
 			}
 			]
 			x: 7.5d
-			y: 9.2d
+			y: 2.3d
 		}
 		{
 			dependencies: ["46C278743EDC5F3D"]
@@ -305,7 +339,7 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 1.1d
 		}
 		{
 			dependencies: ["46C278743EDC5F3D"]
@@ -322,7 +356,7 @@
 			}
 			]
 			x: 4.5d
-			y: 11.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6C6DCC82A2C3A0F0" "1959520F5ADC28E4"]
@@ -337,7 +371,7 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 8.0d
 		}
 		{
 			dependencies: ["0B1DA0DC782CF2B8" "68C871680B024316"]
@@ -352,10 +386,67 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 1.1d
 		}
 		{
-			dependencies: ["2C4866A70BAB0533" "1B8B4D8305F1C1A7"]
+			dependencies: ["3B54FD369A3E9261"]
+			icon: { id: "feedback:exo_chest_frame" }
+			id: "32F927222D3C6699"
+			shape: "circle"
+			tasks: [
+			{
+				id: "3DD42FF625C2A401"
+				item: { count: 1, id: "feedback:exo_chest_frame" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 6.9d
+		}
+		{
+			dependencies: ["32F927222D3C6699"]
+			icon: { id: "feedback:exo_helm_frame" }
+			id: "2559488D9870A0A9"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "2140583082AA60E1"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["2559488D9870A0A9"]
+			icon: { id: "feedback:exo_chest_frame" }
+			id: "46C0A20AB10F250F"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "32858C7475408A11"
+				type: "checkmark"
+			}
+			]
+			x: 7.5d
+			y: 5.8d
+		}
+		{
+			dependencies: ["32F927222D3C6699"]
+			icon: { id: "feedback:exo_legs_frame" }
+			id: "4B6ADF1EF6BCA54A"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "2609B4E6C3DFF2C1"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["32F927222D3C6699"]
 			icon: { id: "feedback:battery" }
 			id: "4D18E2ED429337DB"
 			shape: "circle"
@@ -366,8 +457,8 @@
 				type: "item"
 			}
 			]
-			x: 4.5d
-			y: 4.6d
+			x: 6.0d
+			y: 6.9d
 		}
 		{
 			dependencies: ["4D18E2ED429337DB"]
@@ -381,8 +472,8 @@
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 5.8d
+			x: 7.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["4D18E2ED429337DB" "68C871680B024316"]
@@ -397,8 +488,8 @@
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 4.6d
+			x: 7.5d
+			y: 6.9d
 		}
 		{
 			dependencies: ["3B15B7A6610DB1B4"]
@@ -412,8 +503,8 @@
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 4.6d
+			x: 9.0d
+			y: 6.9d
 		}
 		{
 			dependencies: ["3B15B7A6610DB1B4"]
@@ -429,8 +520,8 @@
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 5.8d
+			x: 9.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3B15B7A6610DB1B4"]
@@ -446,8 +537,8 @@
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 3.4d
+			x: 9.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["3B15B7A6610DB1B4"]
@@ -463,8 +554,8 @@
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 6.9d
+			x: 9.0d
+			y: 9.2d
 		}
 		{
 			dependencies: ["4D18E2ED429337DB"]
@@ -480,8 +571,8 @@
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 2.3d
+			x: 7.5d
+			y: 4.6d
 		}
 		{
 			dependencies: ["1A7AC0E115B370FD"]
@@ -497,8 +588,8 @@
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 2.3d
+			x: 9.0d
+			y: 4.6d
 		}
 		{
 			dependencies: ["1A7AC0E115B370FD"]
@@ -514,8 +605,8 @@
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 1.1d
+			x: 9.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["42BB5C06C39AC9A6"]
@@ -529,8 +620,8 @@
 				type: "item"
 			}
 			]
-			x: 9.0d
-			y: 4.6d
+			x: 10.5d
+			y: 6.9d
 		}
 	]
 }
