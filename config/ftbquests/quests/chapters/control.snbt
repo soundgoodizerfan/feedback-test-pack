@@ -24,7 +24,7 @@
 			}
 			]
 			x: 0.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["1A96C4BEDB9F42DA"]
@@ -39,7 +39,7 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["1A96C4BEDB9F42DA"]
@@ -54,7 +54,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["1A96C4BEDB9F42DA"]
@@ -69,7 +69,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["001F833861288838"]
@@ -84,7 +84,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["69F062D9A3486F4D"]
@@ -101,7 +101,7 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["69F062D9A3486F4D"]
@@ -116,7 +116,7 @@
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1A96C4BEDB9F42DA"]
@@ -133,7 +133,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["54ECA7CE07A3BA48"]
@@ -148,7 +148,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["016DD0AF07D0A28F"]
@@ -168,7 +168,7 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["016DD0AF07D0A28F"]
@@ -246,7 +246,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["47BB1F198AC92DB6"]
@@ -266,7 +266,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["750A788C860C063C"]
@@ -281,7 +281,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["001F833861288838"]
@@ -296,7 +296,7 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["7DEAA4FFB7092ADA"]
@@ -311,7 +311,7 @@
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["646843916B048173"]
@@ -328,13 +328,14 @@
 			}
 			]
 			x: 6.0d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["646843916B048173"]
 			icon: { id: "feedback:electronic_circuit" }
 			id: "7083ACA00499FF96"
-			shape: "circle"
+			size: 1.50d
+			shape: "octagon"
 			tasks: [
 			{
 				id: "1F9EBF6ACDEA181B"
@@ -343,7 +344,7 @@
 			}
 			]
 			x: 6.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["7083ACA00499FF96"]
@@ -360,7 +361,7 @@
 			}
 			]
 			x: 7.5d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["7083ACA00499FF96"]
@@ -382,7 +383,7 @@
 			}
 			]
 			x: 7.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["2A6AB12936D97AE4"]
@@ -399,7 +400,7 @@
 			}
 			]
 			x: 9.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["7083ACA00499FF96" "4D0EA602FA913EBC"]
@@ -416,7 +417,7 @@
 			}
 			]
 			x: 9.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["4D0EA602FA913EBC"]
@@ -433,7 +434,7 @@
 			}
 			]
 			x: 9.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["7083ACA00499FF96"]
@@ -445,17 +446,46 @@
 			tasks: [
 			{
 				id: "2FF2ECFEDC73C104"
-				item: { count: 1, id: "feedback:phosphor_screen" }
-				type: "item"
-			}
-			{
-				id: "6FF99AFCD66FDDB2"
 				item: { count: 1, id: "feedback:oscilloscope" }
 				type: "item"
 			}
 			]
 			x: 7.5d
-			y: 3.4d
+			y: 4.6d
+		}
+		{
+			dependencies: ["7083ACA00499FF96"]
+			icon: { id: "feedback:phosphor_display" }
+			id: "09AA12DE50B599FD"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "18F06F4A73FB7C4E"
+				item: { count: 1, id: "feedback:phosphor_display" }
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["750A788C860C063C"]
+			icon: { id: "feedback:library_rack" }
+			id: "53EFB4A905FCB2FB"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "1D3A5F3156BB07A0"
+				item: { count: 1, id: "feedback:library_rack" }
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 2.3d
 		}
 	]
 }

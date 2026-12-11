@@ -69,7 +69,7 @@
 	quest.010794AFC2A4C4CE.title: "Combat"
 	quest.011C74745C519E2B.quest_desc: ["a heat source is only a heat source. make one that sustains itself, and keep it cooled." "" "&c&owarning: a reactor cannot be switched off instantly, decay heat lingers for a long time, and an overheated core builds pressure, hisses, then bursts into radioactive slag.&r you will regret this if you ignore the hissing."]
 	quest.011C74745C519E2B.title: "Criticality"
-	quest.016DD0AF07D0A28F.quest_desc: ["hold a &6&lcontroller&r. it is on or off only, with a limited number of cards and variables, so plan what it should decide. it is decisive, not deep."]
+	quest.016DD0AF07D0A28F.quest_desc: ["hold a &6&lcontroller&r. it is on or off only, with a limited program size and number of variables, so plan what it should decide. it is decisive, not deep."]
 	quest.016DD0AF07D0A28F.title: "Get a Controller"
 	quest.0191229BC9237645.quest_desc: ["the drag reader records grip: how hard the goods resist being pulled across a surface."]
 	quest.0191229BC9237645.title: "Friction"
@@ -172,13 +172,15 @@
 	quest.098EE23DA714C964.title: "Onslaught: Earn Points"
 	quest.0990178BB899BA6D.quest_desc: ["&6&lchemical treatise i: pressure vessels&r. opens pressure vessels, boilers and gas tanks, plus the mixer, vacuum pump and flare stack. a book about containing things that would rather not be contained." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp, find it in chests, or buy it from a villager at a high trade level. clerics sell chemical i and ii." "" "the electrolyser also needs electrical i."]
 	quest.0990178BB899BA6D.title: "Chemical Treatise I"
+	quest.09AA12DE50B599FD.quest_desc: ["a &6&lphosphor display&r is a text screen for programs. set tiles side by side in a flat rectangle, all facing one way, and they join into one screen of up to 8 by 8 tiles. link it to a controller and a program prints text to it. a dye tints the text. it needs the engineering table and &d&o&nelectrical treatise iii&r; a computer wants one too."]
+	quest.09AA12DE50B599FD.title: "Words on Glass"
 	quest.09C0803D357EC170.quest_desc: ["knead dough at the prep table and look at the shapes on offer. one is folded over fat again and again, and with butter in it the loaf is called &6&llaminated bread&r. the layers stay apart and bake crisp."]
 	quest.09C0803D357EC170.title: "Laminated Bread"
 	quest.09CFDA00A8BCFDE1.quest_desc: ["a brick pan on top of a fire. &c&onotice how close to the flame it settles, and that a hot pan burns a bare hand.&r cosy, but rude to touch."]
 	quest.09CFDA00A8BCFDE1.title: "Hearth"
 	quest.09DBA5FB699AC93F.quest_desc: ["a head's shape decides what it does besides hit. a curved blade bites harder drawn sideways past a target, a tapered one springs round a guard, a leaf blade has a sweet spot just inside its reach, and a utility blade cuts you free of ropes and webs." "" "a bearded axe catches a wall in mid-air, a war pick can be driven into one and left as a step, and a prospector's pick has ping!. among boots, rowelled spurs make kicks draw blood and mounts hurry, clink loudly and snag on ladders. a revolver's gun option key turns the cylinder one round on." "" "the mace, war hammer, butcher and bardiche shapes want &d&o&nweapons treatise i&r. plain heads and spears ask nobody's permission."]
 	quest.09DBA5FB699AC93F.title: "Shapes with Habits"
-	quest.0A24D5E0742A3FC6.quest_desc: ["a &6&ldata connector&r links a sensor or node to a controller. right-click the node, then the controller. long links need fine wire along the way, because distance is never free." "" "notice that a superconducting line goes dark if too many links crowd one end, and that the cold of a dimension raises that limit: about two and a half times on the frozen moon."]
+	quest.0A24D5E0742A3FC6.quest_desc: ["a &6&ldata connector&r links a sensor or node to a controller. right-click the node, then the controller. a linked device gets a name automatically, which a program uses to call it: rename it in the computer's links window, or put a name tag on the device. long links need fine wire along the way, because distance is never free." "" "notice that a superconducting line goes dark if too many links crowd one end, and that the cold of a dimension raises that limit: about two and a half times on the frozen moon."]
 	quest.0A24D5E0742A3FC6.title: "Link It Up"
 	quest.0A335D31CFDA6F10.quest_desc: ["a &6&lmembrane sensor&r is a film of phantom membrane that mounts only on a machine casing or a controller. link it up and it reads how sleepless the most tired player nearby is, rising to full at about an hour without sleep, plus whether anyone is in reach at all. it needs no power and only measures. &c&otwo more channels read the strongest loose toxic gas cloud nearby, and what kind it is: half for a cloud that hangs, full for a heavy one that has settled.&r"]
 	quest.0A335D31CFDA6F10.title: "A Nose for Sleeplessness"
@@ -278,7 +280,7 @@
 	quest.1594E709C46D0364.title: "A Place for Your Books"
 	quest.16098BC652BF74CF.quest_desc: ["&c&oradiation is stopped by dense material, which is why a lead chest works and a wooden one does not.&r a &6&lsealed liner&r puts lead around a bay, so radioactive goods give off only what lead lets out. a bare bay radiates in full, onto everyone in the aisle." "" "why lead and not iron is a question the geiger counter will answer."]
 	quest.16098BC652BF74CF.title: "Sealed Liner"
-	quest.161AD7FF69F10E64.quest_desc: ["link the dock with a data connector to a controller. a sensor card on channels 1 to 4 reads the count of the goods in that watch slot, and an actuator pulse on the same channel queues one stack of it. channel 0 holds retrievals off while storing carries on." "" "holding a channel on asks once. it has to turn off and on again to ask again. a stock level that orders its own restock: that is a thermostat for your pantry."]
+	quest.161AD7FF69F10E64.quest_desc: ["link the dock with a data connector to a controller. a program reads the count of the goods in a watch slot on channels 1 to 4, and pulsing the same channel queues one stack of it. channel 0 holds retrievals off while storing carries on." "" "holding a channel on asks once. it has to turn off and on again to ask again. a stock level that orders its own restock: that is a thermostat for your pantry."]
 	quest.161AD7FF69F10E64.title: "The Dock Is a Node"
 	quest.1653174F196CF993.quest_desc: ["open the veil tree and learn a node. backstab is the root: a quiet weapon hits far harder on what has not noticed you or has its back turned. later nodes need their prerequisites first; nobody sneaks past those."]
 	quest.1653174F196CF993.quest_subtitle: "Learn your first node."
@@ -487,7 +489,7 @@
 	quest.29F505259DD46349.title: "Slow Simmer"
 	quest.2A33FE8D79515479.quest_desc: ["there is no iron sword, only a blade of one metal on a grip of another. shape a head at the smithing table, a handle at the woodworking table (or a stone head at the stonecutter), add a binding, and put them together in the crafting grid." "" "names follow measurements. one blade is a knife, a sword, a spear or a glaive according to its length and the haft under it, and one hammer head is a small bench tool, a fighting maul or a machine's striker according to size and handle." "" "a handle or stone head is made in a session, not one click. with an axe in the woodworking table's slot, aim at the ghost cut line, hold to charge and let go to swing: more charge shakes the landing marker more, and too light a swing does not cut through. with a saw (at the woodworking table, or the stonecutter's saw), hold and draw the piece through the blade steadily along the guide. set the piece's orientation first if you like, or press Auto for a quick, sloppy job. a better session keeps the part nearer the aimed dimensions. plain planks, slabs and vanilla stonecutting stay one click." "" "pick the pieces for what they are made of: hardness, mass and balance decide what the tool does. yes, there is homework." "" "a tip that expands unlike its head strains the join when the piece swings hot, and the tool loses condition."]
 	quest.2A33FE8D79515479.title: "A Head on a Handle"
-	quest.2A506440198D8ACC.quest_desc: ["a &6&llaser&r seats a crystal that lases, such as ruby or emerald, and wants an mv line. &c&oswitched on, by a controller switch card or redstone, it fires a beam that cuts blocks by hardness and burns whatever lives in it.&r switched off, it only measures the distance ahead." "" "a firing laser also marks made parts lying in its beam, stamping their axes exact." "" "notice that the crystal heats while it fires and cracks if you push it, so hard cuts are done in pulses. made at the engineering table, and it needs &d&o&nelectrical treatise iv&r: lasers."]
+	quest.2A506440198D8ACC.quest_desc: ["a &6&llaser&r seats a crystal that lases, such as ruby or emerald, and wants an mv line. &c&oswitched on, by a controller program or redstone, it fires a beam that cuts blocks by hardness and burns whatever lives in it.&r switched off, it only measures the distance ahead." "" "a firing laser also marks made parts lying in its beam, stamping their axes exact." "" "notice that the crystal heats while it fires and cracks if you push it, so hard cuts are done in pulses. made at the engineering table, and it needs &d&o&nelectrical treatise iv&r: lasers."]
 	quest.2A506440198D8ACC.title: "Light, Pumped"
 	quest.2A6AB12936D97AE4.quest_desc: ["an &6&lelectroscope&r tells you the band of a line and a &6&lgalvanometer&r its current. neither is required, but guessing on a live line is how you get hurt." "" "&c&owarning: touching either to a bare live wire shocks you.&r the tool is not a magic wand."]
 	quest.2A6AB12936D97AE4.title: "Meter Everything"
@@ -626,7 +628,7 @@
 	quest.3AA6D8D044E466A7.title: "Rolling Mill"
 	quest.3B1368368B9BFE0C.quest_desc: ["a &6&lbreaker&r trips at its gauge's rating and lets you cut a line by hand. opening one under heavy current costs it condition." "" "&c&owarning: at the very highest bands, opening a breaker under load throws an arc flash that burns and ignites everything living within a few blocks.&r that includes you, and your opinion of breakers."]
 	quest.3B1368368B9BFE0C.title: "Cut It Off"
-	quest.3B15B7A6610DB1B4.quest_desc: ["a small battery-powered crawler built from a chassis, a drive and a tool head. it needs a battery and a punch card with its program. needs &6&lrobot&rics &d&o&ntreatise ii&r: &6&lrobot&rs. it is small, earnest and not very bright."]
+	quest.3B15B7A6610DB1B4.quest_desc: ["a small battery-powered crawler built from a chassis, a drive and a tool head. it needs a battery and a punch card with its program. the circuit elements it carries set how long a program it holds. needs &6&lrobot&rics &d&o&ntreatise ii&r: &6&lrobot&rs. it is small, earnest and not very bright."]
 	quest.3B15B7A6610DB1B4.title: "Robot"
 	quest.3B2F5F1ED31BB62F.quest_desc: ["the Enchanter's Sword can be rebuilt as a blade part, and the blade can also be made at the engineering table with &d&o&nWeapons Treatise I&r. a modular build carrying that blade takes a spell on a Scribe's Table, by the sword's own scribing rules. a blow from a modular weapon carrying an Ars spell casts that spell on whatever it hit."]
 	quest.3B2F5F1ED31BB62F.title: "Enchanter's Sword (Ars Nouveau)"
@@ -763,7 +765,7 @@
 	quest.473BEA0DC0A7AD3D.title: "Matrix Tally (Occultism)"
 	quest.477D24A280AEDBAB.quest_desc: ["&d&o&nexperience treatise i&r: orbs and &6&lvessels&r opens the &6&lcrystal holder&r. containers come in vial, flask and carboy sizes, which is cosmopolitan for jars. any crystal that leans to thelema can hold experience, and so can paper, lapis, sculk and a few others. the further it leans, the higher a vessel's level can stand, 40 at the very most, and the more points it holds. not every rock has ambitions."]
 	quest.477D24A280AEDBAB.title: "Vessels"
-	quest.47BB1F198AC92DB6.quest_desc: ["one program fills a controller. store more than it holds, because ambition has to live somewhere." "" "a &6&lmemory&r drum needs &d&o&nelectrical treatise iii&r."]
+	quest.47BB1F198AC92DB6.quest_desc: ["one program fills a controller. store more than it holds, because ambition has to live somewhere." "" "a &6&lmemory&r drum adds &6&lmemory&r, a card rack adds program size and links, and an escapement doubles the work a mechanical controller does each tick. a memory drum needs &d&o&nelectrical treatise iii&r."]
 	quest.47BB1F198AC92DB6.title: "Memory"
 	quest.47D0AC6E92043076.quest_desc: ["&c&oan attuned charm fires its side's burst on its own, no key needed: the talisman when you are hurt, the lucky foot on a fall that would hurt, the fang when your health drops under a third, the knot while you burn or drown.&r it pays the cost, wear, cooldown and charges of a jewel cast, and takes no cast slot. &c&oa guard or movement burst goes off just before the blow or the landing.&r" "" "an attuned bead strand rides along on every ring, bangle or charm cast: each attuned bead runs its side's act again, at a quarter of a level per bead level. riders cost extra experience and wear the strand, and do not set off riders of their own."]
 	quest.47D0AC6E92043076.title: "Charms and Strands"
@@ -801,7 +803,7 @@
 	quest.4BC474359EF5F912.title: "Clay and Brick"
 	quest.4C37DC421C72969E.quest_desc: ["&d&o&nexperience treatise iii&r: spending it opens the &6&ldisenchanting stone&r. the stone does the unmaking, and you get the change back. flaws from an overloaded part leave with the effect that caused them; other flaws stay."]
 	quest.4C37DC421C72969E.title: "Spend It"
-	quest.4D0EA602FA913EBC.quest_desc: ["the &6&lelectric controller&r is a controller you program electrically and that talks to more of the world. it builds on a controller, a memory board and a circuit, so bring your whole résumé."]
+	quest.4D0EA602FA913EBC.quest_desc: ["the &6&lelectric controller&r is a controller you program electrically and that talks to more of the world. it builds on a controller, a memory board and a circuit, so bring your whole résumé. whatever a program prints shows up in jade and on a computer's monitor."]
 	quest.4D0EA602FA913EBC.title: "Electric Brain"
 	quest.4D1678088F6B0EE8.quest_desc: ["buy from a villager, or sell it something. capitalism, but small and green." "" "standing with the village sets the prices."]
 	quest.4D1678088F6B0EE8.title: "Fair Trade"
@@ -841,7 +843,7 @@
 	quest.510FCCAD21CD2D98.title: "Other Skies"
 	quest.5131B0901ECB69D3.quest_desc: ["what the nether gives is not yet usable. melt it down and cast it. raw debris is a rough draft."]
 	quest.5131B0901ECB69D3.title: "Debris, Refined"
-	quest.5167E7B516876AA7.quest_desc: ["an &6&loscilloscope&r placed against a cable draws the current trace on its own screen, and it is surprisingly pretty. right-click it for the latest samples. the &6&lphosphor screen&r, sealed from glass on a firebox, is now only a crafting part: it goes into the scope, and nothing drives it. reheating or a splash of water shatters it."]
+	quest.5167E7B516876AA7.quest_desc: ["an &6&loscilloscope&r placed against a cable draws the current trace on its own screen, and it is surprisingly pretty. right-click it for the latest samples. it is made from glass and glowstone dust."]
 	quest.5167E7B516876AA7.title: "See the Signal"
 	quest.51AD8B554C0306F4.quest_desc: ["with the Aether installed, its famous swords can be reworked. a found holy, flaming or lightning sword turns into a modular blade of its own kind, and a candy cane blade needs only sugar in the crafting grid. the others are drawn at the engineering table, with hammer and file." "" "a relic blade is a part in its own right. it is craftable and it never melts down. its zanite, ambrosium and gravitite cousins are ordinary materials, though gravitite floats over an electromagnet. whether that is useful is between you and the magnet. a digging head made of any of them is not slowed on the Aether's own blocks."]
 	quest.51AD8B554C0306F4.title: "Relics, Reforged"
@@ -862,6 +864,8 @@
 	quest.537B6038A21E9C96.title: "Workshop Glyphs (Ars Nouveau)"
 	quest.53D735D818749101.quest_desc: ["&6&lchemical treatise ii: heat and compression&r opens the gas &6&lcompressor&r. it moves gas only, and compressing heats the gas, because physics likes to bill you twice. naphtha vapor is the one to watch."]
 	quest.53D735D818749101.title: "Squeeze"
+	quest.53EFB4A905FCB2FB.quest_desc: ["a &6&llibrary rack&r is a controller upgrade that holds up to four function cards, each saved from the programmer with save function. a program calls a stored function by name, and every linked controller can too. with one fitted, a program may declare global functions, and linked controllers may read and write each other's variables."]
+	quest.53EFB4A905FCB2FB.title: "A Shelf of Functions"
 	quest.53F81065C2898257.quest_desc: ["a &6&lrotary bearing&r turns whatever you build in front of it. right-click with an empty hand to bring the built piece to life, and again to put it back, like a tiny frankenstein switch." "" "sneak-use cycles its role: turn with the shaft, steer, or work as a roll, pitch or yaw surface." "" "a bearing with nothing to build from, but another body right in front of it, hinges that body as it stands. a held arm can have a second point of support, and putting this one back only lets go."]
 	quest.53F81065C2898257.title: "Rotary Bearing"
 	quest.53FCF31BE2083FFE.quest_desc: ["eat food that was &6&lkept cold&r and is still sound. a small victory, served chilled."]
@@ -874,7 +878,7 @@
 	quest.54462BE323DE3EAD.title: "Ghouls (Goety)"
 	quest.54D88CEEE882B369.quest_desc: ["three of one material in a row make &6&lxp wire&r, if the material can hold experience and pass it on: paper, quartz, amethyst and others carry it differently. fulgur sets how fast it moves, and a material that corrodes or soaks things up too much for its thelema makes the wire leak. paper has noticeably tried."]
 	quest.54D88CEEE882B369.title: "XP Wire"
-	quest.54ECA7CE07A3BA48.quest_desc: ["reflexes are fixed. build something you can tell what to do, then give it something to read." "" "the mechanical controller runs on a turning shaft and reads programs from punch cards. it is a switch, not a dial. it needs &d&o&nmechanical treatise ii&r."]
+	quest.54ECA7CE07A3BA48.quest_desc: ["reflexes are fixed. build something you can tell what to do, then give it something to read." "" "the mechanical controller runs on a turning shaft and runs a program written in feedtape, a small text language, held on a punch card. it is a switch, not a dial. it needs &d&o&nmechanical treatise ii&r."]
 	quest.54ECA7CE07A3BA48.title: "A Thermostat"
 	quest.558657879EC52D94.quest_desc: ["make your first tool or part out of wrought or cast iron. the prologue ends here and the sciences open up: electricity, heat and blaze, xp and sculk." "" "notice that iron is the first metal a plain fire cannot work. it has opinions about your campfire."]
 	quest.558657879EC52D94.title: "Iron Age"
@@ -979,7 +983,7 @@
 	quest.637ACEE50B401F84.title: "Static Cling"
 	quest.63D584E6C3A70AFF.quest_desc: ["both ends of a pair must be loaded. a &6&lchunk anchor&r keeps a port's chunk loaded, so the parcel does not arrive at a locked door."]
 	quest.63D584E6C3A70AFF.title: "Chunk Anchor"
-	quest.640493A814B77267.quest_desc: ["a &6&llocked joint&r holds a body rigid. with an empty hand and nothing in front of it but another body touching the cell, it docks that body. use it again to let go with a spring kick." "" "link one to a controller and it has a release channel: a card level of half or more lets go, so a rocket can drop a spent stage."]
+	quest.640493A814B77267.quest_desc: ["a &6&llocked joint&r holds a body rigid. with an empty hand and nothing in front of it but another body touching the cell, it docks that body. use it again to let go with a spring kick." "" "link one to a controller and it has a release channel: a program value of half or more lets go, so a rocket can drop a spent stage."]
 	quest.640493A814B77267.title: "Letting Go"
 	quest.6408CCDFD43EBA76.quest_desc: ["the heat has to go somewhere, and it will choose if you do not. a &6&lheat exchanger&r moves it toward a boiler and turbine."]
 	quest.6408CCDFD43EBA76.title: "Carry the Heat Away"
@@ -1067,7 +1071,7 @@
 	quest.6AB3C6DB45B0AFDB.title: "Aspect Alloys (Thaumaturge)"
 	quest.6AE1678E347D298F.quest_desc: ["other attunements need a rite, researched at the research table and shelved on a ring of chiseled bookshelves around the table. the shelves are load-bearing, in a magical sense." "" "the research game plays on the elements themselves, each side and its mirror a colour of its own. a run uses three pairs: the effect's own, and two more picked by what the offering holds most of and by the reagent. murk is cleansed only by the other side of its pair in the line, and an offering rich in the effect's own element helps most."]
 	quest.6AE1678E347D298F.title: "Rites"
-	quest.6B6633A24A605974.quest_desc: ["a program host module goes in the helm, holds a punch card and needs a circuit. while the suit is powered, the card runs on the wearer. the circuit sets how fast it steps and how long a program it holds." "" "in the program editor the kind 'suit wearer' reads health, hunger, stamina, suit heat and charge, falling, in water, on fire and the last scan, and drives the suit's switches and the five cast keys. it fires only casts you have slotted, with every check a key press has, ring and bangle casts included. a suit with opinions about when to flinch."]
+	quest.6B6633A24A605974.quest_desc: ["a program host module goes in the helm, holds a punch card with a program and needs a circuit. while the suit is powered, the program runs on the wearer. the circuit sets how fast it steps and how long a program it holds." "" "in the programmer the kind 'suit wearer' reads health, hunger, stamina, suit heat and charge, falling, in water, on fire and the last scan, and drives the suit's switches and the five cast keys. it fires only casts you have slotted, with every check a key press has, ring and bangle casts included. a suit with opinions about when to flinch."]
 	quest.6B6633A24A605974.title: "A Suit That Runs Itself"
 	quest.6B9D7BEDF4F83E9D.quest_desc: ["a &6&lcrossbow&r is a modular build around a prod. drawing its blueprint needs &d&o&nweapons treatise ii&r: firearms. the prod is as unglamorous as it sounds."]
 	quest.6B9D7BEDF4F83E9D.title: "A Bolt in the Dark"
@@ -1149,8 +1153,8 @@
 	quest.723B8B2957D61257.title: "Heavy Hand"
 	quest.729290842F82D66C.quest_desc: ["heavy water is the bottleneck. it comes from enriched water in the electrolyser, around one part in twenty. plan your stock before your teleportant, unless you enjoy waiting."]
 	quest.729290842F82D66C.title: "The Scarce Input"
-	quest.72A02123C4D22D57.quest_desc: ["a &6&lprogrammer&r writes a program onto a blank &6&lpunch card&r. make one, and a card to try it on. yes, you are punching holes into cardboard for science."]
-	quest.72A02123C4D22D57.title: "Punch It In"
+	quest.72A02123C4D22D57.quest_desc: ["a &6&lprogrammer&r is a text editor for feedtape. write something like when tank.temperature() > &b400Tu&r do damper.on() end, and print it onto a blank &6&lpunch card&r. a nodes view toggle shows the same program as a diagram. yes, you are punching holes into cardboard for science."]
+	quest.72A02123C4D22D57.title: "Write It Down"
 	quest.734B197E28DE5DEF.quest_desc: ["charged kick sits under quake leap in the brute tree. start it on the ground, hold the cast to draw the leg back and release to kick. a full draw takes a second and a half and doubles the work and damage, as well as what comes back at you." "" "winding costs stamina for as long as you hold, slows you to a shuffle, and a stagger spoils it. patience, but expensive."]
 	quest.734B197E28DE5DEF.quest_subtitle: "Hold the charged kick, then let go."
 	quest.734B197E28DE5DEF.title: "Wind Up"
@@ -1172,7 +1176,7 @@
 	quest.74B63C358E819FA4.title: "Work, Anywhere"
 	quest.74E2CB341CE4E1E4.quest_desc: ["a &6&lcartridge&r is a drawn metal case, a charge and a bullet. learn what each part does: the case holds the pressure, the charge sets the push, the bullet carries it." "" "overpressure damages a gun, the damage stays with its barrel even when the barrel is swapped out, and a hot gun can cook a round off on its own. that is called a bad day."]
 	quest.74E2CB341CE4E1E4.title: "Rounds Downrange"
-	quest.750A788C860C063C.quest_desc: ["make a &6&lmemory drum&r and a &6&lmemory board&r. they hold program and data beyond what cards alone can, for when the cardboard pile gets embarrassing."]
+	quest.750A788C860C063C.quest_desc: ["make a &6&lmemory drum&r and a &6&lmemory board&r. they hold program and data beyond what a bare controller can, for when the program gets embarrassing."]
 	quest.750A788C860C063C.title: "Boards and Drums"
 	quest.7523352D731BEC90.quest_desc: ["&b500 mb&r of hydrochloric acid in a thermal vessel dissolves a spent fuel rod into &6&lplutonium&r nuggets. &c&oplutonium is a metal with no ore, only ingots, and it is toxic as well as radioactive.&r" "" "an engineering table turns plutonium ingots and stainless plates into the strongest fuel rod there is. handle with every precaution you own."]
 	quest.7523352D731BEC90.title: "Plutonium"
@@ -1250,7 +1254,7 @@
 	quest.7B83BC138D2C2F7A.title: "Fluid Caster"
 	quest.7BE6A42EC1732792.quest_desc: ["the Smelt glyph no longer swaps one item for another. it delivers a dose of heat from a spell flame, shared among what it strikes. machines, loose items and stored items warm toward the flame and cook as hot things do. &c&ocreatures burn, ice melts and what burns catches.&r" "" "amplify brings more heat from a hotter flame, dampen a gentler one. aoe and pierce reach further and spread it thinner. sensitive heats only dropped items, for those who like their walls unlit."]
 	quest.7BE6A42EC1732792.title: "Smelt Brings Heat (Ars Nouveau)"
-	quest.7C053E54FFEF4495.quest_desc: ["a &6&lcontroller&r reads cards and signals and tells machines what to do. &d&o&nmechanical treatise ii&r covers it. finally, something in this pack that takes orders."]
+	quest.7C053E54FFEF4495.quest_desc: ["a &6&lcontroller&r runs a written program, reads signals and tells machines what to do. &d&o&nmechanical treatise ii&r covers it. finally, something in this pack that takes orders."]
 	quest.7C053E54FFEF4495.title: "Controller"
 	quest.7C09330719AB9F2E.quest_desc: ["&c&ofoci built on radiation, filed under void, so void robes and crown help them.&r made by ritual, then cast from a wand or staff, or loaded into a weapon with a soul channeler." "" "a held gamma lance drags toward where you look. a fission bomb plants a core that pulls things in before it blows, or, cast crouching, leaves a hot spot instead. a decay ward draws your dose into the focus, and a crouching cast lets all of it out around you. transfusion moves your own dose into whatever you look at." "" "   &c&owarning: your dose climbs for as long as you hold the lance, and neither a fallout cloud nor a bursting core cares who cast it.&r"]
 	quest.7C09330719AB9F2E.title: "Nuclear Foci (Goety)"

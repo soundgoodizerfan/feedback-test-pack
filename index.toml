@@ -22,7 +22,7 @@ hash = "7a3a5eab3cbe36f0c860bd41c0e443d8453baed7a30fb13176b8d85913cde2c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/control.snbt"
-hash = "bfaadae3d40d99a6caa3d1ee7ea8701f260667947bf3e1ed432c046ef38d9384"
+hash = "9530466532bc323905e430ef74ab1e29ceab6cbd6736f2a2c500f1337d0ae1b9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electricity.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "12cd486105c56982adc79a447a5b5502436bea9f327e5bd0ebdbce2220a4d218"
+hash = "39e1fa281dac9e633709d6056c42d57e6976377b01cfb693d19f7c809254fe98"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
