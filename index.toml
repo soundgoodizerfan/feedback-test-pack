@@ -22,7 +22,7 @@ hash = "7a3a5eab3cbe36f0c860bd41c0e443d8453baed7a30fb13176b8d85913cde2c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/control.snbt"
-hash = "284bcdcd52db18bdd85ca747750b5ca78c327d0c79dd5e7afaaca1ef54cce8dd"
+hash = "bfaadae3d40d99a6caa3d1ee7ea8701f260667947bf3e1ed432c046ef38d9384"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electricity.snbt"
@@ -38,7 +38,7 @@ hash = "267376752149b02c9b83e8493dada440a71283c365a52b2ceaaeaee9404551e9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
-hash = "2321e2c4ae16bc70aed2985b4b42d2ac098a8250f6e9b51cafeb3d1b9c937683"
+hash = "469961b703b048d8aa5ad5ce0f6fd2014a9dd4b8672dded5073580195e02da1f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heat.snbt"
@@ -90,7 +90,7 @@ hash = "efbc0b1d398ff02e19cff4b59ff6584869674acc033613656c60edc9044a79f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/vehicles.snbt"
-hash = "46a69b75b226e4cc0d97931ae20088279c2cb586cc687c31825743f656a80485"
+hash = "d9ad8c95fa7273aa978f3ea9fa378618118284c9defafed89ceed26adad1f5c1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d144c0a0d7343f61feec9a45eec54c4e0f1693d998d3fcf44813b9607f99c229"
+hash = "12cd486105c56982adc79a447a5b5502436bea9f327e5bd0ebdbce2220a4d218"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"

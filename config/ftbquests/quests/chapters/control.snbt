@@ -332,13 +332,13 @@
 		}
 		{
 			dependencies: ["646843916B048173"]
-			icon: { id: "feedback:basic_electronic_circuit" }
+			icon: { id: "feedback:electronic_circuit" }
 			id: "7083ACA00499FF96"
 			shape: "circle"
 			tasks: [
 			{
 				id: "1F9EBF6ACDEA181B"
-				item: { count: 1, id: "feedback:basic_electronic_circuit" }
+				item: { count: 1, id: "feedback:electronic_circuit" }
 				type: "item"
 			}
 			]
