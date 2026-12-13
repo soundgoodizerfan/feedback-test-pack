@@ -383,7 +383,7 @@
 			}
 			]
 			x: 7.5d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["2A6AB12936D97AE4"]
@@ -400,7 +400,7 @@
 			}
 			]
 			x: 9.0d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["7083ACA00499FF96" "4D0EA602FA913EBC"]
@@ -468,7 +468,7 @@
 			}
 			]
 			x: 7.5d
-			y: 6.9d
+			y: 5.8d
 		}
 		{
 			dependencies: ["09AA12DE50B599FD"]
@@ -485,7 +485,23 @@
 			}
 			]
 			x: 9.0d
-			y: 6.9d
+			y: 5.8d
+		}
+		{
+			dependencies: ["7731B26B27329C14"]
+			icon: { id: "feedback:computer" }
+			id: "09030A2B4D02A481"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4D649073DADEAE36"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 5.8d
 		}
 		{
 			dependencies: ["750A788C860C063C"]
