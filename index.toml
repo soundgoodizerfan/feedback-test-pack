@@ -274,8 +274,8 @@ hash = "49a15bf3a496e885d01e6dd4bf3e08158c9b5c2998027083c3248a6defbce974"
 metafile = true
 
 [[files]]
-file = "mods/feedback-20261212-04a24836.jar"
-hash = "a804762658144a36645057bfb4b1de41b29b4529dc5dcddd1e2defbdf4c96b2f"
+file = "mods/feedback-20261212-a453c57f.jar"
+hash = "7aa9005781c80df071efc91cd5076b6d064491da59b018f63381793a3f687f2e"
 
 [[files]]
 file = "mods/ferrite-core.pw.toml"
