@@ -136,7 +136,23 @@
 			}
 			]
 			x: 1.5d
-			y: 1.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6276C8B1D6514476"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "7DAA7B9B75F85D4B"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "60243672C62DABB4"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0E6ED3E5DA0333F6"]
@@ -152,7 +168,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 1.1d
 		}
 		{
 			dependencies: ["0E6ED3E5DA0333F6" "6AA47E0C6C42F0AF"]
@@ -168,7 +184,7 @@
 			}
 			]
 			x: 1.5d
-			y: 0.0d
+			y: 4.6d
 		}
 		{
 			dependencies: ["0E6ED3E5DA0333F6"]

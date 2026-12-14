@@ -189,6 +189,21 @@
 			y: 5.8d
 		}
 		{
+			dependencies: ["3E5A9F220E315BE6"]
+			icon: { id: "feedback:steel_bullet_die" }
+			id: "664A8F2513C4B693"
+			shape: "circle"
+			tasks: [
+			{
+				id: "6997E89BB131E8FD"
+				item: { count: 1, id: "feedback:steel_bullet_die" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 4.6d
+		}
+		{
 			dependencies: ["79938B1C86A26278" "6EB3711E876C19F1"]
 			icon: { id: "feedback:lathe" }
 			id: "5D34168FC4ADB432"

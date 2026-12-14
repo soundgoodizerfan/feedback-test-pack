@@ -504,6 +504,22 @@
 			y: 5.8d
 		}
 		{
+			dependencies: ["09030A2B4D02A481"]
+			icon: { id: "feedback:floppy_disk" }
+			id: "05C191733CC13454"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "24A13D7AA3A60BDB"
+				type: "checkmark"
+			}
+			]
+			x: 12.0d
+			y: 5.8d
+		}
+		{
 			dependencies: ["750A788C860C063C"]
 			icon: { id: "feedback:library_rack" }
 			id: "53EFB4A905FCB2FB"

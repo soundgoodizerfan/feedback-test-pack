@@ -895,6 +895,23 @@
 			y: 32.2d
 		}
 		{
+			dependencies: ["066B5DC285AD9E16" "7523352D731BEC90"]
+			icon: { id: "feedback:demon_core" }
+			id: "2911BCC4207ECFA7"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3CA959CD93D5C0AC"
+				item: { count: 1, id: "feedback:demon_core" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
 			dependencies: ["066B5DC285AD9E16" "6AA47E0C6C42F0AF"]
 			icon: { id: "feedback:brewing_stand" }
 			id: "6CF502BD9EF3BF41"
@@ -908,7 +925,7 @@
 			}
 			]
 			x: 1.5d
-			y: 0.0d
+			y: 33.3d
 		}
 	]
 }

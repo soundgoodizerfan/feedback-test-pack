@@ -10,7 +10,7 @@ hash = "2434c87ccc2d68fb7cd327bab7ff35f8a0955273eb91247fc963228af8146646"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apothic.snbt"
-hash = "33a7dd2be5d5c7ce2052ac801e72df0dbaf57232a1d0420d9810eeae7613516a"
+hash = "a07f6cb74a3cf688604aaab81c149c74cbd1fc6e73e9fd6a292fea1780af927f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chemistry.snbt"
@@ -22,7 +22,7 @@ hash = "7a3a5eab3cbe36f0c860bd41c0e443d8453baed7a30fb13176b8d85913cde2c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/control.snbt"
-hash = "a4bb9e932e4eaa3f266f522bd28a737df4d7d387c3b9d5b1ff47596b05ae6444"
+hash = "bcdc7b542237843d800ea9c1fa80ada557f76460e17f2b8a8d455d78d5adff76"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electricity.snbt"
@@ -50,7 +50,7 @@ hash = "0a9d83bee42bb0d0c1cac06aec9139bc6d095705aa3f06e7056e388014e91005"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/machine_shop.snbt"
-hash = "14d41487f1bc071aca00a3c5774f69b7572530300981ce1f05cd2e0a169d669a"
+hash = "dfdf950c4ff374421b9f968a5fbd96775645ce2d00300f8e8c010749fcafd3a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
@@ -74,7 +74,7 @@ hash = "88de36eb9371ec4a26793e94a0ff25f3116affdb44b64272125b14b8eb8f5293"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/spell_mods.snbt"
-hash = "5b3a112f9fedf2c62df188d28df740d223695c84ecbb9ce8351bca0270619f1c"
+hash = "0ecfd3e89af781db1f88e21645db15b6a261130f5f737df1b20a8b4c81fd337c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/survival.snbt"
@@ -90,7 +90,7 @@ hash = "efbc0b1d398ff02e19cff4b59ff6584869674acc033613656c60edc9044a79f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/vehicles.snbt"
-hash = "d9ad8c95fa7273aa978f3ea9fa378618118284c9defafed89ceed26adad1f5c1"
+hash = "f8d0a9c68a122d9b323562d9becba39e43eb9c4b4a4d9032cdb1e1006d0274aa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "88813a17c79ca7eeea4a051e5e2d395deaca2381b23672b531ee85423b50b3b6"
+hash = "528956bca2c038bec649fc98d66688ec5901b720525b565e5622a19ea824299e"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
