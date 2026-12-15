@@ -86,11 +86,11 @@ hash = "88bfa0f7379aaf240ad7fd0f0d17e38ebea58c2ea95c6c3b0305d7ca446dc5f1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/treatises.snbt"
-hash = "efbc0b1d398ff02e19cff4b59ff6584869674acc033613656c60edc9044a79f8"
+hash = "017b0889cecdcafdbfc28bd62dd3687925eaa1fd5aa3ad4f7bf1fc09b2a27863"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/vehicles.snbt"
-hash = "f8d0a9c68a122d9b323562d9becba39e43eb9c4b4a4d9032cdb1e1006d0274aa"
+hash = "5304f4dbb5031da4fe816a71f340024b249041e7ff901dee4072c58836fad4b2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "371d19b4a3f0ef9110980146ff4971fcc29ae9407baf4bd77578062bd5445a4f"
+hash = "72ef04fea9bcca4c55ea3f23c9139088fbb4684afd21cbecfaa97c3bc7a5e92f"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"

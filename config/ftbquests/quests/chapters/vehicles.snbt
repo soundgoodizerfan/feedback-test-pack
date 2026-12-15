@@ -143,7 +143,7 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 2.3d
 		}
 		{
 			dependencies: ["3DD80F2973F8178B" "68C871680B024316"]
@@ -158,10 +158,10 @@
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 5.8d
 		}
 		{
-			dependencies: ["7C053E54FFEF4495" "14BEAAFB50388969"]
+			dependencies: ["14BEAAFB50388969"]
 			id: "70D479159B7F9337"
 			size: 1.25d
 			shape: "hexagon"
@@ -174,7 +174,7 @@
 			}
 			]
 			x: 6.0d
-			y: 3.4d
+			y: 2.3d
 		}
 		{
 			dependencies: ["7C053E54FFEF4495"]
@@ -191,7 +191,7 @@
 			}
 			]
 			x: 6.0d
-			y: 6.9d
+			y: 5.8d
 		}
 		{
 			dependencies: ["3DD80F2973F8178B"]
@@ -208,7 +208,7 @@
 			}
 			]
 			x: 4.5d
-			y: 8.0d
+			y: 6.9d
 		}
 		{
 			dependencies: ["70B03227BAC523B7" "558657879EC52D94"]
@@ -240,7 +240,7 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 3.4d
 		}
 		{
 			dependencies: ["052D43F29EA638A7"]
@@ -255,7 +255,7 @@
 			}
 			]
 			x: 6.0d
-			y: 5.8d
+			y: 3.4d
 		}
 		{
 			dependencies: ["0023AC4B0A98ED49"]
@@ -272,7 +272,7 @@
 			}
 			]
 			x: 7.5d
-			y: 5.8d
+			y: 3.4d
 		}
 		{
 			dependencies: ["3DD80F2973F8178B"]
@@ -290,6 +290,22 @@
 			]
 			x: 4.5d
 			y: 1.1d
+		}
+		{
+			dependencies: ["7C053E54FFEF4495"]
+			icon: { id: "feedback:gun_mount" }
+			id: "2F52F827221A460D"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5F13CE6D7709103D"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 6.9d
 		}
 		{
 			dependencies: ["3DD80F2973F8178B"]
@@ -330,7 +346,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 8.0d
 		}
 		{
 			dependencies: ["388B901EFC2DE7E6"]
@@ -346,7 +362,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 8.0d
 		}
 		{
 			dependencies: ["70B03227BAC523B7" "03C84BB7A2AA55B0"]
@@ -372,21 +388,6 @@
 			]
 			x: 1.5d
 			y: 10.3d
-		}
-		{
-			dependencies: ["5B3DF54E8F8E2F79"]
-			icon: { id: "feedback:diamond_grit" }
-			id: "46B783B83A2BD46F"
-			shape: "circle"
-			tasks: [
-			{
-				id: "3F34B39DC15ECE94"
-				item: { count: 1, id: "feedback:diamond_grit" }
-				type: "item"
-			}
-			]
-			x: 3.0d
-			y: 11.5d
 		}
 		{
 			dependencies: ["5B3DF54E8F8E2F79"]

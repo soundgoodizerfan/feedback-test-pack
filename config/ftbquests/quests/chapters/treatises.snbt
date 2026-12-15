@@ -122,7 +122,7 @@
 			}
 			]
 			x: 4.5d
-			y: 8.0d
+			y: 1.1d
 		}
 		{
 			dependencies: ["0FBA1F18B3AD4B99"]
@@ -137,7 +137,7 @@
 			}
 			]
 			x: 6.0d
-			y: 8.0d
+			y: 1.1d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
@@ -212,7 +212,7 @@
 			}
 			]
 			x: 4.5d
-			y: 1.1d
+			y: 9.2d
 		}
 		{
 			dependencies: ["6BEA8E2C245BD75A"]
@@ -227,7 +227,7 @@
 			}
 			]
 			x: 6.0d
-			y: 1.1d
+			y: 9.2d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
@@ -287,7 +287,7 @@
 			}
 			]
 			x: 4.5d
-			y: 9.2d
+			y: 6.9d
 		}
 		{
 			dependencies: ["0E86245A9F97365C"]
@@ -302,7 +302,22 @@
 			}
 			]
 			x: 6.0d
-			y: 9.2d
+			y: 6.9d
+		}
+		{
+			dependencies: ["482E930D62D19277"]
+			icon: { id: "feedback:treatise_materials_3" }
+			id: "3C48A3201C1CD65F"
+			shape: "puzzle"
+			tasks: [
+			{
+				id: "407F1FC2D9023AC9"
+				item: { count: 1, id: "feedback:treatise_materials_3" }
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 6.9d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
@@ -317,7 +332,7 @@
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 2.3d
 		}
 		{
 			dependencies: ["56650DFDC3221BB5"]
@@ -332,7 +347,7 @@
 			}
 			]
 			x: 6.0d
-			y: 6.9d
+			y: 2.3d
 		}
 		{
 			dependencies: ["656F1A18EA70BC7B"]
@@ -347,7 +362,7 @@
 			}
 			]
 			x: 7.5d
-			y: 6.9d
+			y: 2.3d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
@@ -377,7 +392,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1926AF7A701FC7FB"]
@@ -392,7 +407,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 8.0d
 		}
 		{
 			dependencies: ["14F4F19F812A9F3C"]
@@ -407,7 +422,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 8.0d
 		}
 	]
 }
