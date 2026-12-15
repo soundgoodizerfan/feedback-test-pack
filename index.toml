@@ -174,11 +174,6 @@ hash = "438170e7e704a1b8ed67bf0521dc5d77cdeeaabf6f729dba9f8dfdad75330acf"
 metafile = true
 
 [[files]]
-file = "mods/borninchaos.pw.toml"
-hash = "a2c8cf1a4fc5faed55ca1f8d04f7abaa1c8282b9bcd70e1b3e607181923f48d9"
-metafile = true
-
-[[files]]
 file = "mods/chunk-sending-forge-fabric.pw.toml"
 hash = "5324a274e4cfa6328e38b786f74fba9608640d7543c5f221d35fa75939af3aa2"
 metafile = true
@@ -323,6 +318,11 @@ hash = "d573695d37296209dc06495d359c4b283ffa6640bcfe8aa9c9b59eb420891788"
 metafile = true
 
 [[files]]
+file = "mods/illager-invasion.pw.toml"
+hash = "bf9baef8bb1145e580ae8ee57b285e22838e943c56a96ffb424fd02bf99c468e"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "d13dd8a300e4bf1af53ae745d7c4df46edb61679748eb64525ba1098ffe39623"
 metafile = true
@@ -443,6 +443,11 @@ hash = "ee77d74185fc91762d3298c41ab1278f877f0dc9d0fd62fb01c24b678e866b85"
 metafile = true
 
 [[files]]
+file = "mods/mutant-monsters.pw.toml"
+hash = "e672245ac368cb42b521a0be668fed61a5b5129d25eec7b8db7722e8f49e2292"
+metafile = true
+
+[[files]]
 file = "mods/natures-compass.pw.toml"
 hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
 metafile = true
@@ -500,6 +505,11 @@ metafile = true
 [[files]]
 file = "mods/punchy.pw.toml"
 hash = "492b979807a40f7621405c4ce68bfb90eb7ec3fedf142910f09d9b3e89831944"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
 
 [[files]]
@@ -608,8 +618,18 @@ hash = "571c56d0ac0f542ca1c9b8d07691311469ba0bf01ae4f3b49b30b0fb8a8e0ed8"
 metafile = true
 
 [[files]]
+file = "mods/the-undead-revamped.pw.toml"
+hash = "c4c49200ddf1ace64bf17a984222a531c1684fd51664f0f653258c0a9531a2e4"
+metafile = true
+
+[[files]]
 file = "mods/trashslot.pw.toml"
 hash = "b1908d3251d722ec5c18f2483b8c56743d7cae91f644caa6d82e1b3b5b64f604"
+metafile = true
+
+[[files]]
+file = "mods/undead-unleashed.pw.toml"
+hash = "cd3de45cc444688da67c2822331c4b8f9330735576651f81278bd29a90d3050d"
 metafile = true
 
 [[files]]
