@@ -196,6 +196,8 @@
 	quest.0A5A82A53B0BC6E6.title: "Filtered Racks"
 	quest.0A9755058F58CF8C.quest_desc: ["right-click the dock, pick a line, set an amount and press fetch. the filter sheet narrows the stock by what the heads recorded, and several bands in one row match any of them. goods stored without a head for a property are not listed when you filter on it."]
 	quest.0A9755058F58CF8C.title: "Ask by Name"
+	quest.0ABAB9731D1D1729.quest_desc: ["the Puzzle Hall Blob Disk holds two thinking games, 2048 and a crate-pushing puzzle. the research table's blobs tab seems to take an interest once eight barrels are on hand. it is a variant of the Arcade and takes its place: its window shows only when no Arcade blob disk is installed, and the computer wants closing and reopening to see it. the hall keeps your highest 2048 total and the most crate rooms cleared in one run."]
+	quest.0ABAB9731D1D1729.title: "Tiles and Crates"
 	quest.0B0904C1F29F5299.quest_desc: ["the end is out of reach by hand. send something there anyway, like a very ambitious parcel. an ender port pair is made from one pearl and two plates, and moves goods when its tank holds liquid teleportant."]
 	quest.0B0904C1F29F5299.title: "Mail Call"
 	quest.0B1DA0DC782CF2B8.quest_desc: ["shape a &6&lhelmet&r, chestplate, leggings or boots from plate at a bench. the &6&lplate is the piece&r: it decides the armor. wear it and see, then admire yourself. any plate will do, even a shulker shell ground flat on the grinding wheel: light, tough and heat resistant." "" "slime balls can be the lining under a piece, adding armor because slime stiffens against fast blows." "" "stud plates, spaced closer for more pierce resistance and thorns at the cost of mass, and armor lining, thicker for more padding, are parts too." "" "armor you built reduces blows; see the head to toe quest in the combat chapter."]
@@ -589,7 +591,7 @@
 	quest.33A533D3F950D4C1.quest_desc: ["hold b for the stance wheel. one ring picks the grip: auto, one hand, two hands or bare fists. the other picks the strike: auto, swing or stab." "" "auto lets the weapon answer. a grip that cannot carry the weapon swings slower, parries worse and costs stamina each blow, and two hands leave the off hand idle. the wheel permits many things. it endorses few."]
 	quest.33A533D3F950D4C1.quest_subtitle: "Hold B and choose how to hold it."
 	quest.33A533D3F950D4C1.title: "Take a Stance"
-	quest.34A85830D4EACFE3.quest_desc: ["a card that remembers a dish. leave one in the prep table's card slot and the fan narrows to foods of its kinds, and the dish type is chosen for you. write one from a finished dish with the button on the blueprint tab, using paper, a knife and the dish. cards also turn up in village house chests in the local cuisine. it narrows the choice, and locks nothing."]
+	quest.34A85830D4EACFE3.quest_desc: ["a card that remembers a dish. leave one in the prep table's card slot and the fan narrows to foods of its kinds, and the dish type is chosen for you. write one from a finished dish with the Write card button on the Recipe tab, using paper, a knife and the dish. cards also turn up in village house chests in the local cuisine. it narrows the choice, and locks nothing."]
 	quest.34A85830D4EACFE3.title: "Recipe Card"
 	quest.34CCDE9AF11F7811.quest_desc: ["a pallet bay stacks things, and stacking forgets. a cabinet holds up to 16 single pieces of any item and each keeps its own wear and charge. a worn tool goes in worn and comes out worn."]
 	quest.34CCDE9AF11F7811.title: "Keeping State"
@@ -630,6 +632,8 @@
 	quest.399EB91A5623D3EF.title: "Cold Plate"
 	quest.39AC4729F0735B1F.quest_desc: ["a pair of &6&ltongs&r lets you lift hot work and hot pans without a bare hand on them. they are a pair of long fingers that do not mind."]
 	quest.39AC4729F0735B1F.title: "Tongs"
+	quest.3A111BB200120C94.quest_desc: ["the Card Table Blob Disk holds two card games, Solitaire and Blackjack. the research table's blobs tab seems to take an interest once eight green carpets are on hand. it is a variant of the Arcade and takes its place: its window shows only when no Arcade blob disk is installed, and the computer wants closing and reopening to see it. the table keeps the most cards sent to the foundations in one Solitaire deal and the most chips your Blackjack has held."]
+	quest.3A111BB200120C94.title: "Green Baize"
 	quest.3A1297392ACAD267.quest_desc: ["leather, planks and a shaft, set against the firebox and driven by a &6&lcrank linkage&r. air raises a fire's heat but does not make the fuel last longer. it runs whenever the shaft turns, whether you are watching or not. a hand &6&lbellows&r, touched to the same firebox and squeezed with a right-click, keeps a fire about half blown with no shaft at all."]
 	quest.3A1297392ACAD267.title: "Bellows"
 	quest.3A983FCC14404DB3.quest_desc: ["lift or carry something too hot for bare skin, with tongs or gloves between you and it." "" "&c&oa glowing piece burns bare hands, and you will only need to learn that once.&r tongs are two rods, a grip and a hammer in the crafting grid." "" "tongs hold one item like a bundle: right-click a carried item onto them in any inventory, and right-click with an empty cursor to take it out." "" "sneak-click a firebox to lay the held piece in the flame, and click it with empty jaws to take it back. hold use over a heat source to reheat the held piece in place."]
@@ -962,8 +966,10 @@
 	quest.602A518B1C000E05.title: "Sash"
 	quest.6062E7D8E826525E.quest_desc: ["two clay balls pressed together. on its own it is a mold with no opinion yet. the most humble piece of equipment in the chapter."]
 	quest.6062E7D8E826525E.title: "Clay Blank"
-	quest.618D82E9909540F5.quest_desc: ["containers decide which dish you get. make a bowl, a plate or a skewer from stock. the plate is doing a lot of the work here."]
+	quest.618D82E9909540F5.quest_desc: ["containers decide which dish you get. make a bowl, a plate or a skewer from stock, then set it in the container zone of the prep table." "" "the container is a map of named cells: the middle and sides of a plate, a skewer from tip to handle, a wrap's bands, a pie's layers, a soup's pool. drag one piece onto each cell. notice that water creeps and warmth passes between cells that touch, so where a piece sits matters."]
 	quest.618D82E9909540F5.title: "Bowls and Skewers"
+	quest.61B41E11032E0C1F.quest_desc: ["the prep table's recipe tab writes down what you do at the counter: laying, cutting, kneading, plating, finishing, serving, and any rests between. the steps sit in a strip you can reorder or trim. put paper in the paper slot and write it as a recipe, then keep it there and the counter ghosts the next step. a dish can always be made without one."]
+	quest.61B41E11032E0C1F.title: "Write It Down"
 	quest.61DFD2F71315A2D8.quest_desc: ["a second tab on the table. the seated item is infused by writing the word 'infusion', for experience scaled by the Eterna it needs, with no lapis."]
 	quest.61DFD2F71315A2D8.title: "Infusion Tab"
 	quest.61E10C6137814E08.quest_desc: ["use a metal coil spring on one mount, then on another no more than &b8 blocks&r away. use a mount with an empty hand to take the spring back. the spring only acts between two different bodies, or a body and the ground. &d&o&nmechanical treatise i&r covers the mount." "" "the metal matters: it decides how stiff the spring is, how quickly a bounce dies and how far it can move and still return." "" "overload it and a ductile metal stays bent, and eventually parts. a brittle one just breaks. fine voxels can hold a spring too, with no mount at all."]

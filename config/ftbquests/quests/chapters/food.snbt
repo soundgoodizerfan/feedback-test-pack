@@ -27,8 +27,8 @@
 			dependencies: ["0A53E7B0B277E586" "66073F1666530F34"]
 			icon: { id: "feedback:prep_table" }
 			id: "5E42A189D61F4A55"
-			size: 1.25d
-			shape: "hexagon"
+			size: 1.50d
+			shape: "octagon"
 			tasks: [
 			{
 				advancement: "feedback:progress/food/prep"
@@ -255,6 +255,22 @@
 			y: 5.8d
 		}
 		{
+			dependencies: ["5E42A189D61F4A55"]
+			icon: { id: "feedback:prep_table" }
+			id: "61B41E11032E0C1F"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0E7C842491F276CA"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 5.8d
+		}
+		{
 			dependencies: ["2B4E070C331004B4"]
 			icon: { id: "feedback:dish_card" }
 			id: "34A85830D4EACFE3"
@@ -377,7 +393,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 9.2d
 		}
 		{
 			dependencies: ["096DC39F890D86EC"]
