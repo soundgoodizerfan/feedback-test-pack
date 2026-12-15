@@ -492,8 +492,8 @@
 			icon: { id: "feedback:computer" }
 			id: "09030A2B4D02A481"
 			optional: true
-			size: 0.85d
-			shape: "rdiamond"
+			size: 1.50d
+			shape: "octagon"
 			tasks: [
 			{
 				id: "4D649073DADEAE36"
@@ -550,6 +550,22 @@
 			]
 			x: 12.0d
 			y: 4.6d
+		}
+		{
+			dependencies: ["09030A2B4D02A481"]
+			icon: { id: "feedback:floppy_disk" }
+			id: "5D72D96D56AC83DF"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "587709995EF711D8"
+				type: "checkmark"
+			}
+			]
+			x: 12.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["750A788C860C063C"]

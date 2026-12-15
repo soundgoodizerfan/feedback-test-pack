@@ -172,7 +172,7 @@
 		}
 		{
 			dependencies: ["55C589C5241A240E"]
-			icon: { id: "feedback:amulet" }
+			icon: { id: "feedback:spectacles" }
 			id: "559534AA5D9327F9"
 			optional: true
 			size: 0.85d
@@ -332,7 +332,7 @@
 		}
 		{
 			dependencies: ["4667BB4719A1769B"]
-			icon: { id: "feedback:amulet" }
+			icon: { id: "feedback:spectacles" }
 			id: "52426234C382776D"
 			optional: true
 			size: 0.85d
