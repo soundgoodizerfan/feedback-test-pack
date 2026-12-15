@@ -1,0 +1,13 @@
+name = "MapSyncer-for-XaeroWorldmap"
+filename = "mapsyncer-1.0.5-neoforge-1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AW5A8Q2T/versions/Ch8qyGPb/mapsyncer-1.0.5-neoforge-1.21.jar"
+hash-format = "sha512"
+hash = "7ad0919d93bb184a87fec80fbf62d424890a8f756f0b9f6a52f7c2b91ff075e49c25fe80fd850762866cc4ae036a4c313b7a399d53711c194f2b40042323005b"
+
+[update]
+[update.modrinth]
+mod-id = "AW5A8Q2T"
+version = "Ch8qyGPb"
