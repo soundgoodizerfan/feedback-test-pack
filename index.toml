@@ -205,7 +205,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
+hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
 
 [[files]]
@@ -423,6 +423,11 @@ hash = "f527b20bcb20d862d1679b4c02d40fd736690175a95789ec5a810c49063881c4"
 metafile = true
 
 [[files]]
+file = "mods/monsterplus.pw.toml"
+hash = "0430c3d1c8c4a227fc617f7f4fa84a17d96ae1bc157bc32c617c15e7a67d5d4c"
+metafile = true
+
+[[files]]
 file = "mods/moonlight.pw.toml"
 hash = "b14b3d7f88512f23bccca8e2f133e52e84307679b6eba4e818ce13e8f87e503d"
 metafile = true
@@ -460,6 +465,11 @@ metafile = true
 [[files]]
 file = "mods/occultism.pw.toml"
 hash = "8fe81a20b0b75c13f8be5f3473edc12966695ab07c4575368ac7ec0fb2254215"
+metafile = true
+
+[[files]]
+file = "mods/opposing-force.pw.toml"
+hash = "0f0adf983db9577ac2e449cd79fb8b50ad0f25c8280edd9446c6177e26a561de"
 metafile = true
 
 [[files]]
@@ -548,6 +558,11 @@ hash = "56579062de73b9f8dd04f83d9b82b0fc5e01110b312ee31b5fb76599388ef795"
 metafile = true
 
 [[files]]
+file = "mods/sinew.pw.toml"
+hash = "c206b1ea5b294955e2a4fa4311ae736a9c6049d61c6a16c0b2ae95b766525e41"
+metafile = true
+
+[[files]]
 file = "mods/smartbrainlib.pw.toml"
 hash = "6e7ce9c2aee5bb72d2698eb89035c9b2458d20daa0782e1a03cfba7a6647621e"
 metafile = true
@@ -618,18 +633,8 @@ hash = "571c56d0ac0f542ca1c9b8d07691311469ba0bf01ae4f3b49b30b0fb8a8e0ed8"
 metafile = true
 
 [[files]]
-file = "mods/the-undead-revamped.pw.toml"
-hash = "c4c49200ddf1ace64bf17a984222a531c1684fd51664f0f653258c0a9531a2e4"
-metafile = true
-
-[[files]]
 file = "mods/trashslot.pw.toml"
 hash = "b1908d3251d722ec5c18f2483b8c56743d7cae91f644caa6d82e1b3b5b64f604"
-metafile = true
-
-[[files]]
-file = "mods/undead-unleashed.pw.toml"
-hash = "cd3de45cc444688da67c2822331c4b8f9330735576651f81278bd29a90d3050d"
 metafile = true
 
 [[files]]
