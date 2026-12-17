@@ -85,7 +85,7 @@
 	quest.02AD290CDCFA751B.title: "Tiny Pieces"
 	quest.02D0B224A2B41524.quest_desc: ["use the pot with a food in your other hand and the dish goes inside. notice what the lid does to spoilage while it is shut. sneak-use takes the dish out again."]
 	quest.02D0B224A2B41524.title: "Sealed In"
-	quest.02D3D53D1A382F6D.quest_desc: ["eight bricks in a ring. feed it fuel and it radiates heat upward. &c&owood fires are too cool for any metalwork; coal and charcoal burn hotter, and blaze powder hotter again if it is given oxygen or saltpeter; in plain air it only smoulders.&r" "" "right-click a material item to lay it in the flame, and an empty hand takes it back out. it warms toward the fire." "" "&c&ofireboxes set side by side merge into one fire, sharing fuel and air and burning at one temperature.&r a crucible over it heats faster, though no hotter. neighbours that share, imagine."]
+	quest.02D3D53D1A382F6D.quest_desc: ["eight bricks in a ring. feed it fuel and it radiates heat upward. &c&owood fires are too cool for any metalwork; coal and charcoal burn hotter, and blaze powder hotter again if it is given oxygen or saltpeter; in plain air it only smoulders.&r" "" "right-click a material item to lay it in the flame, and an empty hand takes it back out. it warms toward the fire." "" "&c&ofireboxes touching side by side merge into one fire with one hearth, sharing fuel and air and burning at one temperature.&r a crucible over it heats faster, though no hotter. neighbours that share, imagine."]
 	quest.02D3D53D1A382F6D.title: "Firebox"
 	quest.02D73E38016F635C.quest_desc: ["some rocks give off more than heat, and are not shy about it. find a way to hear it." "" "&c&oradiation is counted in ru.&r below a small threshold it does nothing; above it a dose builds, and sickness comes in three steps: hunger, then weakness and mining fatigue, then wither. it escalates politely, then not."]
 	quest.02D73E38016F635C.title: "Something Is Ticking"
@@ -171,6 +171,8 @@
 	quest.096CDFF9C8FDAAF5.title: "Cut It Finer"
 	quest.096DC39F890D86EC.quest_desc: ["grow a crop to harvest. wheat and the mod's crops all follow the climate of the place they stand. location, location, location."]
 	quest.096DC39F890D86EC.title: "Something to Eat"
+	quest.0980FEE66D0D2C47.quest_desc: ["a sealed room of dense material round the reactor cuts the blast if it melts down. a good wall is cheap next to a crater."]
+	quest.0980FEE66D0D2C47.title: "Containment"
 	quest.098EE23DA714C964.quest_desc: ["onslaught points come from landed blows with a quick weapon, and from blows that follow close on the last one. repeats pay less, and training dummies stop paying. fast hands, slow payouts." "" "make a note once you hold some points in the onslaught tree."]
 	quest.098EE23DA714C964.quest_subtitle: "Earn your first points."
 	quest.098EE23DA714C964.title: "Onslaught: Earn Points"
@@ -208,7 +210,7 @@
 	quest.0B30ADDA7FE01DA4.title: "Wrong Tool"
 	quest.0B77E3C295907BAA.quest_desc: ["eight wrought iron plates around a smithing table. heavy, expensive, and very pleased with itself. it runs the same hammering sessions as the smithing table, and is where iron is worked by hand rather than by hammer in hand. it has the same die slot as the smithing table, for swaging rods."]
 	quest.0B77E3C295907BAA.title: "Anvil"
-	quest.0BA2ACCC7D1E0BA0.quest_desc: ["the core sits in the middle of the top face of a hollow shell of dense material, with a lattice inside. make the core itself. the shell does the heavy lifting; the core gets the glory."]
+	quest.0BA2ACCC7D1E0BA0.quest_desc: ["the core sits in the middle of the top face of a hollow shell of dense material, with a lattice inside. the shell can be any size. neutrons leak out of every open face, and that leakage sets the critical size. make the core itself. the shell does the heavy lifting; the core gets the glory."]
 	quest.0BA2ACCC7D1E0BA0.title: "Reactor Core"
 	quest.0BA9F94EEF56E318.quest_desc: ["arcane cloth quilted over lead plate. &c&oas the lining of modular armour it gives nuclear spell power, nuclear resistance and mana, and its weight shields from radiation.&r fashionably heavy."]
 	quest.0BA9F94EEF56E318.title: "Radiation-Lined Cloth (Iron's Spells)"
@@ -246,7 +248,7 @@
 	quest.1009C75C5968D50D.title: "Dynamo"
 	quest.10732AAC89614078.quest_desc: ["&c&oa landing hurts everyone aboard like a fall of the speed change.&r a very hard one also shatters brittle blocks aboard, glass and panes first, anywhere on the craft rather than only where it touched. glass is lovely until it meets the ground."]
 	quest.10732AAC89614078.title: "Hard Landing"
-	quest.10781B34C3C24BC8.quest_desc: ["a rack has no item recipe of its own: draw it at the blueprint table, with a frame of rod stock and shelves of plate stock, and assemble it at the engineering table. the weaker of the two metals sets how much a bay bears, so a pretty frame on tin shelves is a tin rack." "" "it has eight bays. &c&oa load hotter than the shelf stands wears it, and a frame that burns makes a rack that burns.&r"]
+	quest.10781B34C3C24BC8.quest_desc: ["a rack has no item recipe of its own: draw it at the blueprint table, with a frame of rod stock and shelves of plate stock, and assemble it at the engineering table. the weaker of the two metals sets how much a bay bears, so a pretty frame on tin shelves is a tin rack." "" "each rack block is one bay, and racks touching join. &c&oa load hotter than the shelf stands wears it, and a frame that burns makes a rack that burns.&r"]
 	quest.10781B34C3C24BC8.title: "Pallet Rack"
 	quest.109B51567D6DD80D.quest_desc: ["&c&oa gas turbine burns fuel at a steady rate for a lot of power, but it cannot light itself.&r another source has to be turning the line first, so someone has to go first. it is not you, but something you built."]
 	quest.109B51567D6DD80D.title: "Gas Turbine"
@@ -266,6 +268,8 @@
 	quest.127CF99D498EEF14.title: "Say the Magic Word"
 	quest.12C2B88838265C54.quest_desc: ["&d&o&nelectrical treatise ii&r covers coils, magnets, relays and breakers. it does not include volume i, which is rude but true."]
 	quest.12C2B88838265C54.title: "Treatise: Coils and Magnets"
+	quest.1374412B520425C5.quest_desc: ["push the oven hotter and whole stacks of coal turn to &6&lcoke&r at about 900 to &b1300 tu&r, with phenolic resin on the side. &c&ocoke burns hotter and longer than coal, and steel accepts it as its carbon.&r"]
+	quest.1374412B520425C5.title: "Coke"
 	quest.13B4384940F95F8F.quest_desc: ["make &6&lcable&r. a thicker gauge carries more current but costs more copper. wrap it in an insulating material and it becomes safe to touch up to that material's band."]
 	quest.13B4384940F95F8F.title: "Lay Some Cable"
 	quest.14029D9CB93784EC.quest_desc: ["&c&oa heater that draws souls from the Cursed Cage under it and burns while it is paid.&r under a vessel it heats it, and it runs hot enough for a Witch's Cauldron, which only asks that its water can boil. no rotation, no electricity."]
@@ -315,7 +319,7 @@
 	quest.18718D11B426AAC1.title: "Casting Basin"
 	quest.1873DFD1D676D245.quest_desc: ["&c&ochemical treatise iii: explosives opens the demolition charge.&r a &6&lcreeper pen&r can make a powder stronger than gunpowder. &c&obare powder will not burn under water, but a casing keeps it dry.&r" "" "warning: these hurt you as readily as anything else. the charge has no favourites."]
 	quest.1873DFD1D676D245.title: "Demolition"
-	quest.187A2D7058F88557.quest_desc: ["a &6&lboiler&r turns water into steam on a fire. it sits on a firebox, over magma, fire, soul fire or lava, or on a heating coil." "" "warning: steam with nowhere to go builds pressure. &c&oa shut boiler on a hot fire will weep, hiss, scald those nearby, and eventually burst with a block-destroying blast.&r you will regret ignoring the hissing. when it hisses, open the line or put out the fire."]
+	quest.187A2D7058F88557.quest_desc: ["a &6&lboiler&r turns water into steam on a fire. it sits on a firebox, over magma, fire, soul fire or lava, or on a heating coil. boilers touching join into one in a full cuboid, up to &b64 blocks&r: the footprint sets how much steam it makes and the height how much it stores. bigger holds more, but a bigger skin also leaks more heat." "" "warning: steam with nowhere to go builds pressure. &c&oa shut boiler on a hot fire will weep, hiss, scald those nearby, and eventually burst with a block-destroying blast.&r you will regret ignoring the hissing. when it hisses, open the line or put out the fire."]
 	quest.187A2D7058F88557.title: "Pressure Cooker"
 	quest.188F986CFD3165A7.quest_desc: ["stone and wood only. make a fire that stays where you put it, which is already more than most fires manage." "" "   &c&oa campfire is the simplest: it holds a fixed heat, warms and cooks food, and burns whatever you leave on it.&r"]
 	quest.188F986CFD3165A7.title: "First Fire"
@@ -418,6 +422,8 @@
 	quest.22582531484754D6.title: "Something to Turn"
 	quest.22970A18DAEFCA2E.quest_desc: ["stare at a creature until it gives something away. reading a target is the root of the observation tree, and what you learn feeds the quests below. rude, but effective."]
 	quest.22970A18DAEFCA2E.title: "Size Up"
+	quest.238199384C04843D.quest_desc: ["a &6&lcooling tower&r basin in an open-topped room sheds heat to the sky. height and floor area set how much it rejects. the condenser's heat has to go somewhere, and here is somewhere."]
+	quest.238199384C04843D.title: "Cooling Tower"
 	quest.2391FFC7BDDAE410.quest_desc: ["a blade relic of soul-stained steel, hallowed gold and refined soulstone. it stacks hatred and exposes souls. soul-stained steel scythes convert too. the part comes from a spirit infusion."]
 	quest.2391FFC7BDDAE410.title: "Sundering Anchor (Malum)"
 	quest.23D832ECD1F94909.quest_desc: ["use a technique from the observation tree. read first, then act, like a person with a plan."]
@@ -481,6 +487,8 @@
 	quest.28456B87CBE72CEC.quest_desc: ["keep going until you have spent a good handful of points in the chaos tree. some branches are exclusive: choosing one closes its sibling, so read before you learn. a rare case where the careful option is the fun one."]
 	quest.28456B87CBE72CEC.quest_subtitle: "Spend a fair number of points."
 	quest.28456B87CBE72CEC.title: "Chaos: Spend Points"
+	quest.28A835F06E968F99.quest_desc: ["ring the chamber with &6&lfield coils&r, eight or more, joined together. a wider ring is a different machine."]
+	quest.28A835F06E968F99.title: "Field Coils"
 	quest.28C838079D9F1213.quest_desc: ["an instrument that says in words whether a creature's soul is whole, bare or spent, and how much soul ward you hold."]
 	quest.28C838079D9F1213.title: "Spirit Gauge (Malum)"
 	quest.28EC4E0F73C71EB4.quest_desc: ["a dynamotor made up to flange onto a machine, keeping the figures it was built with. use it on a face that takes a shaft and has nothing turning against it, then run a line to that face. a pry bar takes it off. needs &d&o&nelectrical treatise i&r."]
@@ -554,6 +562,8 @@
 	quest.2F4365F617AB8FA3.title: "Churn"
 	quest.2F52F827221A460D.quest_desc: ["there is no turret block. a gun mount on the front of a driven rotary bearing swings with it, and a loop you build yourself, a sensor and a controller program steering the bearing, can point it where you like. the mount's own circuit still nudges the muzzle a little." "" "recoil pushes the body it sits on. a turret that shoots itself loose is a very honest lesson."]
 	quest.2F52F827221A460D.title: "A Turret, if You Build One"
+	quest.2F9E55531945DACA.quest_desc: ["an intake high up, a penstock down and a turbine house at the bottom turn falling water into power. notice that it is the head, the drop, that pays."]
+	quest.2F9E55531945DACA.title: "Head of Water"
 	quest.2FFB0A1ECF667D40.quest_desc: ["every material has a figure for how much mana it holds and one for how freely mana flows through it. a spellbook cover reads the first, a clasp and a staff rod the second. jei's magic figures tab shows both, along with the school the material suits best, if it suits any." "" "the arcane ingot works as a metal for modular parts, listed as Arcane, and bloody vellum as a leather. both were made with mana in mind, which is more than can be said for lead."]
 	quest.2FFB0A1ECF667D40.title: "Arcane and Bloody Vellum (Iron's Spells)"
 	quest.2FFEE5651FBA9F68.quest_desc: ["hammer a copper ingot into a plate. let go in time; the next stage is foil, and foil is where plates go to be disappointing."]
@@ -562,11 +572,11 @@
 	quest.302FC6319252EE02.title: "Five Ways to a Volume"
 	quest.30754E4950D24786.quest_desc: ["a blade module is shaped at the part bench from an edge of plate or ingot, with a length that trades reach and damage against swing speed, and needs a dynamotor in its motor slot. fitted in an upgrade slot of exo gloves it grants the blade cast, held: blades swing out from the forearms while the key is down and go back in when it is let go. out, on an empty hand, they add damage, reach and a slash to every blow, and cut what a sword cuts. holding anything, they do nothing. each hit and block wears the glove, and the blades draw a little from the battery. a very short sword argument."]
 	quest.30754E4950D24786.title: "Blades in the Gloves"
-	quest.30A38593274786FF.quest_desc: ["spent rods are about ten times as radioactive as fresh. make a &6&lspent fuel pool&r, keep it topped up, and keep spent rods in lead." "" "warning: a dry pool is extremely radioactive and rods in it melt to slag. check the water like it is a houseplant." "" "spent rods are not only waste. a thermal vessel with hydrochloric acid dissolves one into plutonium."]
+	quest.30A38593274786FF.quest_desc: ["spent rods are about ten times as radioactive as fresh. make a &6&lspent fuel pool&r, keep it topped up, and keep spent rods in lead." "" "warning: a dry pool is extremely radioactive and rods in it melt to slag. check the water like it is a houseplant." "" "spent rods are not only waste. a thermal vessel with hydrochloric acid dissolves one into plutonium. an extraction column does it at scale."]
 	quest.30A38593274786FF.title: "Spent Fuel"
 	quest.30AAC9DE9C6AEC18.quest_desc: ["many parts want a &d&o&ntreatise&r on the shelf before you can draw or assemble them. &d&o&ntreatises&r are kept, never used up, and each volume stands alone, so no cliffhangers." "" "&6&lmechanical treatise i&r covers engines, flywheels, bearings, clutches, the steam engine, the mechanical hammer and press, and the machines of the shop. it is a lot of reading for a book about spinning things."]
 	quest.30AAC9DE9C6AEC18.title: "Mechanical Treatise I"
-	quest.30BCCB533161179C.quest_desc: ["make a &6&lgas tank&r. &c&ohoop bands and a relief valve can be fitted as add-ons, and a compressor can fill a tank past its danger line.&r note what happens if you try. it is educational, in the way a dropped anvil is educational." "" "hoop bands are not a shrunk-on hoop, and a shell can carry both. bands that expand unlike the shell under them strain the joint on a big temperature swing, here as on a pressure vessel or boiler."]
+	quest.30BCCB533161179C.quest_desc: ["make a &6&lgas tank&r. tanks touching join into one in a full cuboid, up to &b64 blocks&r: volume stores, exposed faces leak. &c&ohoop bands and a relief valve can be fitted as add-ons, and a compressor can fill a tank past its danger line.&r note what happens if you try. it is educational, in the way a dropped anvil is educational." "" "hoop bands are not a shrunk-on hoop, and a shell can carry both. bands that expand unlike the shell under them strain the joint on a big temperature swing, here as on a pressure vessel or boiler."]
 	quest.30BCCB533161179C.title: "Hold the Gas"
 	quest.30E9A04098C3398A.quest_desc: ["when the machine is too far for a shaft, a &6&lbelt&r between two pulleys carries the turning instead. the long-distance relationship of mechanics." "" "a belt only carries so much. past that it slips, so the driven side slows down. slipping is also what wears a belt out, so it is not a free lunch." "" "pulleys of different sizes trade speed for force, the same bargain gears make. two sources on one run get along too: the fastest leads, and a slower one only helps while the run is below its own speed."]
 	quest.30E9A04098C3398A.title: "Belts, Not Shafts"
@@ -578,6 +588,8 @@
 	quest.31DA700788582C28.title: "Just Right"
 	quest.3252873A0727ED8B.quest_desc: ["modules fitted to the dock, one per face, read goods on their way in and record the result with the goods. that record stays with them in their bay until a later delivery overwrites it. heads have the weaknesses they have on a belt and misread near a band edge, and a second head on the same property lowers the chance of a mistake." "" "some heads need an LV wire against the dock. optical readers and screens foul and want wiping."]
 	quest.3252873A0727ED8B.title: "Reader Heads"
+	quest.329FD55C67B0BBAC.quest_desc: ["an extraction feed with extraction stages stacked on it reprocesses spent rods into plutonium nuggets. more stages, more yield."]
+	quest.329FD55C67B0BBAC.title: "Extraction Column"
 	quest.32A31887514A52C9.quest_desc: ["an armour lining made of mithril or arcane cloth carries mana: regeneration, or resistance to spells where the cloth soaks them. never maximum mana. with Ars 'n Spells the pool is shared, so a lining can look dead beside a larger one. robes of the mod convert and keep their mana and school power."]
 	quest.32A31887514A52C9.title: "Mithril and Arcane Cloth Linings (Iron's Spells)"
 	quest.32BFCABBAAABE490.quest_desc: ["use a technique from the chaos tree. leave them with what you did, plus a little something to talk about."]
@@ -733,13 +745,15 @@
 	quest.42D94BFB11145303.title: "A Safe Vent"
 	quest.42EB53090F7D4157.quest_desc: ["a glowstone &6&llamp&r turns current into light. &c&onotice that too little current dims it and too much burns it out at once, so it has exactly two moods.&r it needs no &d&o&ntreatise&r."]
 	quest.42EB53090F7D4157.title: "Let There Be Light"
+	quest.4333C6A50B276586.quest_desc: ["a hatch in the wall lets hoppers and belts load and unload the oven. a tap drains the wood tar to a pipe. the oven can run with nobody standing over it."]
+	quest.4333C6A50B276586.title: "Hatch and Tap"
 	quest.43390F7CEE15258A.quest_desc: ["some ores will not smelt, and no amount of glaring helps. electricity can reduce them. dissolve bauxite in lye in the reactor for &6&lalumina&r, then it goes into a molten cryolite bath in the electrolyser." "" "warning: with no alumina in the bath the cell suffers the anode effect and is damaged. feed the bath."]
 	quest.43390F7CEE15258A.title: "Bauxite Gives Way"
 	quest.434C6AF587B7F4EF.quest_desc: ["use a feast and you eat one helping of it. it is eaten in four, and the dish's own risks come with every helping. manners are optional."]
 	quest.434C6AF587B7F4EF.title: "Helpings"
 	quest.437513F68489B775.quest_desc: ["thaumaturge. a &6&lvis tap&r turns vis from a thaumaturge relay into medium voltage current. made at the arcane workbench once its thaumonomicon research is done." "" "warning: left running with nothing connected it fouls the aura with flux."]
 	quest.437513F68489B775.title: "Vis Tap (Thaumaturge)"
-	quest.43DA2EA1811B681A.quest_desc: ["iron with a little carbon, melted clean. &c&othe band is narrow and a fresh melt burns above it.&r notice that a light crucible on a blown fire climbs too fast; mass and lining slow it. fast is not always good."]
+	quest.43DA2EA1811B681A.quest_desc: ["iron with a little carbon, melted clean. &c&othe band is narrow and a fresh melt burns above it.&r notice that a light crucible on a blown fire climbs too fast; mass and lining slow it. fast is not always good." "" "the carbon can be charcoal or coke."]
 	quest.43DA2EA1811B681A.title: "Steel in the Crucible"
 	quest.43E390E6CBD85FD7.quest_desc: ["hold to stir, tap to skim. a very small job done with great authority."]
 	quest.43E390E6CBD85FD7.title: "Spoon"
@@ -763,6 +777,8 @@
 	quest.45F21D3701CEC41D.title: "A Metal That Flows"
 	quest.462D7BA7AF8B30F2.quest_desc: ["a spellbook is a cover, pages and an optional clasp, laid in a crafting grid and worn in the spellbook slot, where it hangs on your hip. the cover's material lends power to any school whose side it holds more than 25 of, and sets how much mana the book stores, and a clasp that lets mana flow brings it back faster." "" "spell slots are a setting on the pages. the page material decides the most they hold, from 4 up to 12 and more the harder it leans across the element pairs, and each slot you bind below that gives a little general spell power instead. a thin book, it turns out, can be a loud one." "" "covers come as bound boards, limp wrap or box case, and pages are written as a codex, grimoire, primer, concordance, breviary or bestiary. most of them give one thing and take another. the blueprint table lists the figures, so the bargain is at least in writing."]
 	quest.462D7BA7AF8B30F2.title: "Modular Spellbook (Iron's Spells)"
+	quest.46629640A4953433.quest_desc: ["stack a furnace hearth, a bosh and one or more shaft courses, and fit tuyeres to take blast from bellows. coke and air make cast iron; hydrogen in place of coke makes pure iron." "" "notice how much hotter and steadier a tall stack runs than a pot on a fire."]
+	quest.46629640A4953433.title: "A Proper Furnace"
 	quest.4667BB4719A1769B.quest_desc: ["&c&oa ring or bangle whose stone is attuned to a side lends you a cast while you wear it: the ring an aimed act, the bangle a burst.&r every side of the attunement set answers, each in its own way. fire it from the cast keys or the radial. each cast costs experience, the stone's own store first, and wears the jewel; with Iron's Spells or Ars Nouveau about, a cast is paid in mana instead (the pool Ars 'n Spells prefers), and a wearer short of mana pays in experience as before. the server config can turn the mana off. wearing several that grant the same cast gives you that many charges before it rests. jewellery that does something, at last."]
 	quest.4667BB4719A1769B.title: "A Stone to Cast"
 	quest.46C278743EDC5F3D.quest_desc: ["plates of one metal plus leather, shapeless, make a &6&lbracer&r for the curios &6&lbracer&r slot. it widens your parry window a little. combat gear appears once you have wrought iron plate. a small upgrade with a big forearm energy."]
@@ -779,10 +795,14 @@
 	quest.473BEA0DC0A7AD3D.title: "Matrix Tally (Occultism)"
 	quest.477D24A280AEDBAB.quest_desc: ["&d&o&nexperience treatise i&r: orbs and &6&lvessels&r opens the &6&lcrystal holder&r. containers come in vial, flask and carboy sizes, which is cosmopolitan for jars. any crystal that leans to thelema can hold experience, and so can paper, lapis, sculk and a few others. the further it leans, the higher a vessel's level can stand, 40 at the very most, and the more points it holds. not every rock has ambitions."]
 	quest.477D24A280AEDBAB.title: "Vessels"
+	quest.47B6132B3F86A469.quest_desc: ["fertile blocks touching the core breed into plutonium blocks. a reactor can make its own next fuel, slowly."]
+	quest.47B6132B3F86A469.title: "Breeder Blanket"
 	quest.47BB1F198AC92DB6.quest_desc: ["one program fills a controller. store more than it holds, because ambition has to live somewhere." "" "a &6&lmemory&r drum adds &6&lmemory&r, a card rack adds program size and links, and an escapement doubles the work a mechanical controller does each tick. a memory drum needs &d&o&nelectrical treatise iii&r."]
 	quest.47BB1F198AC92DB6.title: "Memory"
 	quest.47D0AC6E92043076.quest_desc: ["&c&oan attuned charm fires its side's burst on its own, no key needed: the talisman when you are hurt, the lucky foot on a fall that would hurt, the fang when your health drops under a third, the knot while you burn or drown.&r it pays the cost, wear, cooldown and charges of a jewel cast, and takes no cast slot. &c&oa guard or movement burst goes off just before the blow or the landing.&r" "" "an attuned bead strand rides along on every ring, bangle or charm cast: each attuned bead runs its side's act again, at a quarter of a level per bead level. riders cost extra experience and wear the strand, and do not set off riders of their own."]
 	quest.47D0AC6E92043076.title: "Charms and Strands"
+	quest.47D3EEA90489F160.quest_desc: ["a closed brick box with a controller set into one wall face-in, and a fire under the floor. the interior is 3 to 7 wide and deep and 2 to 7 high, with a roof. any full block of a material that survives heat will do for walls; bricks are the obvious pick." "" "whole stacks of logs turn to charcoal at about 300 to &b500 tu&r, with wood tar as a by-product that spoils above 700. it works airless only while the box stays sealed. more fire under the floor settles it hotter."]
+	quest.47D3EEA90489F160.title: "Coke Oven"
 	quest.47E4F873CDB71B65.quest_desc: ["the Enchanting Apparatus works only on books now. the enchanted book it makes turns into a rite, and Ars Nouveau's own enchantments are read as attunements. its armour upgrades and spell gear stay Ars Nouveau's."]
 	quest.47E4F873CDB71B65.title: "The Apparatus Writes Rites (Ars Nouveau)"
 	quest.482E930D62D19277.quest_desc: ["&6&lmaterials treatise ii: metallurgy and heat treatment&r. opens the improved, improved blast, annealing and puddling furnaces. you will have strong feelings about furnaces by the end." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with materials i held, find it in chests, or buy it from a villager at a high trade level."]
@@ -793,7 +813,7 @@
 	quest.4887BC2E781CC79F.title: "Smeltery"
 	quest.48ABA1210FB734F6.quest_desc: ["the ground itself is hot here, and there is no water. go and see what a fire can do with it." "" "&c&owarning: the nether burns and cannot be quenched.&r bring your optimism, leave your water bucket."]
 	quest.48ABA1210FB734F6.title: "A Hotter Place"
-	quest.48F829CC00DB284A.quest_desc: ["bury a lit campfire so no air reaches it, put logs on it, and wait. patience is the main ingredient. notice that too hot ruins the logs and a bellows lets air in, which is exactly what you do not want here."]
+	quest.48F829CC00DB284A.quest_desc: ["bury a lit campfire so no air reaches it, put logs on it, and wait. patience is the main ingredient. notice that too hot ruins the logs and a bellows lets air in, which is exactly what you do not want here." "" "for logs by the stack, a brick oven does the same job: see the coke oven."]
 	quest.48F829CC00DB284A.title: "Charcoal Without Air"
 	quest.49143639F74F58E9.quest_desc: ["a salted dish can be put right. soak it in a stockpot of plain water and the salt leaches out into the water." "" "notice what the water is like afterwards."]
 	quest.49143639F74F58E9.title: "Too Salty"
@@ -928,6 +948,8 @@
 	quest.5B3DF54E8F8E2F79.title: "Grind a Lens"
 	quest.5BBAB64A70CA5A5C.quest_desc: ["a mold pressed from a bullet or ball, or a hammered nugget, makes bullets. shape matters: round nose, round ball, flat nose, pointed, hollow point. the bullet has a fashion sense. the metal matters as much as the shape: a heavy bullet carries its push further, a light one flies fast and kicks less, and a hard one wears the bore. a soft slug is not shy about hardness: a brittle one that meets a harder block, armour or body can break into fragments thrown back off the face, and the round is spent. a bare skeleton or iron golem counts as bone or iron, so a harder bullet sends part of its damage through. shaping a bullet at the bench also wants its matching bullet die; the plain steps run without one."]
 	quest.5BBAB64A70CA5A5C.title: "Cast a Bullet"
+	quest.5C03C3E90CDA45E8.quest_desc: ["turbine stages set in a row on a shaft, each taking the previous stage's exhaust. more stages squeeze more work from the same steam."]
+	quest.5C03C3E90CDA45E8.title: "Stages in a Row"
 	quest.5C0679CA97A25064.quest_desc: ["a &6&lmultimeter&r is the fine current meter, and also tells a live line's voltage band. mount it on a block in the circuit and link it, and a controller can watch the current go by, a nosy neighbor with a purpose. it needs &d&o&nelectrical treatise ii&r."]
 	quest.5C0679CA97A25064.title: "Read the Line"
 	quest.5C130D124152051E.quest_desc: ["&d&o&nexperience treatise ii&r: &6&ltaps&r opens the &6&lore tap&r, &6&ltrade tap&r and &6&lsmelter tap&r. with no trade tap in reach a counter pays no xp at all. no tap, no tip."]
@@ -1102,7 +1124,7 @@
 	quest.6BD15CDF09A544E1.title: "Put the Boot In"
 	quest.6BEA8E2C245BD75A.quest_desc: ["&6&lrobotics treatise i: suit modules&r. opens suit modules and the armor fittings of the exosuit. dressing up, but with engineering." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with mechanical i and electrical ii held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.6BEA8E2C245BD75A.title: "Robotics Treatise I"
-	quest.6C59433EECF6DB4E.quest_desc: ["four xp containers seated as one node on the run, standing at their common level. a fuller vial gives to an emptier one. attuned machines draw their upkeep from the bank, and from a holder or wire touching them, rather than from whoever is nearby; below a minimum run level an attunement just goes quiet, and nothing is lost."]
+	quest.6C59433EECF6DB4E.quest_desc: ["each &6&lcrystal bank&r block holds one xp container, and banks touching join into one node on the run, standing at their common level. a fuller vial gives to an emptier one. attuned machines draw their upkeep from the bank, and from a holder or wire touching them, rather than from whoever is nearby; below a minimum run level an attunement just goes quiet, and nothing is lost."]
 	quest.6C59433EECF6DB4E.title: "Crystal Bank"
 	quest.6C6B80FBEA8BE330.quest_desc: ["on the surface of the acid-cloud world, now and then, lies a crashed craft: an iron hull with plates missing, half sunk in the ground. there is a salvage chest inside. rare, so look around."]
 	quest.6C6B80FBEA8BE330.title: "Wreck on the Acid World"
@@ -1157,7 +1179,7 @@
 	quest.70D479159B7F9337.title: "Driver's Seat"
 	quest.711C02F0A1FDFFCB.quest_desc: ["two of the worlds do not stay flat. on the acid-cloud world, eroded pinnacles of bleached rock stand with rust-stained caps. on the crystal world, pointed spires of mint and rose crystal glow faintly, with clusters growing on and around them." "" "all of it comes away with a pickaxe and drops itself. so far it is only good for looking at and building with."]
 	quest.711C02F0A1FDFFCB.title: "Standing Stone"
-	quest.71BA803B623A9AA9.quest_desc: ["a &6&lfusion chamber&r holds a plasma loop. hydrogen goes in and helium comes out of the same port. &c&oa heat source above ignition beside it, such as a star burner, lights it while its magnet field is powered from an extra high voltage line.&r lit, it heats the block it faces and leaves no waste but helium. needs the nuclear school at the engineering table." "" "warning: notice what the magnets are doing before the plasma is lit. &c&olosing the field while lit wears the wall until it bursts.&r"]
+	quest.71BA803B623A9AA9.quest_desc: ["a &6&lfusion chamber&r holds a plasma loop. hydrogen goes in and helium comes out of the same port. &c&oa heat source above ignition beside it, such as a star burner, lights it while its magnet field is powered from an extra high voltage line.&r lit, it heats the block it faces and leaves no waste but helium. needs the nuclear school at the engineering table." "" "warning: notice what the magnets are doing before the plasma is lit. &c&olosing the field while lit wears the wall until it bursts.&r" "" "field coils joined in a ring round the chamber, eight or more, make the magnet field. &c&othe radius of the ring sets field power, burn rate and hold time.&r"]
 	quest.71BA803B623A9AA9.title: "A Held Star"
 	quest.71C236855B06CB65.quest_desc: ["open the anchor tree and learn a node. wider window is the root: it lengthens your parry window. later nodes need their prerequisites first, so no skipping to the fun part."]
 	quest.71C236855B06CB65.quest_subtitle: "Learn your first node."
@@ -1232,7 +1254,7 @@
 	quest.78418E720DEDA4BB.title: "Smithing Table"
 	quest.7879AC3D4378E015.quest_desc: ["the &6&lsurvey meter&r reads whether you stand over an oil basin, which beats digging holes at random. a brick bucket or a &6&lcopper bucket&r will scoop weathered crude from a tar seep: a small taste, never the basin drawn down."]
 	quest.7879AC3D4378E015.title: "Read the Ground"
-	quest.788E1A7BF5A5DCE5.quest_desc: ["a &6&lscram trip&r, with a bimetallic strip, drops all rods when the core gets too hot. build it into the shell. think of it as the emergency brake you hope to never admire."]
+	quest.788E1A7BF5A5DCE5.quest_desc: ["a &6&lscram trip&r, with a bimetallic strip, drops all rods when the core gets too hot. build it into the shell. think of it as the emergency brake you hope to never admire. reflectors bounce neutrons back in, and the coolant port can go anywhere in the shell."]
 	quest.788E1A7BF5A5DCE5.title: "Scram Trip"
 	quest.78DDBFB84F6C8568.quest_desc: ["each essentia crystal is a brewing stand ingredient too. on the alchemy map it walks toward the node of its own effect."]
 	quest.78DDBFB84F6C8568.title: "Crystals in the Pot (Thaumaturge)"
@@ -1265,7 +1287,7 @@
 	quest.7B30F3D709D1E014.title: "Fracture (Occultism)"
 	quest.7B3B6E5D6ECA8432.quest_desc: ["fuel is wood and coal. the ground has more, and has been quietly sitting on it. oil basins hide in the overworld underground, and tar seeps mark them. place a wellhead to claim some."]
 	quest.7B3B6E5D6ECA8432.title: "Black Gold"
-	quest.7B40851AEADBF414.quest_desc: ["exhaust steam vents to the air and is lost, which is a bit sad. a &6&lcondenser&r turns it back into water so a pump can feed the boiler again." "" "it only works below boiling, so the heat has to go somewhere. think about how you cool it, because the condenser certainly is."]
+	quest.7B40851AEADBF414.quest_desc: ["exhaust steam vents to the air and is lost, which is a bit sad. a &6&lcondenser&r turns it back into water so a pump can feed the boiler again. condensers touching join into one." "" "it only works below boiling, so the heat has to go somewhere. think about how you cool it, because the condenser certainly is."]
 	quest.7B40851AEADBF414.title: "Close the Loop"
 	quest.7B4C23CED4A90337.quest_desc: ["anything with a point can charge, not only a spear, unless a guard or a spring has claimed the use key. hold use while standing and run at something: it is struck if the two of you close fast enough with it a few blocks ahead, and harder the faster you meet. standing still with a pointed stick achieves exactly that." "" "sneak and hold use instead, and a well-balanced or sprung point winds up to be thrown. a long weapon is also clumsy point blank, so mind the gap."]
 	quest.7B4C23CED4A90337.quest_subtitle: "Run a point into something with the use key held."
@@ -1282,8 +1304,8 @@
 	quest.7C053E54FFEF4495.title: "Controller"
 	quest.7C09330719AB9F2E.quest_desc: ["&c&ofoci built on radiation, filed under void, so void robes and crown help them.&r made by ritual, then cast from a wand or staff, or loaded into a weapon with a soul channeler." "" "a held gamma lance drags toward where you look. a fission bomb plants a core that pulls things in before it blows, or, cast crouching, leaves a hot spot instead. a decay ward draws your dose into the focus, and a crouching cast lets all of it out around you. transfusion moves your own dose into whatever you look at." "" "   &c&owarning: your dose climbs for as long as you hold the lance, and neither a fallout cloud nor a bursting core cares who cast it.&r"]
 	quest.7C09330719AB9F2E.title: "Nuclear Foci (Goety)"
-	quest.7D0106CA2B287909.quest_desc: ["several cells wired in series push harder, like a very patient choir. pack them and notice how many it takes to climb a band."]
-	quest.7D0106CA2B287909.title: "Cells in Series"
+	quest.7D0106CA2B287909.quest_desc: ["galvanic cells that touch join into a bank. stacked is series and raises voltage; side by side is parallel and raises current. a cell placed looking up is reversed and subtracts, which is rarely what you wanted. pool them and notice how many it takes to climb a band."]
+	quest.7D0106CA2B287909.title: "Cells Joined"
 	quest.7DAA7B9B75F85D4B.quest_desc: ["some gun affixes work on the target, not the holder. Wearying, Corrosive, Barbed, Rending and Blighted put an effect on what a bullet strikes. Storm-Charged shots hurt the enemies near the one struck, and Executing finishes an enemy that is low on health."]
 	quest.7DAA7B9B75F85D4B.title: "Gun Hit Effects"
 	quest.7DC03331E52B416A.quest_desc: ["a nether star set against a vessel heats it for as long as the star lasts, hotter than an arc can hold. it cannot be turned off or dimmed, and it decays over about twenty hours of loaded time. needs the nuclear school at the engineering table." "" "&c&owarning: taking the star back out burns the hand.&r think before you seat it."]

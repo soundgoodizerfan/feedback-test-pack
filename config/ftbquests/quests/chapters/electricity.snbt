@@ -75,7 +75,7 @@
 		}
 		{
 			dependencies: ["4D67C70FD4A2C46F"]
-			icon: { id: "feedback:galvanic_cell_pack" }
+			icon: { id: "feedback:galvanic_cell" }
 			id: "7D0106CA2B287909"
 			optional: true
 			size: 0.85d
@@ -83,8 +83,7 @@
 			tasks: [
 			{
 				id: "37FC0E3734C9F56D"
-				item: { count: 1, id: "feedback:galvanic_cell_pack" }
-				type: "item"
+				type: "checkmark"
 			}
 			]
 			x: 4.5d

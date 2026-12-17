@@ -24,7 +24,7 @@
 			}
 			]
 			x: 0.0d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["188F986CFD3165A7"]
@@ -46,7 +46,7 @@
 			}
 			]
 			x: 1.5d
-			y: 1.1d
+			y: 3.4d
 		}
 		{
 			dependencies: ["10A4E51862D9F0AD"]
@@ -62,7 +62,7 @@
 			}
 			]
 			x: 3.0d
-			y: 1.1d
+			y: 3.4d
 		}
 		{
 			dependencies: ["188F986CFD3165A7"]
@@ -79,7 +79,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["188F986CFD3165A7"]
@@ -94,7 +94,59 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 4.6d
+		}
+		{
+			dependencies: ["48F829CC00DB284A" "02D3D53D1A382F6D"]
+			icon: { id: "feedback:coke_oven_controller" }
+			id: "47D3EEA90489F160"
+			shape: "circle"
+			tasks: [
+			{
+				id: "737B94DB3C97F566"
+				item: { count: 1, id: "feedback:coke_oven_controller" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["47D3EEA90489F160"]
+			icon: { id: "feedback:coke" }
+			id: "1374412B520425C5"
+			shape: "circle"
+			tasks: [
+			{
+				id: "472B19CE06B4E90D"
+				item: { count: 1, id: "feedback:coke" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["47D3EEA90489F160"]
+			icon: { id: "feedback:coke_oven_hatch" }
+			id: "4333C6A50B276586"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4F4C69DBA1BC861A"
+				item: { count: 1, id: "feedback:coke_oven_hatch" }
+				type: "item"
+			}
+			{
+				id: "17CD375DCF5A6745"
+				item: { count: 1, id: "feedback:coke_oven_tap" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["188F986CFD3165A7"]
@@ -111,7 +163,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["4BC474359EF5F912"]
@@ -126,7 +178,7 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["4BC474359EF5F912"]
@@ -141,7 +193,7 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["02D3D53D1A382F6D" "20E47FF76E6E8A28" "10A4E51862D9F0AD"]
@@ -158,7 +210,7 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["50CCAA2AA559EC7C"]
@@ -173,7 +225,7 @@
 			}
 			]
 			x: 6.0d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["4BC474359EF5F912"]
@@ -188,7 +240,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["4BC474359EF5F912"]
@@ -203,7 +255,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 8.0d
 		}
 		{
 			dependencies: ["50CCAA2AA559EC7C" "6062E7D8E826525E"]
@@ -218,7 +270,7 @@
 			}
 			]
 			x: 6.0d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["1BADC7C2557DDAA0"]
@@ -232,7 +284,7 @@
 			}
 			]
 			x: 7.5d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["4738E0EFDF12225E"]
@@ -247,7 +299,7 @@
 			}
 			]
 			x: 9.0d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["50CCAA2AA559EC7C"]
@@ -264,7 +316,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["50CCAA2AA559EC7C"]
@@ -281,7 +333,7 @@
 			}
 			]
 			x: 6.0d
-			y: 6.9d
+			y: 9.2d
 		}
 		{
 			dependencies: ["275202100E7B1E4B" "1BADC7C2557DDAA0"]
@@ -296,7 +348,7 @@
 			}
 			]
 			x: 7.5d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["1BADC7C2557DDAA0"]
@@ -313,7 +365,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["7683F232CBDE1400"]
@@ -329,7 +381,7 @@
 			}
 			]
 			x: 9.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["037306F9170B66B4" "4738E0EFDF12225E"]
@@ -344,7 +396,7 @@
 			}
 			]
 			x: 9.0d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["78418E720DEDA4BB"]
@@ -358,7 +410,7 @@
 			}
 			]
 			x: 10.5d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["78418E720DEDA4BB"]
@@ -374,7 +426,7 @@
 			}
 			]
 			x: 10.5d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["78418E720DEDA4BB"]
@@ -389,7 +441,7 @@
 			}
 			]
 			x: 10.5d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["50CCAA2AA559EC7C"]
@@ -406,7 +458,7 @@
 			}
 			]
 			x: 6.0d
-			y: 1.1d
+			y: 3.4d
 		}
 		{
 			dependencies: ["1D0C1024D1B4FF4A"]
@@ -424,7 +476,7 @@
 			}
 			]
 			x: 7.5d
-			y: 1.1d
+			y: 3.4d
 		}
 		{
 			dependencies: ["50CCAA2AA559EC7C" "1959520F5ADC28E4"]
@@ -441,7 +493,7 @@
 			}
 			]
 			x: 6.0d
-			y: 5.8d
+			y: 8.0d
 		}
 		{
 			dependencies: ["0D44C57A49029473"]
@@ -461,7 +513,7 @@
 			}
 			]
 			x: 7.5d
-			y: 6.9d
+			y: 8.0d
 		}
 		{
 			dependencies: ["50CCAA2AA559EC7C"]
@@ -476,7 +528,7 @@
 			}
 			]
 			x: 6.0d
-			y: 0.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["50CCAA2AA559EC7C"]
@@ -491,7 +543,7 @@
 			}
 			]
 			x: 6.0d
-			y: 8.0d
+			y: 10.3d
 		}
 		{
 			dependencies: ["0D44C57A49029473"]
@@ -508,7 +560,7 @@
 			}
 			]
 			x: 7.5d
-			y: 5.8d
+			y: 10.3d
 		}
 		{
 			dependencies: ["3A1297392ACAD267"]
@@ -523,7 +575,23 @@
 			}
 			]
 			x: 9.0d
-			y: 6.9d
+			y: 8.0d
+		}
+		{
+			dependencies: ["258E356F7448CD82"]
+			icon: { id: "feedback:furnace_shaft" }
+			id: "46629640A4953433"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "7D58AE98772A55ED"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3A1297392ACAD267"]
@@ -538,10 +606,10 @@
 			}
 			]
 			x: 9.0d
-			y: 8.0d
+			y: 9.2d
 		}
 		{
-			dependencies: ["7534CF0E7D49FB41"]
+			dependencies: ["24CB2C17D139EC9E" "7534CF0E7D49FB41"]
 			icon: { id: "feedback:wrought_iron_ingot" }
 			id: "71F23EC0CC6438C8"
 			shape: "circle"
@@ -558,7 +626,7 @@
 			}
 			]
 			x: 12.0d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["71F23EC0CC6438C8"]
@@ -573,10 +641,10 @@
 			}
 			]
 			x: 13.5d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
-			dependencies: ["71F23EC0CC6438C8"]
+			dependencies: ["258E356F7448CD82" "71F23EC0CC6438C8"]
 			icon: { id: "feedback:puddling_furnace" }
 			id: "1175FDCBC833D14D"
 			optional: true
@@ -590,7 +658,7 @@
 			}
 			]
 			x: 13.5d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["71F23EC0CC6438C8"]
@@ -607,7 +675,7 @@
 			}
 			]
 			x: 13.5d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["43DA2EA1811B681A"]
@@ -624,7 +692,7 @@
 			}
 			]
 			x: 15.0d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["43DA2EA1811B681A"]
@@ -639,7 +707,7 @@
 			}
 			]
 			x: 15.0d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["20F8FB56A622500E"]
@@ -656,7 +724,7 @@
 			}
 			]
 			x: 16.5d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["43DA2EA1811B681A"]
@@ -673,7 +741,7 @@
 			}
 			]
 			x: 15.0d
-			y: 5.8d
+			y: 8.0d
 		}
 		{
 			dependencies: ["053683ADC78C7420"]
@@ -690,7 +758,7 @@
 			}
 			]
 			x: 18.0d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["43DA2EA1811B681A"]
@@ -707,7 +775,7 @@
 			}
 			]
 			x: 15.0d
-			y: 1.1d
+			y: 3.4d
 		}
 		{
 			dependencies: ["053683ADC78C7420" "03C84BB7A2AA55B0"]
@@ -725,7 +793,7 @@
 			}
 			]
 			x: 18.0d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["43DA2EA1811B681A" "558657879EC52D94"]
@@ -742,7 +810,7 @@
 			}
 			]
 			x: 15.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["75C360542D507892"]
@@ -759,7 +827,7 @@
 			}
 			]
 			x: 16.5d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["587ADD74E5A9E31D"]
@@ -776,7 +844,7 @@
 			}
 			]
 			x: 18.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["2B6B93A9B2CF4769"]
@@ -796,10 +864,10 @@
 			}
 			]
 			x: 9.0d
-			y: 5.8d
+			y: 10.3d
 		}
 		{
-			dependencies: ["5D7FEC27507D5AD7" "037306F9170B66B4" "18718D11B426AAC1"]
+			dependencies: ["5D7FEC27507D5AD7"]
 			icon: { id: "feedback:smeltery_controller" }
 			id: "4887BC2E781CC79F"
 			shape: "circle"
@@ -821,7 +889,7 @@
 			}
 			]
 			x: 10.5d
-			y: 5.8d
+			y: 10.3d
 		}
 		{
 			dependencies: ["4887BC2E781CC79F"]
@@ -838,7 +906,7 @@
 			}
 			]
 			x: 12.0d
-			y: 5.8d
+			y: 10.3d
 		}
 	]
 }

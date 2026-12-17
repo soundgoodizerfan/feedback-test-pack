@@ -26,7 +26,7 @@ hash = "17569674d5357ab2fad7a4c765dee30b703277de9a149fd7b42f9137176228f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electricity.snbt"
-hash = "5271808f2e666cfda8edc2c50b30830cfe97ec69d200902d5d5a10f62af27698"
+hash = "aa397c7d194b17c5297cd1ade98cc1f29f514b092d647a94abc2647c265ea6b9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ender.snbt"
@@ -42,7 +42,7 @@ hash = "3d4d8e65ce026d62a2b1af7bac8ddb8dd4e0242a4f820d134ec7e4ef52685917"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heat.snbt"
-hash = "06f16ac3e234859f3c4463012a99551afa3b762330c968c929134c853189056f"
+hash = "ffd777fd018bdaed69889569fbddfa652d58a16f840114a69b52b985d2e97e2a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/logistics.snbt"
@@ -62,11 +62,11 @@ hash = "eddd36d5370a3681c7fddd4120d4d5fbf361b2420d5735c05c3f4345d1afc1fd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/radiation.snbt"
-hash = "a5e62bcf6d84b713c1a358784cfdc30806c84eb7865dc26cd651af1186848470"
+hash = "99187e566013045d1f3ff764f9d11ec1e6fdafc4fff1a00cc7dfc6f6b2642880"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/rotation.snbt"
-hash = "b33d418ada7b2565d9f4f53f3df8a2de747c72fed106d047932cbffe0076084c"
+hash = "dd2712c27bf5d6128c23e7cbcd8957ffeb51f4356389d6f5bebf486e57809edb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skills.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "0a28a252489ef1071743ad8cacc709aa8c17b46dc6b41b2fe191214182775ae0"
+hash = "6bfe24fdb921369b87f5644405339ce43292ea81ada72418b377e3f81cbde0a8"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
