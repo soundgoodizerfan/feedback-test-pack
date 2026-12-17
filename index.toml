@@ -210,7 +210,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
+hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
 metafile = true
 
 [[files]]
@@ -279,8 +279,8 @@ hash = "49a15bf3a496e885d01e6dd4bf3e08158c9b5c2998027083c3248a6defbce974"
 metafile = true
 
 [[files]]
-file = "mods/feedback-20261215-48619b61.jar"
-hash = "613bb3320d075221c08e767b96b35f493cc950967467c4950e3e151c5343e112"
+file = "mods/feedback-20261217-adb45951.jar"
+hash = "d02bce7091652e314e1014236ed381a8ef504cc0582a344e5c0345b2c907b0bd"
 
 [[files]]
 file = "mods/ferrite-core.pw.toml"
