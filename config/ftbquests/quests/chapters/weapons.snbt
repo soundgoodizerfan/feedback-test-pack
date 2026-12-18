@@ -236,7 +236,23 @@
 			}
 			]
 			x: 6.0d
-			y: 4.6d
+			y: 2.3d
+		}
+		{
+			dependencies: ["3F9ED06D0896AD3A"]
+			icon: { id: "feedback:charge" }
+			id: "7A1A7ED9C4AE93C5"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "44E00E4CE4D30BB4"
+				type: "checkmark"
+			}
+			]
+			x: 7.5d
+			y: 2.3d
 		}
 		{
 			dependencies: ["74E2CB341CE4E1E4"]
@@ -251,7 +267,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["74E2CB341CE4E1E4" "1B8B4D8305F1C1A7"]

@@ -21,7 +21,7 @@
 			}
 			]
 			x: 0.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["19843CCBBEEC8D9F" "6EB3711E876C19F1"]
@@ -38,7 +38,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["19843CCBBEEC8D9F" "6EB3711E876C19F1"]
@@ -58,7 +58,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["0242EAEEF85A1464"]
@@ -73,7 +73,7 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["2516CD7B854AE284"]
@@ -90,7 +90,7 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["3DFF5CDCFF5BDE56"]
@@ -110,7 +110,7 @@
 			}
 			]
 			x: 6.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["3DFF5CDCFF5BDE56"]
@@ -125,7 +125,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["30BCCB533161179C"]
@@ -140,7 +140,7 @@
 			}
 			]
 			x: 7.5d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["30BCCB533161179C"]
@@ -160,7 +160,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["3DFF5CDCFF5BDE56"]
@@ -177,7 +177,7 @@
 			}
 			]
 			x: 6.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["743A3769BCA84A04"]
@@ -194,7 +194,7 @@
 			}
 			]
 			x: 7.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["2F0D4EA98BD3FE00"]
@@ -209,7 +209,7 @@
 			}
 			]
 			x: 9.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["77DDFED06211ECE2"]
@@ -229,7 +229,7 @@
 			}
 			]
 			x: 10.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["77DDFED06211ECE2"]
@@ -243,7 +243,7 @@
 			}
 			]
 			x: 10.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["272288A25D096D7A" "58D2BB7C92A33393"]
@@ -258,7 +258,7 @@
 			}
 			]
 			x: 12.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["2516CD7B854AE284"]
@@ -273,7 +273,7 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["77DDFED06211ECE2"]
@@ -295,7 +295,7 @@
 			}
 			]
 			x: 10.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["2F0D4EA98BD3FE00"]
@@ -431,7 +431,7 @@
 			}
 			]
 			x: 9.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["77DDFED06211ECE2"]
@@ -447,7 +447,55 @@
 			}
 			]
 			x: 10.5d
-			y: 5.8d
+			y: 6.9d
+		}
+		{
+			dependencies: ["77DDFED06211ECE2"]
+			icon: { id: "feedback:reactor" }
+			id: "001413A4E122B18A"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "25C2F0330A72A16F"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["001413A4E122B18A"]
+			icon: { id: "feedback:reactor" }
+			id: "01AAEF97AEE5148E"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5298A39C6BA92B95"
+				type: "checkmark"
+			}
+			]
+			x: 12.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["77DDFED06211ECE2"]
+			icon: { id: "feedback:soap" }
+			id: "6B51989087D9EF67"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "7C101B317878A9E9"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["53D735D818749101" "2F0D4EA98BD3FE00"]
@@ -462,7 +510,7 @@
 			}
 			]
 			x: 9.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["18300EE5A546A45B"]
@@ -484,7 +532,7 @@
 			}
 			]
 			x: 6.0d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["272288A25D096D7A"]
@@ -501,7 +549,7 @@
 			}
 			]
 			x: 12.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["42077C44CFE51F02"]
@@ -533,7 +581,7 @@
 			}
 			]
 			x: 12.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["2D731E3FBD5B0C9D" "01FA078F1919A97F"]
@@ -549,7 +597,7 @@
 			}
 			]
 			x: 13.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["2E2C6C417D3A3F89"]
@@ -566,7 +614,7 @@
 			}
 			]
 			x: 15.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["30BCCB533161179C" "743A3769BCA84A04"]
@@ -583,7 +631,7 @@
 			}
 			]
 			x: 7.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["272288A25D096D7A"]
@@ -598,7 +646,7 @@
 			}
 			]
 			x: 12.0d
-			y: 5.8d
+			y: 6.9d
 		}
 	]
 }

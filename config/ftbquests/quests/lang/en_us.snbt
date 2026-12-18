@@ -50,6 +50,8 @@
 	chapter_group.5DFA7B32CAEFD16D.title: "&#E76F51&lCombat&r"
 	quest.00072FDF47983122.quest_desc: ["a &6&lfly-ball tachometer&r mounts on a shaft or a machine and reads how fast it turns, for a controller to act on. sneak-use to mount it. it needs &d&o&nmechanical treatise i&r." "" "a strobe tachometer reads much finer, much later. a torque arm mounts the same way and reads the load on the network."]
 	quest.00072FDF47983122.title: "How Fast, Exactly"
+	quest.001413A4E122B18A.quest_desc: ["mix two salt solutions in the reactor and see whether something falls out. some pairs stay clear; some drop a solid you can pick up. a spectrometer will tell you which ions a held solution still carries."]
+	quest.001413A4E122B18A.title: "First Precipitate"
 	quest.001F833861288838.quest_desc: ["a &6&lrelay&r lets a small current switch a large one, delegation at its finest. it has to touch an electromagnet, closes when the field is strong, and lets go when it fades. opening it under load wears it."]
 	quest.001F833861288838.title: "Relay Station"
 	quest.0023AC4B0A98ED49.quest_desc: ["a &6&lpropeller&r on a turning shaft pushes a craft through air. facing up it becomes a rotor. blade tips that run too fast wear out, and the reaction torque rolls the craft. the aircraft is not thrilled about this either."]
@@ -62,6 +64,8 @@
 	quest.00B0D32E99DABB35.title: "Robot Dock"
 	quest.00B22E201C48801F.quest_desc: ["build a bedroll: a mattress with no frame, light enough to lash to a pack. the camper's choice." "" "the padding you choose changes how well you sleep and how much you carry."]
 	quest.00B22E201C48801F.title: "Roughing It"
+	quest.00B23E5B566F0DEC.quest_desc: ["food dried too long or too hot, under 30% moisture, sets into a &6&lhide strip&r; leather comes from tanning it, not from the rack. steep a hide strip warm in water with a log of tannin bark (oak, spruce, birch or dark oak) in a vessel, and notice what comes out. leather, the long way round."]
+	quest.00B23E5B566F0DEC.title: "Tanning"
 	quest.00E800C6BB0BD9E6.quest_desc: ["keep going until you have spent a good handful of points in the veil tree. some branches are exclusive: choosing one closes its sibling, so read before you learn. you cannot sneak back for the other one."]
 	quest.00E800C6BB0BD9E6.quest_subtitle: "Spend a fair number of points."
 	quest.00E800C6BB0BD9E6.title: "Veil: Spend Points"
@@ -73,6 +77,8 @@
 	quest.016DD0AF07D0A28F.title: "Get a Controller"
 	quest.0191229BC9237645.quest_desc: ["the drag reader records grip: how hard the goods resist being pulled across a surface."]
 	quest.0191229BC9237645.title: "Friction"
+	quest.01AAEF97AEE5148E.quest_desc: ["throw a salt dust into a fire, a lit campfire or lava and watch the puff of dust. the colour belongs to the metal in it, not to the salt."]
+	quest.01AAEF97AEE5148E.title: "Flame Test"
 	quest.01C7843FDD92B72A.quest_desc: ["the fifth piece of an exosuit, worn in the hands curio slot. built at the engineering table, and needs the robotics school. a gloves frame is shaped at the part bench from an ingot or plate: slim (two upgrade slots), gauntlet (one) or claw (one, and it makes things bleed). addons are knuckle plates, finger plates, a palm boss and a forearm spike. the upgrade slots hold suit modules, the palm mount included. an actuator module in a slot works as a powered grip, with a dynamotor in its motor slot: a long stroke gives harder hand-work strokes, a firmer hold (disarm, grapple) and more backpack carry; a short stroke gives faster hand-work strokes and faster bare-hand digging. a plain fighting glove no longer does. a very serious handshake."]
 	quest.01C7843FDD92B72A.title: "Exo Gloves"
 	quest.01FA078F1919A97F.quest_desc: ["paper soaked in nitric and sulfuric acid in a thermal vessel, kept cool, makes &6&lnitrocellulose dust&r: a propellant. it cooks off at a modest heat, so keep it away from fire." "" "&c&owarning: it burns fiercely and is mildly toxic.&r paper was never meant to do this."]
@@ -311,6 +317,8 @@
 	quest.17276AB97B8C1916.title: "Spell Blades (Iron's Spells)"
 	quest.1743CB8B004AD83B.quest_desc: ["an &6&linterferometer&r counts light fringes to read a length a hundred times finer than calipers. carry it and every length figure a part shows prints to the finer step. a plain right click reads the work in a piece on a station, and sneak-use mounts it on a block. it is hand-held and needs no battery. made at the engineering table, and it needs &d&o&nelectrical treatise iv&r: lasers."]
 	quest.1743CB8B004AD83B.title: "Count the Fringes"
+	quest.177E4C1869F50C62.quest_desc: ["&c&orotten flesh is dangerous raw: it carries pathogens and toxin.&r salt it, dry it on a rack, then cook it, and it becomes &6&lbiltong&r, a poor but safe food. notice that it needs no hunting, which matters when the passive mobs do not come back. it is not good eating. it is eating."]
+	quest.177E4C1869F50C62.title: "Biltong"
 	quest.182EF8362E87316D.quest_desc: ["with Apothic Enchanting, the table reads the shelves' Eterna, Quanta and Arcana. Eterna past 30 lifts how high a rite can go, Quanta widens the judging, Arcana lets a write run past capacity (overload still costs flaws). Clues show more of the aim. a filtering shelf of rites hides effects, and a library in the ring supplies rites."]
 	quest.182EF8362E87316D.title: "The Table Reads the Room"
 	quest.18300EE5A546A45B.quest_desc: ["a drum on a vertical shaft blends powders and molten metals, and washes ore. needs &d&o&nchemical treatise i&r. it is a very serious washing machine."]
@@ -456,7 +464,7 @@
 	quest.25CAA63CC6D2ECD3.title: "Fuse for Rotation"
 	quest.25D588153EA2A3C3.quest_desc: ["link several docks to a catalogue desk with the data connector and it lists and orders the stock of all of them at once. each order takes a line of its own in the dock's queue."]
 	quest.25D588153EA2A3C3.title: "Catalog Desk"
-	quest.261444A6A443C8B0.quest_desc: ["water is what spoils food. take enough of it away and the food outlasts the season." "" "hang food on a &6&ldrying rack&r under a roof. rain stops the drying, and raw food dried is still raw inside. jerky does not fix everything."]
+	quest.261444A6A443C8B0.quest_desc: ["water is what spoils food. take enough of it away and the food outlasts the season." "" "hang food on a &6&ldrying rack&r under a roof. rain stops the drying, and raw food dried is still raw inside. jerky does not fix everything. dry it too long or too hot and it goes hard and useless."]
 	quest.261444A6A443C8B0.title: "Keeps"
 	quest.265735852860E161.quest_desc: ["a &6&lslider joint&r gives a mount some give so a vehicle does not rattle itself apart. &c&oshock absorption, but for builds with feelings.&r"]
 	quest.265735852860E161.title: "Suspension"
@@ -990,7 +998,7 @@
 	quest.602A518B1C000E05.title: "Sash"
 	quest.6062E7D8E826525E.quest_desc: ["two clay balls pressed together. on its own it is a mold with no opinion yet. the most humble piece of equipment in the chapter."]
 	quest.6062E7D8E826525E.title: "Clay Blank"
-	quest.618D82E9909540F5.quest_desc: ["containers decide which dish you get. make a bowl, a plate or a skewer from stock, then set it in the container zone of the prep table." "" "the container is a map of named cells: the middle and sides of a plate, a skewer from tip to handle, a wrap's bands, a pie's layers, a soup's pool. drag one piece onto each cell. notice that water creeps and warmth passes between cells that touch, so where a piece sits matters."]
+	quest.618D82E9909540F5.quest_desc: ["containers decide which dish you get. make a bowl, a plate or a skewer from stock, then set it in the container zone of the prep table." "" "the container is a map of named cells: the middle and sides of a plate, a skewer from tip to handle, a wrap's bands, a pie's layers, a soup's pool. drag one piece onto each cell. notice that water creeps and warmth passes between cells that touch, so where a piece sits matters." "" "eat a dish and its container comes back, material and all, ready for the prep table again. a stockpot meal gives back a plain bowl."]
 	quest.618D82E9909540F5.title: "Bowls and Skewers"
 	quest.61B41E11032E0C1F.quest_desc: ["the prep table's recipe tab writes down what you do at the counter: laying, cutting, kneading, plating, finishing, serving, and any rests between. the steps sit in a strip you can reorder or trim. put paper in the paper slot and write it as a recipe, then keep it there and the counter ghosts the next step. a dish can always be made without one."]
 	quest.61B41E11032E0C1F.title: "Write It Down"
@@ -1105,7 +1113,7 @@
 	quest.69F062D9A3486F4D.title: "Hear the Spark"
 	quest.6A17B05A74B53DC4.quest_desc: ["&c&oa tenth school of magic, built on radiation.&r the scroll forge takes a uranium glass block as its focus. it runs from a cheap alpha dart to a fission bomb. among the elements it answers to thelema, the mirror of moros, and only radioactive materials give it more than the barest minimum. evocation answers to thelema too, drawing fully on the quiet kind, as in many crystals, and weakly on the radioactive." "" "warning: some of it does not spare the caster. a criticality flash doses you a little too, and uranium has opinions about being carried."]
 	quest.6A17B05A74B53DC4.title: "The Nuclear School (Iron's Spells)"
-	quest.6A444ABB2CD68E96.quest_desc: ["a &6&lhopper&r moves one item straight into the block it faces. a chain of hoppers is a longer conveyor, and a very patient one."]
+	quest.6A444ABB2CD68E96.quest_desc: ["a &6&lhopper&r, cast iron ingots and a chest, moves one item straight into the block it faces. a chain of hoppers is a longer conveyor, and a very patient one."]
 	quest.6A444ABB2CD68E96.title: "Hop Along"
 	quest.6AA47E0C6C42F0AF.quest_desc: ["stir a flask over the plant map until you land inside an effect. miss and you get a dud draft, but a residue mark hints which kind of compound you missed. the pot needs warmth; below a low temperature nothing comes out, however hard you stir."]
 	quest.6AA47E0C6C42F0AF.title: "First Draft"
@@ -1113,6 +1121,8 @@
 	quest.6AB3C6DB45B0AFDB.title: "Aspect Alloys (Thaumaturge)"
 	quest.6AE1678E347D298F.quest_desc: ["other attunements need a rite, researched at the research table and shelved on a ring of chiseled bookshelves around the table. the shelves are load-bearing, in a magical sense." "" "the research game plays on the elements themselves, each side and its mirror a colour of its own. a run uses three pairs: the effect's own, and two more picked by what the offering holds most of and by the reagent. murk is cleansed only by the other side of its pair in the line, and an offering rich in the effect's own element helps most."]
 	quest.6AE1678E347D298F.title: "Rites"
+	quest.6B51989087D9EF67.quest_desc: ["fat rendered from a pork chop in hot water gives stearic acid. stearic acid joined to glycerol is a fat, and fat with lye makes &6&lsoap&r and gives the glycerol back. nobody said chemistry had to be glamorous."]
+	quest.6B51989087D9EF67.title: "Soap"
 	quest.6B6633A24A605974.quest_desc: ["a program host module goes in the helm, holds a punch card with a program and needs a circuit. while the suit is powered, the program runs on the wearer. the circuit sets how fast it steps and how long a program it holds." "" "in the programmer the kind 'suit wearer' reads health, hunger, stamina, suit heat and charge, falling, in water, on fire and the last scan, and drives the suit's switches and the five cast keys. it fires only casts you have slotted, with every check a key press has, ring and bangle casts included. a suit with opinions about when to flinch."]
 	quest.6B6633A24A605974.title: "A Suit That Runs Itself"
 	quest.6B9D7BEDF4F83E9D.quest_desc: ["a &6&lcrossbow&r is a modular build around a prod. drawing its blueprint needs &d&o&nweapons treatise ii&r: firearms. the prod is as unglamorous as it sounds."]
@@ -1281,6 +1291,8 @@
 	quest.79FDC13FE72AC335.title: "Hotter Still"
 	quest.7A18478403772572.quest_desc: ["everything starts with stone, wood and no fire you actually control. six ages track how far your materials have come, and this chapter is the spine holding them together."]
 	quest.7A18478403772572.title: "Technology"
+	quest.7A1A7ED9C4AE93C5.quest_desc: ["any fuel mixed with saltpetre and sulfur makes gunpowder, but not the same gunpowder. &c&owhat went in sets how fast it burns and how hard it pushes, and the stack remembers.&r sugar powder is not charcoal powder."]
+	quest.7A1A7ED9C4AE93C5.title: "Fast Powder"
 	quest.7A251582C448924A.quest_desc: ["a thruster carries all it throws. a jet borrows the rest from the sky, which is thrifty." "" "needs &d&o&naerospace treatise iii&r. it cannot light itself from standstill: it wants a turning shaft or fast air. slamming the throttle stalls it, so be gentle with the lever."]
 	quest.7A251582C448924A.title: "Breathing Fire"
 	quest.7B30F3D709D1E014.quest_desc: ["an eidolon attunement for a blade, head or tip, researched as a rite or read from a Fracture Soul book. a kill may leave the victim behind as a shattered soul shard, which Occultism's resurrection ritual takes: 17% for each level. players and familiars are spared. a pivot mast head does the same for what it strikes dead. its anima side, liberate, lets the soul go instead, and a kill heals the wielder."]
