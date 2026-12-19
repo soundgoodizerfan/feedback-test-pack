@@ -64,7 +64,7 @@
 	quest.00B0D32E99DABB35.title: "Robot Dock"
 	quest.00B22E201C48801F.quest_desc: ["build a bedroll: a mattress with no frame, light enough to lash to a pack. the camper's choice." "" "the padding you choose changes how well you sleep and how much you carry."]
 	quest.00B22E201C48801F.title: "Roughing It"
-	quest.00B23E5B566F0DEC.quest_desc: ["food dried too long or too hot, under 30% moisture, sets into a &6&lhide strip&r; leather comes from tanning it, not from the rack. steep a hide strip warm in water with a log of tannin bark (oak, spruce, birch or dark oak) in a vessel, and notice what comes out. leather, the long way round."]
+	quest.00B23E5B566F0DEC.quest_desc: ["food dried too long or too hot, under 30% moisture, sets into a &6&lhide strip&r; leather comes from &6&ltanning&r it, not from the rack. steep a hide strip warm in water with a log of tannin bark (oak, spruce, birch or dark oak) in a vessel, and notice what comes out. leather, the long way round."]
 	quest.00B23E5B566F0DEC.title: "Tanning"
 	quest.00E800C6BB0BD9E6.quest_desc: ["keep going until you have spent a good handful of points in the veil tree. some branches are exclusive: choosing one closes its sibling, so read before you learn. you cannot sneak back for the other one."]
 	quest.00E800C6BB0BD9E6.quest_subtitle: "Spend a fair number of points."
@@ -1081,6 +1081,8 @@
 	quest.676B1FCA974B29A3.title: "A Cell"
 	quest.679F18CC9784ADED.quest_desc: ["a &6&lrespirator&r takes a face piece, a strap and a filter or an air cylinder. &c&oa filter cuts the poison from fumes; it does not make radiation go away.&r do not mistake it for a force field."]
 	quest.679F18CC9784ADED.title: "Breathe Easy"
+	quest.67B9B1B0586379E3.quest_desc: ["a chest ringed with eight bronze plates: 27 slots of bronze-lined storage for rounds and magazines. keep your small, loud things in one place, preferably not the same place you sleep."]
+	quest.67B9B1B0586379E3.title: "Ammunition Crate"
 	quest.680F90DC70F6F874.quest_desc: ["staff guard is a technique in the observation tree, past read the draw. hold its cast with a staff in your main hand and the staff spins before you: blows and projectiles from the front count as parried, though bullets do not. a staff with a focus turns spells too." "" "it costs stamina while held and more for each blow it stops, by the blow's force. you walk slowly and cannot strike while it spins. very impressive, briefly."]
 	quest.680F90DC70F6F874.title: "Round and Round"
 	quest.681928F56971ADBB.quest_desc: ["soul-stained steel exposes a creature's soul on a blow, whether from a held tool, worn armour or a machine head, and Malum's own tools and armour convert. wrought iron can be infused into it with three refined soulstone. &c&osoul ward absorbs scalds, shocks and burns poorly.&r"]

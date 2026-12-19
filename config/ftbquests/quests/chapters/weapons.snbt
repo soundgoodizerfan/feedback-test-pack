@@ -300,6 +300,23 @@
 			y: 3.4d
 		}
 		{
+			dependencies: ["0B25237999E61617"]
+			icon: { id: "feedback:ammo_crate" }
+			id: "67B9B1B0586379E3"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4D48D7C0918001D1"
+				item: { count: 1, id: "feedback:ammo_crate" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 3.4d
+		}
+		{
 			dependencies: ["73CA41E8EF3BB000" "6EB3711E876C19F1"]
 			icon: { id: "feedback:launcher" }
 			id: "7214DAC1E7B2AD0B"

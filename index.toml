@@ -94,7 +94,7 @@ hash = "5304f4dbb5031da4fe816a71f340024b249041e7ff901dee4072c58836fad4b2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
-hash = "c7a9c7be57454001e9f77299c347792bd6734a6f92c28ba23cc2c19b4f03cc9a"
+hash = "77b658484b4ee33ccc88599ed7ca83c8e8faeb755d776a60f93d353da3a6a5ef"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "53e6703d0181c0a782638e0aef8d46a6abab8795f7373333ed3d088c168593c6"
+hash = "c473cd88eabe5e4c1faf21e65507d93124a87303719391d1209b7282c6f605e7"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
@@ -425,6 +425,11 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "5d445e2ad3f047becc67fec1e8f3bf6fe22ade3a443ec301590d54d0f3b91f3a"
+metafile = true
+
+[[files]]
+file = "mods/minecraft-comes-alive-reborn.pw.toml"
+hash = "2006f7285f147022afff324de62d237550ed4e9747fdc4872bbc8d3821184291"
 metafile = true
 
 [[files]]
