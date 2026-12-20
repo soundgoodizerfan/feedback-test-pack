@@ -9,8 +9,16 @@ jobs:
   restart:
     runs-on: ubuntu-latest
     steps:
-      # shortcut: fixed wait for raw.githubusercontent.com cache (~5 min), drop if server installs from a non-cached source
-      - run: sleep 300
+      # Poll until raw.githubusercontent.com serves the new index.toml on main (its cache lasts ~5 min).
+      # shortcut: cache is per edge node, runner may see a different one than the server; add a short sleep if the server pulls stale files.
+      - run: |
+          for i in $(seq 1 40); do
+            fresh=$(curl -fsS "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/index.toml" | sha256sum)
+            live=$(curl -fsS "https://raw.githubusercontent.com/${{ github.repository }}/main/index.toml" | sha256sum)
+            [ "$fresh" = "$live" ] && exit 0
+            sleep 10
+          done
+          echo "cache still stale after 400s, restarting anyway"
       - run: |
           curl -fsS -X POST "$DISCOPANEL_URL/discopanel.v1.ServerService/RestartServer" \
             -H "Authorization: Bearer $DISCOPANEL_TOKEN" \
