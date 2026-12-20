@@ -398,6 +398,11 @@ hash = "d573695d37296209dc06495d359c4b283ffa6640bcfe8aa9c9b59eb420891788"
 metafile = true
 
 [[files]]
+file = "mods/heartstead.pw.toml"
+hash = "561a2f7a725ea0d100bfcb9ed01053bbf3cca27c7583fec610281c1fd0c3c55f"
+metafile = true
+
+[[files]]
 file = "mods/illager-invasion.pw.toml"
 hash = "bf9baef8bb1145e580ae8ee57b285e22838e943c56a96ffb424fd02bf99c468e"
 metafile = true
@@ -485,6 +490,16 @@ metafile = true
 [[files]]
 file = "mods/mapsyncer-for-xaeroworldmap.pw.toml"
 hash = "653c7ffa4a3d0dd6a6b3948af500442e8274f9863fffe33d44ea56d684484496"
+metafile = true
+
+[[files]]
+file = "mods/mca-hat-layer-fix.pw.toml"
+hash = "13fc3fa998fed0e03109103e785ee40563cf7bf836299a225260db191fdaf9d5"
+metafile = true
+
+[[files]]
+file = "mods/mca-mob-compat.pw.toml"
+hash = "fe6bbf90e27282317eddaff984b0ec4ef2d351d26a642e1327657fee1c1ca733"
 metafile = true
 
 [[files]]
@@ -745,6 +760,11 @@ metafile = true
 [[files]]
 file = "mods/thaumic-tracker.pw.toml"
 hash = "571c56d0ac0f542ca1c9b8d07691311469ba0bf01ae4f3b49b30b0fb8a8e0ed8"
+metafile = true
+
+[[files]]
+file = "mods/townstead.pw.toml"
+hash = "256bb43daba29cd19d2c112377fb712e7a51decaa8753d3316ee9a908c7a7883"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Townstead"
+filename = "townstead-0.8.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7e62c7e0beadddbdb0430b7482ea4eac14e57fb1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10367076
+project-id = 1464195
