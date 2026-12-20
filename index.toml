@@ -109,6 +109,16 @@ file = "config/jei/recipe-category-sort-order.ini"
 hash = "19ad6de21c90d4eb2e68ab43ccaa4a8a3b24e225f523155acd61466fe70cf685"
 
 [[files]]
+file = "mods/aces-spell-utils.pw.toml"
+hash = "e576823631e7a0fe6b8891ce4a5f0aa8a6f365ec56f0227bd5cca457f38d4a21"
+metafile = true
+
+[[files]]
+file = "mods/aether-spellbooks.pw.toml"
+hash = "6ad0d9d372bb024395309b6bc39f08b980c5d32ab81d811c8f32d0367689d338"
+metafile = true
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "59c9a1f969edd0ba1da9ba5ad6975951513225d0304a692c3d4c862e2360940c"
 metafile = true
@@ -124,28 +134,48 @@ hash = "27b22b995c2d58b3730324b46fd677f46afd2af92b37a8aad46b81f7630fbcae"
 metafile = true
 
 [[files]]
+file = "mods/apotheosis-x-irons-spellbooks-compat.pw.toml"
+hash = "c5e41d8be0d99eb12f50b6ba61e737d0c572199a862381b00e3ed70703609bdc"
+metafile = true
+
+[[files]]
 file = "mods/apotheosis.pw.toml"
-hash = "e154d7fb16dc7eb6ace7b88b3896955bb66f58c2daafe93c7ae3327ee418a509"
+hash = "b2e1d98c6778c0c4fcbff4afad1a5c944478d56b24326c8c549b0e484f89a803"
 metafile = true
 
 [[files]]
 file = "mods/apothic-attributes.pw.toml"
-hash = "8f5f05a72596ecc0dd11be483785c8a521e987dc2fe6d2fef212c2a382a0c779"
+hash = "39c77ded3382f9ccd9c93e3953f7426c27cd9f16e93224125f061ea7b519e087"
+metafile = true
+
+[[files]]
+file = "mods/apothic-category-compat.pw.toml"
+hash = "ac033d83779d8fd83ae4760907718db56790bca78a01c9a418adef386a8cd147"
 metafile = true
 
 [[files]]
 file = "mods/apothic-enchanting.pw.toml"
-hash = "0d3ca07f510b7674932be8e109f394ab23aa4cd1aee04020ea0d509a0d1dd619"
+hash = "47573d3f6e2392e8a720aacfd9b48f4a7be9c5e24f3200eff25de021aac75cc3"
 metafile = true
 
 [[files]]
 file = "mods/apothic-spawners.pw.toml"
-hash = "e3cf8a1207e85580723e384bf59688be26b80373b49c1d64972528cdc0dcac6d"
+hash = "781fe924f8038f4b54d326b6d90104e56b4639e6d7439ea361165c8d22c97113"
 metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
+metafile = true
+
+[[files]]
+file = "mods/ars-conflux.pw.toml"
+hash = "1dc73bea72c879ceb9f90adf12c79a77dd0247eb45fa087fa4be609f6b564603"
+metafile = true
+
+[[files]]
+file = "mods/ars-hex-unity.pw.toml"
+hash = "7d0647e13542b1b34167f4b48544797a80351f0ff49a80ed55b456f68a0a8a71"
 metafile = true
 
 [[files]]
@@ -155,12 +185,22 @@ metafile = true
 
 [[files]]
 file = "mods/ars-nouveau.pw.toml"
-hash = "195e22716d6181d55297bfe296716c68ad44cc2a4c09ef2eb6f68048ff00618f"
+hash = "9e488ed9c3c342d69f985178c7a88c7f91468d2d9c67b10a2b24263f3fab05a7"
+metafile = true
+
+[[files]]
+file = "mods/ars-ocultas.pw.toml"
+hash = "e63cfbcd739a2d839cfbdb845a354038481c2939af265732f4af14b2c315f4f9"
 metafile = true
 
 [[files]]
 file = "mods/artifacts.pw.toml"
 hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
+metafile = true
+
+[[files]]
+file = "mods/azurelib.pw.toml"
+hash = "2ca26905c9cb7c1950c6bce130487d8300850e2ed84e166b01ea43a7e30ff871"
 metafile = true
 
 [[files]]
@@ -171,6 +211,16 @@ metafile = true
 [[files]]
 file = "mods/better-combat.pw.toml"
 hash = "438170e7e704a1b8ed67bf0521dc5d77cdeeaabf6f729dba9f8dfdad75330acf"
+metafile = true
+
+[[files]]
+file = "mods/cataclysm-nouveau.pw.toml"
+hash = "4775c9f2e57d3f2e8202201870c0f846173d7a351061c9a6c7779f94eb0bab32"
+metafile = true
+
+[[files]]
+file = "mods/cataclysm-spellbooks.pw.toml"
+hash = "f9a374ce592b015a17933e43418539b215fa7c6caa706dfe6ca5495675821648"
 metafile = true
 
 [[files]]
@@ -191,6 +241,16 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
+metafile = true
+
+[[files]]
+file = "mods/compat-api.pw.toml"
+hash = "e9087ec845c8f31dcb4ee6e73090df6c1b20416e49f34f5f735bae0f3086d543"
+metafile = true
+
+[[files]]
+file = "mods/compat-artifacts.pw.toml"
+hash = "fe3b6212f1cb10c089294745ae44efc244ff0139788b115334814a525be513ad"
 metafile = true
 
 [[files]]
@@ -215,7 +275,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
+hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
 
 [[files]]
@@ -324,12 +384,17 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "0a933e834f0f816c326d0abeafaf1aa60310e2a5bc89bc67826cd1ffffce19c9"
+hash = "196cf656ac9680b747d4059ac3d5124800088a6e2bcbc2c5118b22d41e7d21fd"
+metafile = true
+
+[[files]]
+file = "mods/goety-nouveau.pw.toml"
+hash = "98c4a90bfe7f934f6ef0b5ae2dec5881594d75f4c077545e1db01d63d6483eed"
 metafile = true
 
 [[files]]
 file = "mods/goety.pw.toml"
-hash = "e41fde783f2f9c53e3b4f887cd05f5063c758810a07e97f1710aa679874a9cc6"
+hash = "80513c5e153fb5f2983ac9281ee6d39a26838ed4e3218db08d99237a15faa85f"
 metafile = true
 
 [[files]]
@@ -364,12 +429,12 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "1b84f2dda2014252ffb0b792f4850fa3b3b396a49f39cac7b11c8cb88bf1a1e4"
+hash = "a4594b4148297d9f4a14f3c94150eb81ce380adae64e3c81305d6b6a1fab3534"
 metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "4623bbc102dd3b7648a96569a1ab49b868774d46355b305ac40c4c79ad1c74e2"
+hash = "052f7557de9ed75f093304c3798ff333f6b4af9fb6811740f9f3ca80394c6b24"
 metafile = true
 
 [[files]]
@@ -395,6 +460,11 @@ metafile = true
 [[files]]
 file = "mods/lazy-cat.pw.toml"
 hash = "d0284b2e6af63e22eb0f2d6a5f8e2ce7892355afc2077b65575938ee79b1a4e8"
+metafile = true
+
+[[files]]
+file = "mods/lendercataclysm.pw.toml"
+hash = "0f04f325e69159d49ef7ad0593d9fa2caaca3825bc519b3d54c253bfcb0ae435"
 metafile = true
 
 [[files]]
@@ -453,6 +523,11 @@ hash = "0430c3d1c8c4a227fc617f7f4fa84a17d96ae1bc157bc32c617c15e7a67d5d4c"
 metafile = true
 
 [[files]]
+file = "mods/monsters-spellbooks-iss.pw.toml"
+hash = "9ce74552e93e18469448b4b1a54879776ec85af597cffd60d6cb9e0aff8483e9"
+metafile = true
+
+[[files]]
 file = "mods/moonlight.pw.toml"
 hash = "b14b3d7f88512f23bccca8e2f133e52e84307679b6eba4e818ce13e8f87e503d"
 metafile = true
@@ -460,6 +535,11 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
+metafile = true
+
+[[files]]
+file = "mods/mowzies-cataclysm.pw.toml"
+hash = "ad098b3920c466db203a22d2016efdcf8db9dd86c9397934692bc434a4278151"
 metafile = true
 
 [[files]]
@@ -509,7 +589,7 @@ metafile = true
 
 [[files]]
 file = "mods/patchouli.pw.toml"
-hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
+hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
 metafile = true
 
 [[files]]
@@ -524,12 +604,12 @@ metafile = true
 
 [[files]]
 file = "mods/placebo.pw.toml"
-hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
+hash = "1762970777e293ba6d7a6a7b43dde2ac87604820e0fd90dd712beb744d068266"
 metafile = true
 
 [[files]]
 file = "mods/playeranimator.pw.toml"
-hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
+hash = "5b30dafc9e96471978376ee010cec0ddf592377ac94192c9370cb37973e1e95f"
 metafile = true
 
 [[files]]
@@ -605,6 +685,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "0b4a6500ae70f7bc3c1dd9de21e9c7fee26e3ebc9afeb9856e99b24d13c48abe"
+metafile = true
+
+[[files]]
+file = "mods/somake-spells-irons-spells-addon.pw.toml"
+hash = "71380603547e4339a5bcb8ffebc33ac05ca7b41d98b2201f2c8beb4dd2b0eb45"
 metafile = true
 
 [[files]]

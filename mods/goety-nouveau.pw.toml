@@ -1,0 +1,13 @@
+name = "Goety & Nouveau"
+filename = "goety-nouveau-0.1.17-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e4daecceba07cf0f0230d872111a59c95627fae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10212457
+project-id = 1739392
