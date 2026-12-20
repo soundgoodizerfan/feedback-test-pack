@@ -493,11 +493,6 @@ hash = "653c7ffa4a3d0dd6a6b3948af500442e8274f9863fffe33d44ea56d684484496"
 metafile = true
 
 [[files]]
-file = "mods/mca-hat-layer-fix.pw.toml"
-hash = "13fc3fa998fed0e03109103e785ee40563cf7bf836299a225260db191fdaf9d5"
-metafile = true
-
-[[files]]
 file = "mods/mcamobcompat-neoforge-0.4.3-1.21.1.jar"
 hash = "93434c46ceca733cf3c460021a2d57282c162b97f9b749d04fea25200a07c7dd"
 
