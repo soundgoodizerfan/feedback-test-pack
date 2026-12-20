@@ -498,9 +498,8 @@ hash = "13fc3fa998fed0e03109103e785ee40563cf7bf836299a225260db191fdaf9d5"
 metafile = true
 
 [[files]]
-file = "mods/mca-mob-compat.pw.toml"
-hash = "fe6bbf90e27282317eddaff984b0ec4ef2d351d26a642e1327657fee1c1ca733"
-metafile = true
+file = "mods/mcamobcompat-neoforge-0.4.3-1.21.1.jar"
+hash = "93434c46ceca733cf3c460021a2d57282c162b97f9b749d04fea25200a07c7dd"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
