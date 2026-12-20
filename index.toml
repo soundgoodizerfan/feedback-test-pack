@@ -398,11 +398,6 @@ hash = "d573695d37296209dc06495d359c4b283ffa6640bcfe8aa9c9b59eb420891788"
 metafile = true
 
 [[files]]
-file = "mods/heartstead.pw.toml"
-hash = "561a2f7a725ea0d100bfcb9ed01053bbf3cca27c7583fec610281c1fd0c3c55f"
-metafile = true
-
-[[files]]
 file = "mods/illager-invasion.pw.toml"
 hash = "bf9baef8bb1145e580ae8ee57b285e22838e943c56a96ffb424fd02bf99c468e"
 metafile = true
