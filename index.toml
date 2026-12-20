@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c473cd88eabe5e4c1faf21e65507d93124a87303719391d1209b7282c6f605e7"
+hash = "adadb304a7124a51170d98337aff62b954690764d834c3ec62a84f8414da5bb7"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
