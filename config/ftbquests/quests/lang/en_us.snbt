@@ -323,7 +323,7 @@
 	quest.182EF8362E87316D.title: "The Table Reads the Room"
 	quest.18300EE5A546A45B.quest_desc: ["a drum on a vertical shaft blends powders and molten metals, and washes ore. needs &d&o&nchemical treatise i&r. it is a very serious washing machine."]
 	quest.18300EE5A546A45B.title: "The Mixer"
-	quest.18718D11B426AAC1.quest_desc: ["set bricks under a crucible and it catches the pour: four mold slots, or an open pool that sets to a block. notice that it does not know whether the last pour has set. it is optimistic like that."]
+	quest.18718D11B426AAC1.quest_desc: ["set smeltery bricks under a crucible and it catches the pour: four mold slots, or an open pool that sets to a block. molds sit two by two on its floor, and a pool shows at its level, becoming the metal's block once full and set. the screen says molten, setting or set for each mold and the pool, with a thin bar as it drains of heat; a thermometer in your inventory adds the temperature. jade lists the same."]
 	quest.18718D11B426AAC1.title: "Casting Basin"
 	quest.1873DFD1D676D245.quest_desc: ["&c&ochemical treatise iii: explosives opens the demolition charge.&r a &6&lcreeper pen&r can make a powder stronger than gunpowder. &c&obare powder will not burn under water, but a casing keeps it dry.&r" "" "warning: these hurt you as readily as anything else. the charge has no favourites."]
 	quest.1873DFD1D676D245.title: "Demolition"
@@ -682,7 +682,7 @@
 	quest.3C48A3201C1CD65F.title: "Materials Treatise III"
 	quest.3C5E85837AB7B4DC.quest_desc: ["wear a pack heavier than it is rated for, and feel it. you will feel it." "" "over the rating you are slower and cannot sprint, and the strap wears until it lets go. watch the strap, because it will not warn you politely."]
 	quest.3C5E85837AB7B4DC.title: "Pack Mule"
-	quest.3C8813C6BB21800B.quest_desc: ["be at a market cross when the market opens." "" "the wandering trader sets up there, and villagers nearby want more. a crowd is good for business and bad for personal space."]
+	quest.3C8813C6BB21800B.quest_desc: ["be at a market cross when the market opens." "" "the wandering trader sets up there, with its whole stock laid out. a crowd is good for business and bad for personal space."]
 	quest.3C8813C6BB21800B.title: "Market Day"
 	quest.3CC3F20B7243EAE4.quest_desc: ["netherite can be made without scrap: a powder pressed to a green compact and sintered under nitrogen. the long way round, but nobody has to go digging."]
 	quest.3CC3F20B7243EAE4.title: "Synthesized"
@@ -775,7 +775,7 @@
 	quest.447C18F90C15CC80.title: "Salt and Water"
 	quest.454BE7FA2D11510B.quest_desc: ["the other schools gained working spells: heat held on a vessel, a quench, a hammer blow from across the room, loose items folded into your pack, rungs up a wall, and more. the spell book says what each one does."]
 	quest.454BE7FA2D11510B.title: "Spells for the Shop (Iron's Spells)"
-	quest.455A35C5345D5259.quest_desc: ["browse the wandering trader's stock on market day." "" "the pack is a mixed one, and each day shows only a few lines of it. steel and bronze, tool heads, &d&o&ntreatises&r and calibrated instruments turn up now and then, and so do blueprints and the odd rare find like ancient debris or an echo shard. cheap goods are common, dear ones are rare, and the selection changes by day and by trader."]
+	quest.455A35C5345D5259.quest_desc: ["browse the wandering trader's stock on market day." "" "the market's trader carries its whole table, where an ordinary wanderer carries only a few lines of it. steel and bronze, tool heads, &d&o&ntreatises&r and calibrated instruments turn up now and then, and so do blueprints and the odd rare find like ancient debris or an echo shard."]
 	quest.455A35C5345D5259.title: "Far-Travelled Goods"
 	quest.457654F462941105.quest_desc: ["a universal joint: one end of a drive shaft. use a metal rod on one joint, then on another no more than &b8 blocks&r away, and rotation carries between them even across different bodies. there is no physical link, so nothing holds the two bodies together. use a joint with an empty hand, or another rod, to take the rod back." "" "it works as a block and as a fine voxel, paired the same way as a spring."]
 	quest.457654F462941105.title: "Drive Joint"
@@ -817,7 +817,7 @@
 	quest.482E930D62D19277.title: "Materials Treatise II"
 	quest.483635807FBD0F9D.quest_desc: ["gas cells hold lift gas, a &6&lvent valve&r lets it out and a &6&lballast tank&r holds water as weight. a balloon, but with engineering." "" "&c&owarning: hydrogen and some other lift gases burn, and a burning envelope takes the ship with it.&r lift also thins to nothing near the top of the sky, so do not get ambitious."]
 	quest.483635807FBD0F9D.title: "Lighter than Air"
-	quest.4887BC2E781CC79F.quest_desc: ["set a controller into the wall of an open-topped box, 3 to &b9 blocks&r wide and deep and 2 to 9 high, built of blocks whose material stands heat, and the whole box becomes a vessel. items dropped in melt, with one charge slot for every floor cell (the screen scrolls), heat sources touching the floor and walls warm it, and a bigger box heats slowly and holds its heat. the weakest wall block sets the limit: past it that block wears, then breaks, and the melt runs out the hole." "" "a drain set into the wall offers the melt, and a faucet against its outer face pours into the block directly below: a casting basin, casting table or tank. the controller needs the engineering table, a hammer, rivets, bronze rods and a bronze plate; the drain wants &6&lsmeltery&r bricks and a bronze plate; the faucet wants one bronze rod." "" "a melt that has settled into layers gives a drain the layer standing at the drain's own height in the wall, or the top one if the melt sits lower."]
+	quest.4887BC2E781CC79F.quest_desc: ["set a controller into the wall of an open-topped box, 3 to &b9 blocks&r wide and deep and 2 to 9 high, built of blocks whose material stands heat, and the whole box becomes a vessel. items dropped in melt, with one charge slot for every floor cell (the screen scrolls), heat sources touching the floor and walls warm it, and a bigger box heats slowly and holds its heat. the weakest wall block sets the limit: past it that block wears, then breaks, and the melt runs out the hole." "" "a drain set into the wall offers the melt, and a faucet against its outer face pours into the block directly below: a casting basin, casting table or tank. the controller needs the engineering table, a hammer, rivets, bronze rods and a bronze plate; the drain wants &6&lsmeltery&r bricks and a bronze plate; the faucet wants one bronze rod." "" "a melt that has settled into layers gives a drain the layer standing at the drain's own height in the wall, or the top one if the melt sits lower." "" "every layer of the melt shows in the pit, and glass, or any wall block that does not block sight, works as a window onto it. a faucet pours a visible stream, with sparks, down to what waits below. the screen gives amounts in blocks, ingots and nuggets, and a carried item held over a charge slot says whether it will melt or is too cold (a thermometer adds figures). jade lists what the smeltery holds."]
 	quest.4887BC2E781CC79F.title: "Smeltery"
 	quest.48ABA1210FB734F6.quest_desc: ["the ground itself is hot here, and there is no water. go and see what a fire can do with it." "" "&c&owarning: the nether burns and cannot be quenched.&r bring your optimism, leave your water bucket."]
 	quest.48ABA1210FB734F6.title: "A Hotter Place"
@@ -847,7 +847,7 @@
 	quest.4C37DC421C72969E.title: "Spend It"
 	quest.4D0EA602FA913EBC.quest_desc: ["the &6&lelectric controller&r is a controller you program electrically and that talks to more of the world. it builds on a controller, a memory board and a circuit, so bring your whole résumé. whatever a program prints shows up in jade and on a computer's monitor."]
 	quest.4D0EA602FA913EBC.title: "Electric Brain"
-	quest.4D1678088F6B0EE8.quest_desc: ["buy from a villager, or sell it something. capitalism, but small and green." "" "standing with the village sets the prices."]
+	quest.4D1678088F6B0EE8.quest_desc: ["buy from a villager, or sell it something. capitalism, but small and green." "" "the goods tab lists the villager's own trades, some asking for two items, and a villager you have traded with keeps better prices for you."]
 	quest.4D1678088F6B0EE8.title: "Fair Trade"
 	quest.4D18E2ED429337DB.quest_desc: ["an exosuit is built on an exo frame, one per slot, with a &6&lbattery&r bay in the chestplate and modules fitted into the upgrade slots. the battery powers strength, the modules' work, night sight and thermal view." "" "without a battery or with it flat, the suit is dead weight, never a lock. a very expensive coat rack, but never a locked door."]
 	quest.4D18E2ED429337DB.title: "Battery for the Suit"
@@ -859,7 +859,7 @@
 	quest.4DB13A508EF6750A.title: "Off the Floor"
 	quest.4E189D5AA01C6BC0.quest_desc: ["a cat's whisker touching a crystal passes current one way. seat a crystal, then right-click to step among spots on its face, and notice that some are dead and some are sharp. finding a good spot takes patience." "" "   &c&otoo much current burns a spot out.&r"]
 	quest.4E189D5AA01C6BC0.title: "The Whisker"
-	quest.4E78B7B716683E64.quest_desc: ["three bricks over two cobblestones. right-click a clay blank with any part or form of a material and the shape is pressed in, the pattern kept: a pressed mold, which breaks every pour. a pattern on the table poured with metal makes a metal mold, which lasts while its metal melts hotter than what it holds. a part's measurements come along, so a cast makes the same part in the melt's metal. notice that molds are no longer sold by shape."]
+	quest.4E78B7B716683E64.quest_desc: ["three smeltery bricks over two cobblestones. right-click a clay blank with any part or form of a material and only the shape is pressed in and kept: a pressed mold, which breaks every pour. a pressed mold on the table poured with metal makes a metal mold, named and tinted for its metal, which lasts while its metal melts hotter than what it holds. a part's measurements come along, so a cast makes the same part in the melt's metal. notice that molds are no longer sold by shape." "" "the bench sits on cobblestone legs, and whatever rests in its recess shows there: a mold's melt glows at its fill level and dulls as it cools, and the cast piece appears once set. jade says molten, setting or set."]
 	quest.4E78B7B716683E64.title: "Casting Table"
 	quest.4EE541AC01486CE2.quest_desc: ["a &6&ldifferential&r lets two outputs turn at different speeds and can be set to open, limited slip or locked. it is very good at being diplomatic."]
 	quest.4EE541AC01486CE2.title: "Differential"

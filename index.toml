@@ -42,7 +42,7 @@ hash = "3d4d8e65ce026d62a2b1af7bac8ddb8dd4e0242a4f820d134ec7e4ef52685917"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heat.snbt"
-hash = "ffd777fd018bdaed69889569fbddfa652d58a16f840114a69b52b985d2e97e2a"
+hash = "22e275532d841871fd000606e5ddb6d4d97941b6b809ca77e205c6c82b60996c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/logistics.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "adadb304a7124a51170d98337aff62b954690764d834c3ec62a84f8414da5bb7"
+hash = "4c9851b5f291b28a15af5f7f52f494cc7177a43161b31105e74920b9673de705"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
