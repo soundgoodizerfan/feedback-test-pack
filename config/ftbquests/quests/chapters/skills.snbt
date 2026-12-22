@@ -21,7 +21,7 @@
 			}
 			]
 			x: 0.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -37,7 +37,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -51,7 +51,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["477CF2C589D7A041"]
@@ -66,7 +66,23 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 3.4d
+		}
+		{
+			dependencies: ["465BA0CDD5CBD153"]
+			icon: { id: "minecraft:book" }
+			id: "788765E6FD9E15ED"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4FDF1613A0AE6AFB"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 3.4d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04" "38A44D8D5FD41DC8"]
@@ -80,7 +96,7 @@
 			}
 			]
 			x: 1.5d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "16B971BDEB1EA601"]
@@ -95,7 +111,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "62BCFEF2B4988306"]
@@ -110,7 +126,7 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 2.3d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "32BFCABBAAABE490"]
@@ -125,7 +141,7 @@
 			}
 			]
 			x: 4.5d
-			y: 1.1d
+			y: 5.8d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "723B8B2957D61257"]
@@ -140,7 +156,7 @@
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 1.1d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "0311209E1B8B1F72"]
@@ -155,7 +171,7 @@
 			}
 			]
 			x: 4.5d
-			y: 0.0d
+			y: 6.9d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "23D832ECD1F94909"]
@@ -170,7 +186,7 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 0.0d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -187,7 +203,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 5.8d
 		}
 	]
 }

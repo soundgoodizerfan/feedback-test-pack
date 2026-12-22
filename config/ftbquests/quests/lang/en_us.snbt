@@ -271,7 +271,7 @@
 	quest.14BEAAFB50388969.title: "Wheels"
 	quest.14F4F19F812A9F3C.quest_desc: ["&6&lexperience treatise ii: taps&r. opens the ore, trade and smelter taps, catalyst tap and sculk relay. plumbing, but for enthusiasm." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with experience i held, find it in chests, or buy it from a villager at a high trade level."]
 	quest.14F4F19F812A9F3C.title: "Experience Treatise II"
-	quest.154DA8C866DE5954.quest_desc: ["defense. shadow step, pocket sand, slip through, wall kick (wall run included), running start, quiet feet, smoke step and vanish. the answer to a blow is not to be there."]
+	quest.154DA8C866DE5954.quest_desc: ["defense. shadow step, pocket sand, slip through, wall kick (wall run included), smoke step, follow-through, afterimage and vanish. attribute nodes: soft knees, running start and quiet feet. modifiers: low guard and fade. the answer to a blow is not to be there."]
 	quest.154DA8C866DE5954.quest_subtitle: "Learn a skill in the dodge tree."
 	quest.154DA8C866DE5954.title: "Dodge"
 	quest.155958BCB0377DF6.quest_desc: ["a &6&lflywheel&r stores momentum. it evens out jerky strokes and keeps a line turning through a gap, like a friend who keeps the conversation going." "" "it is drawn at a blueprint table, so &d&o&nmechanical treatise i&r comes first. &c&onotice that it strains above its rated speed and wears, though it never bursts, and it is a poor choice on a line you need to stop quickly.&r it does not like being told to stop."]
@@ -290,7 +290,7 @@
 	quest.165775E24D7C3853.title: "Sear"
 	quest.168AA6C711A09A5B.quest_desc: ["&c&ocarbon comes in a form that marks paper and does not burn in a fire you can build.&r it is the one thing here that does not mind the heat."]
 	quest.168AA6C711A09A5B.title: "Soft Carbon"
-	quest.16A390A41D787428.quest_desc: ["several skills ask for a feature in hand, not an item name. passing cut wants a melee weapon, shield wall a shield, walking fire a loaded gun or bow, and staff guard a staff. hitting with a gun and stabbing with a fitted bayonet need no skill at all, only the gear." "" "others reward a habit: return fire sends arrows back from a weapon or shield parry, and running start gets a faster start in rowelled spurs. the screen tells you what is missing. it does not lend it."]
+	quest.16A390A41D787428.quest_desc: ["several skills ask for a feature in hand, not an item name. passing cut wants a melee weapon, shield wall a shield, walking fire a loaded gun or bow, and staff guard a staff. hitting with a gun and stabbing with a fitted bayonet need no skill at all, only the gear." "" "others reward a habit: return fire sends arrows back from a weapon or shield parry, and a start at a run, from the dodge tree's running start node, is faster still in rowelled spurs. the screen tells you what is missing. it does not lend it."]
 	quest.16A390A41D787428.title: "Tricks Need Tools"
 	quest.16B971BDEB1EA601.quest_desc: ["use a technique from the tank tree. stand your ground, and ideally keep standing on it."]
 	quest.16B971BDEB1EA601.title: "Hold the Line"
@@ -451,7 +451,7 @@
 	quest.26D83E436C4FFF2B.title: "A Hard Part"
 	quest.26E443E74B2147A2.quest_desc: ["three bricks in an l shape, applied to a crucible or furnace. slower to heat and cool, steadier, and not hotter. reliable, a little dull, very useful."]
 	quest.26E443E74B2147A2.title: "Refractory Lining"
-	quest.270563B159311C6F.quest_desc: ["spend a mark on one large blow and land it. &c&oexploit is the last skill of the finisher tree: it needs a marked target and uses the mark up, with every other setup on it.&r you looked, now commit. no take-backs, no sheepish shrugging afterward."]
+	quest.270563B159311C6F.quest_desc: ["spend a mark on one large blow and land it. &c&oexploit is a skill of the finisher tree: it needs a marked target and uses up only the mark.&r you looked, now commit. no take-backs, no sheepish shrugging afterward."]
 	quest.270563B159311C6F.title: "Exploit"
 	quest.272288A25D096D7A.quest_desc: ["hydrochloric acid comes from hydrogen and chlorine. sulfuric acid needs sulfur dioxide, which you get by roasting &6&lpyrite&r. make one of each and note which catalyst bed the second wants. keep your fingers out of both. nitric acid comes from ammonia and oxygen in a warm thermal vessel."]
 	quest.272288A25D096D7A.title: "Acids"
@@ -545,7 +545,7 @@
 	quest.302FC6319252EE02.title: "Five Ways to a Volume"
 	quest.30754E4950D24786.quest_desc: ["a blade module is shaped at the part bench from an edge of plate or ingot, with a length that trades reach and damage against swing speed, and needs a dynamotor in its motor slot. fitted in an upgrade slot of exo gloves it grants the blade cast, held: blades swing out from the forearms while the key is down and go back in when it is let go. out, on an empty hand, they add damage, reach and a slash to every blow, and cut what a sword cuts. holding anything, they do nothing. each hit and block wears the glove, and the blades draw a little from the battery. a very short sword argument."]
 	quest.30754E4950D24786.title: "Blades in the Gloves"
-	quest.30791451F5CB4C40.quest_desc: ["offense. &c&osize up, opening, coin flip, searing strike, crack vial, shock and steam, second coin and exploit.&r a coin can be struck by bullets, arrows and thrown weapons, and an unstruck coin comes back."]
+	quest.30791451F5CB4C40.quest_desc: ["offense. &c&osize up, opening, exploit, crack vial, coin flip, steam burst, quiet kill and execute.&r attribute nodes: known quarry, long memory and true ring. modifiers: duelist and cull. a coin can be struck by bullets, arrows and thrown weapons, and an unstruck coin comes back."]
 	quest.30791451F5CB4C40.quest_subtitle: "Learn a skill in the finisher tree."
 	quest.30791451F5CB4C40.title: "Finisher"
 	quest.30A38593274786FF.quest_desc: ["spent rods are about ten times as radioactive as fresh. make a &6&lspent fuel pool&r, keep it topped up, and keep spent rods in lead." "" "warning: a dry pool is extremely radioactive and rods in it melt to slag. check the water like it is a houseplant." "" "spent rods are not only waste. a thermal vessel with hydrochloric acid dissolves one into plutonium. an extraction column does it at scale."]
@@ -558,7 +558,7 @@
 	quest.30E9A04098C3398A.title: "Belts, Not Shafts"
 	quest.30EF2F72EE3A2D0C.quest_desc: ["the machine-shop consumables, rolls, wire dies, welding dies, lathe bits, drill bits and abrasive wheels, come from &6&lmaterials treatise i&r. the lathe, drill press, rolling mill and wire drawer need both this and &d&o&nmechanical treatise i&r. yes, homework again."]
 	quest.30EF2F72EE3A2D0C.title: "Materials Treatise I"
-	quest.30F8709728CAE587.quest_desc: ["offense. flurry, rising tempo, kick, quick switch, walking fire, passing cut, no breathing room and frenzy. each hit builds the combo, and a combo wants feeding."]
+	quest.30F8709728CAE587.quest_desc: ["offense. flurry, rising tempo, kick, quick switch, walking fire, passing cut, no breathing room and frenzy. attribute nodes: long breath, loose wrists and second nature. modifiers: neighbors and drifter. each hit builds the combo, and a combo wants feeding. kick spends three steps of it to break any guard, and passing cut spends it all for more bodies."]
 	quest.30F8709728CAE587.quest_subtitle: "Learn a skill in the pressure tree."
 	quest.30F8709728CAE587.title: "Pressure"
 	quest.314FF69FD7040881.quest_desc: ["you were handed a book when you first joined the world. right click it to open the whole wiki in game: searchable pages, links between them, and live recipe cards. hold G over any item to open its page." "" "lose it and nothing is lost for good. leather, paper, string and an ink sac, laid out two wide and three tall, make another." "" "you keep it when you die."]
@@ -734,7 +734,7 @@
 	quest.44057A14D1D520E9.title: "Bleach It White"
 	quest.4436A699651A8DFC.quest_desc: ["&6&lchemical treatise ii: heat and compression&r. opens heat exchangers and gas compressors, plus the cryocooler, refrigeration unit and vacuum dryer. hot and cold, both handled with great seriousness." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with chemical i held, find it in chests, or buy it from a villager at a high trade level. clerics sell chemical i and ii."]
 	quest.4436A699651A8DFC.title: "Chemical Treatise II"
-	quest.447A8CA0FE7BB99B.quest_desc: ["defense. grab, brace, cauterize, human shield, grit teeth, break free, shield wall and unmoved. take hold, take the hit, and stay put."]
+	quest.447A8CA0FE7BB99B.quest_desc: ["defense. grab, brace, cauterize, human shield, grit teeth, break free, shield wall and unmoved. take hold, take the hit, and stay put. attribute nodes: set feet, thick skin and pack mule. modifiers: ironfoot and mailed."]
 	quest.447A8CA0FE7BB99B.quest_subtitle: "Learn a skill in the tank tree."
 	quest.447A8CA0FE7BB99B.title: "Tank"
 	quest.447C18F90C15CC80.quest_desc: ["plain rock and water hide a lot more than they let on. start with salt: get some, and notice how many later processes begin with a pinch of it dissolved in water. chemistry's opening move is, essentially, soup."]
@@ -751,7 +751,7 @@
 	quest.45F21D3701CEC41D.title: "A Metal That Flows"
 	quest.462D7BA7AF8B30F2.quest_desc: ["a spellbook is a cover, pages and an optional clasp, laid in a crafting grid and worn in the spellbook slot, where it hangs on your hip. the cover's material lends power to any school whose side it holds more than 25 of, and sets how much mana the book stores, and a clasp that lets mana flow brings it back faster." "" "spell slots are a setting on the pages. the page material decides the most they hold, from 4 up to 12 and more the harder it leans across the element pairs, and each slot you bind below that gives a little general spell power instead. a thin book, it turns out, can be a loud one." "" "covers come as bound boards, limp wrap or box case, and pages are written as a codex, grimoire, primer, concordance, breviary or bestiary. most of them give one thing and take another. the blueprint table lists the figures, so the bargain is at least in writing."]
 	quest.462D7BA7AF8B30F2.title: "Modular Spellbook (Iron's Spells)"
-	quest.465BA0CDD5CBD153.quest_desc: ["defense holds tank, dodge and parry. offense holds heavy, pressure and finisher. class falls out of the pair you lean on. each tree has eight skills, costing 20, 35, 50, 70, 80, 90, 100 and 120 points, and later skills need the earlier ones." "" "each half has a hard cap: one tree all the way, and a second only as far as its first three skills. the third is closed. the screen says so before you spend, and a respec is the way out of a mistake."]
+	quest.465BA0CDD5CBD153.quest_desc: ["defense holds tank, dodge and parry. offense holds heavy, pressure and finisher. class falls out of the pair you lean on. each tree has eight skills, costing 20, 35, 50, 70, 80, 90, 100 and 120 points, and later skills need the earlier ones. the three attribute nodes cost 20 each and are never required." "" "each half has a hard cap: one tree all the way, and a second only as far as its first three skills (attribute nodes do not count toward them). the third is closed. the screen says so before you spend, and a respec is the way out of a mistake."]
 	quest.465BA0CDD5CBD153.quest_subtitle: "Pick a main tree in each half."
 	quest.465BA0CDD5CBD153.title: "Two Halves"
 	quest.46629640A4953433.quest_desc: ["stack a furnace hearth, a bosh and one or more shaft courses, and fit tuyeres to take blast from bellows. coke and air make cast iron; hydrogen in place of coke makes pure iron." "" "notice how much hotter and steadier a tall stack runs than a pot on a fire."]
@@ -785,7 +785,7 @@
 	quest.47D3EEA90489F160.title: "Coke Oven"
 	quest.47E4F873CDB71B65.quest_desc: ["the Enchanting Apparatus works only on books now. the enchanted book it makes turns into a rite, and Ars Nouveau's own enchantments are read as attunements. its armour upgrades and spell gear stay Ars Nouveau's."]
 	quest.47E4F873CDB71B65.title: "The Apparatus Writes Rites (Ars Nouveau)"
-	quest.481394EC3C7492DF.quest_desc: ["offense. &c&ouppercut, slam, planted, throw, bowling, point blank, ground shock and quake leap.&r put your weight in it."]
+	quest.481394EC3C7492DF.quest_desc: ["offense. &c&ouppercut, slam, planted, throw, bowling, point blank, ground shock and quake leap.&r a crouched uppercut lifts you up with the body, and a slam in the air dives and rides it back into the ground. attribute nodes: &6&lheavy&r hands, deep roots and long arm. modifiers: wind-up and high ground. put your weight in it."]
 	quest.481394EC3C7492DF.quest_subtitle: "Learn a skill in the heavy tree."
 	quest.481394EC3C7492DF.title: "Heavy"
 	quest.482E930D62D19277.quest_desc: ["&6&lmaterials treatise ii: metallurgy and heat treatment&r. opens the improved, improved blast, annealing and puddling furnaces. you will have strong feelings about furnaces by the end." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with materials i held, find it in chests, or buy it from a villager at a high trade level."]
@@ -826,7 +826,7 @@
 	quest.4D1678088F6B0EE8.title: "Fair Trade"
 	quest.4D18E2ED429337DB.quest_desc: ["an exosuit is built on an exo frame, one per slot, with a &6&lbattery&r bay in the chestplate and modules fitted into the upgrade slots. the battery powers strength, the modules' work, night sight and thermal view." "" "without a battery or with it flat, the suit is dead weight, never a lock. a very expensive coat rack, but never a locked door."]
 	quest.4D18E2ED429337DB.title: "Battery for the Suit"
-	quest.4D627E5BD1D5C3DE.quest_desc: ["moves and the world leave fight states on bodies: staggered, pinned, airborne, marked, unaware, braced, hot and disordered. one skill leaves a state and another needs it, and some use it up. a pin from a grab lets you throw, and a stagger lets you punish. cobweb, powder snow, a berry bush and honey can pin or hold a body, a two-block fall makes a body airborne, fire makes it hot, and a block at your back braces you." "" "small pips over a head, within sixteen blocks, show what a body is carrying. your own sit under the stamina bar. using up a state your own move left in the last five seconds gives back half the stamina. on the skill screen each move shows lettered chips for the state it needs and leaves, and hovering one draws lines to the moves it feeds and those that feed it. the fight is a conversation, and you are expected to answer."]
+	quest.4D627E5BD1D5C3DE.quest_desc: ["moves and the world leave fight states on bodies: staggered, pinned, airborne, marked, unaware, braced, hot and disordered. one skill leaves a state and another needs it, and some use it up. a pin from a grab, a stagger or a fall lets you throw, and a stagger lets you punish. cobweb, powder snow, a berry bush and honey can pin or hold a body, a two-block fall makes a body airborne, fire makes it hot, and a block at your back braces you." "" "small pips over a head, within sixteen blocks, show what a body is carrying. your own sit under the stamina bar. using up a state your own move left in the last five seconds gives back half the stamina. on the skill screen each move shows lettered chips for the state it needs and leaves, and hovering one draws lines to the moves it feeds and those that feed it. the fight is a conversation, and you are expected to answer."]
 	quest.4D627E5BD1D5C3DE.quest_subtitle: "Watch the pips over a body you have hit."
 	quest.4D627E5BD1D5C3DE.title: "Leave Them Something"
 	quest.4D67C70FD4A2C46F.quest_desc: ["get a &6&lgalvanic cell&r item in hand. notice that the anode wears away as it works, and that its shape trades current against lifetime. everything is a trade, even the chemistry."]
@@ -907,7 +907,7 @@
 	quest.563AB428B0FFAA56.title: "Belt Line"
 	quest.56650DFDC3221BB5.quest_desc: ["&6&lelectrical treatise i: cells and static charge&r. opens batteries, galvanic cells, leyden jars, generators and several instruments. you start out gently, with a small spark and a smaller ego." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp, find it in chests, or buy it from a villager at a high trade level."]
 	quest.56650DFDC3221BB5.title: "Electrical Treatise I"
-	quest.574361723EB83707.quest_desc: ["defense. challenge, riposte, return fire, throwback, wind back, slip, answer and reckoning. timing beats armor, and the blow goes back where it came from."]
+	quest.574361723EB83707.quest_desc: ["defense. challenge, riposte, return fire, throwback, slip, answer, discharge and reckoning. attribute nodes: early hand, light touch and wind back. modifiers: reflex and banked. timing beats armor, and the blow goes back where it came from."]
 	quest.574361723EB83707.quest_subtitle: "Learn a skill in the parry tree."
 	quest.574361723EB83707.title: "Parry"
 	quest.575A3F9848B9C704.quest_desc: ["rivers stay put. make a shaft turn on fire, anywhere, which sounds worse than it is." "" "place a steam engine touching the boiler. one engine is not very strong: it will not run a hammer alone, so do not ask it to."]
@@ -1062,7 +1062,7 @@
 	quest.681928F56971ADBB.title: "Soul Edge (Malum)"
 	quest.68A818E5F6A42A60.quest_desc: ["other foci do shop work: soul-fire heat on a vessel, a quench, fangs that hammer a workpiece, a poor sort of dynamo, fluid siphoned from tank to tank, loose items relayed to a chest." "" "the avaricious eye focus marks, through walls, blocks of the same material as what your other hand holds. greed, with a lens."]
 	quest.68A818E5F6A42A60.title: "Working Foci (Goety)"
-	quest.68B112D66AEC9F04.quest_desc: ["press k to open &6&lthe skill screen&r. combat skills come in two halves: defense (tank, dodge, parry) and offense (heavy, pressure, finisher). every tree holds eight skills, and points and learned skills survive death. death takes plenty, but not this." "" "nothing here gates making anything. a skill nudges a figure or opens a technique the body could always attempt badly, and frequently did."]
+	quest.68B112D66AEC9F04.quest_desc: ["press k to open &6&lthe skill screen&r. combat skills come in two halves: defense (tank, dodge, parry) and offense (heavy, pressure, finisher). every tree holds eight skills, two modifiers and three small attribute nodes, and points and learned skills survive death. death takes plenty, but not this." "" "nothing here gates making anything. a skill nudges a figure or opens a technique the body could always attempt badly, and frequently did."]
 	quest.68B112D66AEC9F04.quest_subtitle: "Press K and look around."
 	quest.68B112D66AEC9F04.title: "The Skill Screen"
 	quest.68B9F3D4A1316E97.quest_desc: ["earn a village's highest regard." "" "standing is how the village's people gossip about you. it shows when you open a ledger board. yes, they talk."]
@@ -1101,7 +1101,7 @@
 	quest.6B9D7BEDF4F83E9D.title: "A Bolt in the Dark"
 	quest.6BB9FDABE2C0C8EB.quest_desc: ["&d&o&nelectrical treatise i&r covers batteries, cells and static machines. a &d&o&ntreatise&r is kept, never consumed, so you can stop hoarding it nervously."]
 	quest.6BB9FDABE2C0C8EB.title: "Treatise: Cells and Static Charge"
-	quest.6BD15CDF09A544E1.quest_desc: ["kick is a technique in the pressure tree, and some gear grants it. it costs 10 stamina and the foot itself does little. a body it sends into a wall or another creature takes the damage there, by its speed and mass. kick a wall, or something much heavier than you, and you are the one who moves." "" "your boot matters: a heavy one hits harder and a hard one bites. &c&oanything harder than the boot hurts your foot, and hard targets wear the boot.&r wool, dirt and other soft blocks do not mind. iron golems are not soft."]
+	quest.6BD15CDF09A544E1.quest_desc: ["kick is a technique in the pressure tree, and some gear grants it. it costs 10 stamina and the foot itself does little. a body it sends into a wall or another creature takes the damage there, by its speed and mass. with three combo steps to spend, a kick takes them and breaks any guard. kick a wall, or something much heavier than you, and you are the one who moves." "" "your boot matters: a heavy one hits harder and a hard one bites. &c&oanything harder than the boot hurts your foot, and hard targets wear the boot.&r wool, dirt and other soft blocks do not mind. iron golems are not soft."]
 	quest.6BD15CDF09A544E1.quest_subtitle: "Slot the kick and see what it hits."
 	quest.6BD15CDF09A544E1.title: "Put the Boot In"
 	quest.6BEA8E2C245BD75A.quest_desc: ["&6&lrobotics treatise i: suit modules&r. opens suit modules and the armor fittings of the exosuit. dressing up, but with engineering." "" "ways to get it: write it from a specimen, research it at the research table for 40 xp with mechanical i and electrical ii held, find it in chests, or buy it from a villager at a high trade level."]
@@ -1164,7 +1164,7 @@
 	quest.71F23EC0CC6438C8.title: "Wrought Iron"
 	quest.7214DAC1E7B2AD0B.quest_desc: ["a spring or steam &6&llauncher&r throws shells and rockets. the fuse pressed into a shell decides when it goes off: a delay, an impact, an inertia or a proximity fuse, shaped at a part bench. needs &d&o&nweapons treatise ii&r: firearms." "" "&c&oexplosives hurt whoever stands next to them.&r that includes you, and you were standing next to you."]
 	quest.7214DAC1E7B2AD0B.title: "Launcher"
-	quest.723B8B2957D61257.quest_desc: ["use a technique from the heavy tree. put your weight in it; subtlety was never on the menu."]
+	quest.723B8B2957D61257.quest_desc: ["use a technique from the heavy tree. a crouched uppercut lifts you up with the body, and a slam in the air then dives it into the ground. put your weight in it; subtlety was never on the menu."]
 	quest.723B8B2957D61257.title: "Heavy Hand"
 	quest.729290842F82D66C.quest_desc: ["heavy water is the bottleneck. it comes from enriched water in the electrolyser, around one part in twenty. plan your stock before your teleportant, unless you enjoy waiting."]
 	quest.729290842F82D66C.title: "The Scarce Input"
@@ -1227,6 +1227,8 @@
 	quest.78418E720DEDA4BB.title: "Smithing Table"
 	quest.7879AC3D4378E015.quest_desc: ["the &6&lsurvey meter&r reads whether you stand over an oil basin, which beats digging holes at random. a brick bucket or a &6&lcopper bucket&r will scoop weathered crude from a tar seep: a small taste, never the basin drawn down."]
 	quest.7879AC3D4378E015.title: "Read the Ground"
+	quest.788765E6FD9E15ED.quest_desc: ["each tree also holds two &6&lmodifiers&r, costing 60 points, and only in a main tree. a modifier sits in one of three sockets (form, footing or flow), cannot be swapped in the middle of a fight, and is a trade: every one carries a downside, and the screen states both."]
+	quest.788765E6FD9E15ED.title: "Modifiers"
 	quest.788E1A7BF5A5DCE5.quest_desc: ["a &6&lscram trip&r, with a bimetallic strip, drops all rods when the core gets too hot. build it into the shell. think of it as the emergency brake you hope to never admire. reflectors bounce neutrons back in, and the coolant port can go anywhere in the shell."]
 	quest.788E1A7BF5A5DCE5.title: "Scram Trip"
 	quest.78DDBFB84F6C8568.quest_desc: ["each essentia crystal is a brewing stand ingredient too. on the alchemy map it walks toward the node of its own effect."]

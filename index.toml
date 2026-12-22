@@ -70,7 +70,7 @@ hash = "dd2712c27bf5d6128c23e7cbcd8957ffeb51f4356389d6f5bebf486e57809edb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skills.snbt"
-hash = "ce4373fc4f0614149e9764485523ddeda2ba03b93eb8f7f794f2632c06fdcc95"
+hash = "921b48f1da34184daba8efa4201143f123f31e0a7fc3ca8217328cd635b41b16"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/spell_mods.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a096720232d8ade72f4da30f26dcf4730d417c1f0a2df07df3d94980497ffe1e"
+hash = "2bb9ca5b83b6b514cc8155401fa039ebb9a605d46f9da755a78a7f20dfb3a9c4"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
