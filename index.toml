@@ -102,11 +102,15 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a3c3c92073c80b9b40ae6760680ff0686a8bdf0b1ff358003641b4414465939d"
+hash = "7f5e32718e7108241831f1ccb0c6ff86aae08c76029e2cdb6566e75f622e3ac0"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
 hash = "19ad6de21c90d4eb2e68ab43ccaa4a8a3b24e225f523155acd61466fe70cf685"
+
+[[files]]
+file = "config/mca.json"
+hash = "2f614f51448d1b6b75b1c1b05167e4dd0f00d339120280664ed6840aa9aba414"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
