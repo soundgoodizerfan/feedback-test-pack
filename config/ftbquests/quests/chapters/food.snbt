@@ -60,7 +60,7 @@
 			y: 4.6d
 		}
 		{
-			dependencies: ["3D753DCD6565FF5B"]
+			dependencies: ["3D753DCD6565FF5B" "20E47FF76E6E8A28" "2A33FE8D79515479"]
 			icon: { id: "feedback:ceramic_bowl" }
 			id: "618D82E9909540F5"
 			shape: "circle"

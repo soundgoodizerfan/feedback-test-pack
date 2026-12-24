@@ -34,7 +34,7 @@ hash = "7f179618669b0003a6c34cef02f04e7c589265610d5b13c57b21d2abf5fac40f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food.snbt"
-hash = "49fc4b9c8c16babd67e25eb2c93cee94d5a79e318702991cb8dce2f8725c95f0"
+hash = "ba8776404e1fc6d491cacf54c4931db22c28a8cb7882d3749bb89e61a9acc42c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
@@ -54,7 +54,7 @@ hash = "dfdf950c4ff374421b9f968a5fbd96775645ce2d00300f8e8c010749fcafd3a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "9f6a756ee97e06ed20a4e0c350ccb6a5abfabb915d6afacf4c11ce5e6ce0713f"
+hash = "d3716344b47a1af407114065d3afb8084fc09d0feb67dbd3c0b9c8981b273f0d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7f5e32718e7108241831f1ccb0c6ff86aae08c76029e2cdb6566e75f622e3ac0"
+hash = "7e4cd77b95b7941bfd734f8ffa74fab9a1394f9b51b5fd62adf94c363f8efd08"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
