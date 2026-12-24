@@ -584,5 +584,22 @@
 			x: 7.5d
 			y: 2.3d
 		}
+		{
+			dependencies: ["0A24D5E0742A3FC6"]
+			icon: { id: "feedback:order_reader" }
+			id: "313F06596D13A05C"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4D2F0EAAA13413DC"
+				item: { count: 1, id: "feedback:order_reader" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 2.3d
+		}
 	]
 }

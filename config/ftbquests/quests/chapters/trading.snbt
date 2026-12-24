@@ -23,7 +23,7 @@
 			}
 			]
 			x: 0.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["11B76452AAC87C22"]
@@ -39,7 +39,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["11B76452AAC87C22"]
@@ -55,7 +55,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["11B76452AAC87C22"]
@@ -71,7 +71,7 @@
 			}
 			]
 			x: 1.5d
-			y: 1.1d
+			y: 5.8d
 		}
 		{
 			dependencies: ["11B76452AAC87C22"]
@@ -84,7 +84,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 1.1d
 		}
 		{
 			dependencies: ["4D1678088F6B0EE8"]
@@ -99,7 +99,7 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["6D73FE070DADDF0B"]
@@ -115,7 +115,7 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["6D73FE070DADDF0B"]
@@ -132,7 +132,7 @@
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["4D1678088F6B0EE8"]
@@ -147,7 +147,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["3DB4F595FC177F18"]
@@ -163,7 +163,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["3C8813C6BB21800B"]
@@ -177,7 +177,7 @@
 			}
 			]
 			x: 6.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["3C8813C6BB21800B"]
@@ -192,7 +192,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["08CD5BC477FFA52A" "6CAB0D61B3E339EC" "5D981E09BACA3BA9"]
@@ -208,7 +208,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["11B76452AAC87C22"]
@@ -223,7 +223,7 @@
 			}
 			]
 			x: 1.5d
-			y: 0.0d
+			y: 6.9d
 		}
 		{
 			dependencies: ["11B76452AAC87C22" "5E42A189D61F4A55"]
@@ -238,7 +238,52 @@
 			}
 			]
 			x: 1.5d
-			y: 5.8d
+			y: 2.3d
+		}
+		{
+			dependencies: ["79BDA124A0641476"]
+			id: "1AF198AFC4029165"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "634455E8F0250A54"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["11B76452AAC87C22"]
+			id: "260B99627957286E"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "324366527A848A1C"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11B76452AAC87C22"]
+			id: "2991CB7A9DF8394D"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4593C6336322C334"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 8.0d
 		}
 	]
 }

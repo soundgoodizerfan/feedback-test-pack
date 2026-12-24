@@ -344,6 +344,8 @@
 	quest.1A9B8632DD0A6A6D.title: "Fish Wheel"
 	quest.1ABF4109DDFFDDA5.quest_desc: ["a firearm's sight can be a rangefinder, which prints the distance to the point under your crosshair, or a laser, which paints a red beam to it. a thermal scope fitting sees heat through the sight. all of them run on a battery loaded into the gun: right-click the gun with the battery on your cursor." "" "charge the battery at the charger. it drains slowly while the gun is held, and a flat one shows nothing, thermal view included. nothing requires any sight."]
 	quest.1ABF4109DDFFDDA5.title: "Eyes on the Target"
+	quest.1AF198AFC4029165.quest_desc: ["with Townstead installed, villagers cook in Feedback vessels, campfires, skillets and stockpots. a spatula and a spoon left in village storage make them better, and they make a village stew. they smelt solids such as brick, glass and charcoal, never metal."]
+	quest.1AF198AFC4029165.title: "Village Kitchens"
 	quest.1AFCFE938B80FB31.quest_desc: ["a &6&lsteam turbine&r spins very fast and drinks steam in quantity. a single small boiler will not keep up. it has the appetite of a teenager."]
 	quest.1AFCFE938B80FB31.title: "Steam Turbine"
 	quest.1B2AD0EEB6538640.quest_desc: ["take the battery out and seat it in a &6&lcharger&r, or stand in a charging gantry with the suit on. a tiny nap for a big suit."]
@@ -441,6 +443,8 @@
 	quest.25CAA63CC6D2ECD3.title: "Fuse for Rotation"
 	quest.25D588153EA2A3C3.quest_desc: ["link several docks to a catalogue desk with the data connector and it lists and orders the stock of all of them at once. each order takes a line of its own in the dock's queue."]
 	quest.25D588153EA2A3C3.title: "Catalog Desk"
+	quest.260B99627957286E.quest_desc: ["with Townstead installed, toolsmiths, armorers and weaponsmiths craft Engineering Table orders from village storage, given the tools, fasteners and &d&o&ntreatise&r. masons cut stone at the stonecutter with a saw. a brewing stand remembers your last good brew, and a cleric repeats it from storage."]
+	quest.260B99627957286E.title: "Hired Hands"
 	quest.261444A6A443C8B0.quest_desc: ["water is what spoils food. take enough of it away and the food outlasts the season." "" "hang food on a &6&ldrying rack&r under a roof. rain stops the drying, and raw food dried is still raw inside. jerky does not fix everything. dry it too long or too hot and it goes hard and useless."]
 	quest.261444A6A443C8B0.title: "Keeps"
 	quest.265735852860E161.quest_desc: ["a &6&lslider joint&r gives a mount some give so a vehicle does not rattle itself apart. &c&oshock absorption, but for builds with feelings.&r"]
@@ -483,6 +487,8 @@
 	quest.2949F54C63C68B4B.title: "Weapons Treatise III"
 	quest.2984609CA157C059.quest_desc: ["&c&oa leyden jar holds charge and releases it as a burst.&r charge leaks away on its own, so use it soon, before it loses interest. a jar of radioactive glass leaks faster, since the glass ionises the gas inside." "" "   &c&owarning: a jar rated mv or above shocks you while charged, and a jar fed a band above its rating cracks and shocks everything nearby.&r"]
 	quest.2984609CA157C059.title: "Store the Charge"
+	quest.2991CB7A9DF8394D.quest_desc: ["with Townstead installed, &6&lclimatologists&r stoke bare fireboxes in cold rooms and put ice in ice boxes in hot ones. Feedback blocks also count toward Townstead and MCA kitchens, bakeries and other buildings."]
+	quest.2991CB7A9DF8394D.title: "Climatologists"
 	quest.29B83149265D73B3.quest_desc: ["both saps count as polymers. they make pipe, grips and cable insulation rated for high voltage, but no ingots, plates or rods. neither is fond of heat."]
 	quest.29B83149265D73B3.title: "Runic and Cursed Sap (Malum)"
 	quest.29F505259DD46349.quest_desc: ["some food wants hours and more than one ingredient. patience, as a recipe." "" "a &6&lstockpot&r cooks a batch as one mixture, including modded fruit, vegetables, meat and grain. while there is water it stays at boiling; boil it dry and it climbs fast. so top it up, or watch it become a problem."]
@@ -561,6 +567,8 @@
 	quest.30F8709728CAE587.quest_desc: ["offense. flurry, rising tempo, kick, quick switch, walking fire, chase, medley, passing cut, no breathing room and frenzy. chase dashes you to the last body you hit, medley plays back the kinds of hit in your combo, and with quick switch a thrown weapon puts the next one on your hotbar in hand and comes back when the struck body is hit again. attribute nodes: long breath, loose wrists and second nature. modifiers: neighbors and drifter. each hit builds the combo, and a combo wants feeding. kick spends three steps of it to break any guard, and passing cut spends only the steps it uses, one more body each."]
 	quest.30F8709728CAE587.quest_subtitle: "Learn a skill in the pressure tree."
 	quest.30F8709728CAE587.title: "Pressure"
+	quest.313F06596D13A05C.quest_desc: ["with Townstead installed, this block reads the order sheet it is set against. linked to a controller or computer, a script gets the line count and each line's target, stored amount, paused state and item. the village's paperwork, as data."]
+	quest.313F06596D13A05C.title: "Order Reader"
 	quest.314FF69FD7040881.quest_desc: ["you were handed a book when you first joined the world. right click it to open the whole wiki in game: searchable pages, links between them, and live recipe cards. hold G over any item to open its page." "" "lose it and nothing is lost for good. leather, paper, string and an ink sac, laid out two wide and three tall, make another." "" "you keep it when you die."]
 	quest.314FF69FD7040881.title: "Unified Theory"
 	quest.31DA700788582C28.quest_desc: ["raw is no good and black is worse. take it off at the moment between." "" "raw food can carry something live. cooked through is safe, kept on it dries out, and hotter still it chars. the window is narrow and it is on a timer." "" "taking it off is not the end of it. hot food keeps cooking in your pack or on the floor, and hot enough food will happily char there too."]
