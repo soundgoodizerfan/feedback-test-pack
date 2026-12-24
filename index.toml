@@ -113,16 +113,6 @@ file = "config/mca.json"
 hash = "2f614f51448d1b6b75b1c1b05167e4dd0f00d339120280664ed6840aa9aba414"
 
 [[files]]
-file = "mods/accessories-compat-layer.pw.toml"
-hash = "e72892c2f468f3f766e8f22f16ea8184dea99b9e2bf66dcf8e255e7364513b11"
-metafile = true
-
-[[files]]
-file = "mods/accessories.pw.toml"
-hash = "ee096237cb56c7923b21340657cf9e041230875c837ff5ce02bf8e747dcccd7c"
-metafile = true
-
-[[files]]
 file = "mods/aces-spell-utils.pw.toml"
 hash = "e576823631e7a0fe6b8891ce4a5f0aa8a6f365ec56f0227bd5cca457f38d4a21"
 metafile = true
