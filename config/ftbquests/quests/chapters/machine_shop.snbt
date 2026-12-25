@@ -69,6 +69,23 @@
 			y: 2.3d
 		}
 		{
+			dependencies: ["0ECF1FE023D6A2AC"]
+			icon: { id: "feedback:hammer_cam" }
+			id: "3646DE7F16895B82"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "771B5B0D4DCA90F7"
+				item: { count: 1, id: "feedback:hammer_cam" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 3.4d
+		}
+		{
 			dependencies: ["190E29F3D38A0E3E"]
 			icon: { id: "feedback:mechanical_press" }
 			id: "0683AE3C893A655E"

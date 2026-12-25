@@ -50,6 +50,23 @@
 		}
 		{
 			dependencies: ["10A4E51862D9F0AD"]
+			icon: { id: "feedback:liquid_thermometer" }
+			id: "725C3E3C2D35F319"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "7F096B76EAC5BDBA"
+				item: { count: 1, id: "feedback:liquid_thermometer" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["10A4E51862D9F0AD"]
 			icon: { id: "feedback:thermometer" }
 			id: "766A33C4AD7E91F1"
 			optional: true
@@ -62,7 +79,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 6.9d
 		}
 		{
 			dependencies: ["188F986CFD3165A7"]
@@ -128,6 +145,23 @@
 		}
 		{
 			dependencies: ["47D3EEA90489F160"]
+			icon: { id: "feedback:hard_charcoal" }
+			id: "72F1660321634973"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "42E9B8F54932C5F9"
+				item: { count: 1, id: "feedback:hard_charcoal" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["47D3EEA90489F160"]
 			icon: { id: "feedback:coke_oven_hatch" }
 			id: "4333C6A50B276586"
 			optional: true
@@ -146,7 +180,7 @@
 			}
 			]
 			x: 6.0d
-			y: 9.2d
+			y: 10.3d
 		}
 		{
 			dependencies: ["188F986CFD3165A7"]
@@ -678,6 +712,40 @@
 		}
 		{
 			dependencies: ["43DA2EA1811B681A"]
+			icon: { id: "feedback:crucible_lid" }
+			id: "1C5169251FFB1440"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4A3AB08AAE7F53EF"
+				item: { count: 1, id: "feedback:crucible_lid" }
+				type: "item"
+			}
+			]
+			x: 15.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["1C5169251FFB1440"]
+			icon: { id: "feedback:bone_char" }
+			id: "6C5D4A33046D4BB1"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "59BE6233CD6534F3"
+				item: { count: 1, id: "feedback:bone_char" }
+				type: "item"
+			}
+			]
+			x: 16.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["43DA2EA1811B681A"]
 			icon: { id: "feedback:graphite" }
 			id: "168AA6C711A09A5B"
 			size: 1.25d
@@ -691,7 +759,7 @@
 			}
 			]
 			x: 15.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["43DA2EA1811B681A"]
@@ -740,7 +808,7 @@
 			}
 			]
 			x: 15.0d
-			y: 5.8d
+			y: 1.1d
 		}
 		{
 			dependencies: ["053683ADC78C7420"]
@@ -774,7 +842,7 @@
 			}
 			]
 			x: 15.0d
-			y: 1.1d
+			y: 6.9d
 		}
 		{
 			dependencies: ["053683ADC78C7420" "03C84BB7A2AA55B0"]
@@ -810,6 +878,23 @@
 			]
 			x: 15.0d
 			y: 2.3d
+		}
+		{
+			dependencies: ["75C360542D507892"]
+			icon: { id: "feedback:solar_mirror" }
+			id: "663AA5380125CCDD"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "6FD44C3C3B8C3A5C"
+				item: { count: 1, id: "feedback:solar_mirror" }
+				type: "item"
+			}
+			]
+			x: 16.5d
+			y: 1.1d
 		}
 		{
 			dependencies: ["75C360542D507892"]

@@ -420,6 +420,23 @@
 			y: 3.4d
 		}
 		{
+			dependencies: ["5C0679CA97A25064"]
+			icon: { id: "feedback:pyro_plate" }
+			id: "4A7A95415BABC2F4"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "6990E481A3157C49"
+				item: { count: 1, id: "feedback:pyro_plate" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 3.4d
+		}
+		{
 			dependencies: ["4D0EA602FA913EBC"]
 			icon: { id: "feedback:membrane_sensor" }
 			id: "0A335D31CFDA6F10"

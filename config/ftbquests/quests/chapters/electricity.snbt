@@ -203,7 +203,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 5.8d
 		}
 		{
 			dependencies: ["676B1FCA974B29A3"]
@@ -233,7 +233,7 @@
 			}
 			]
 			x: 7.5d
-			y: 5.8d
+			y: 1.1d
 		}
 		{
 			dependencies: ["2D3F71D5384F4425" "13B4384940F95F8F"]
@@ -250,7 +250,7 @@
 			}
 			]
 			x: 7.5d
-			y: 1.1d
+			y: 6.9d
 		}
 		{
 			dependencies: ["13B4384940F95F8F"]
@@ -280,7 +280,7 @@
 			}
 			]
 			x: 7.5d
-			y: 6.9d
+			y: 0.0d
 		}
 		{
 			dependencies: ["13B4384940F95F8F"]
@@ -295,7 +295,24 @@
 			}
 			]
 			x: 7.5d
-			y: 0.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["4ABFA74C87F277EC"]
+			icon: { id: "feedback:levitation_plate" }
+			id: "01271935BC2F9AA5"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "2C2E24D3C2DD3A09"
+				item: { count: 1, id: "feedback:levitation_plate" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 4.6d
 		}
 		{
 			dependencies: ["13B4384940F95F8F"]
@@ -310,7 +327,7 @@
 			}
 			]
 			x: 7.5d
-			y: 4.6d
+			y: 2.3d
 		}
 		{
 			dependencies: ["69138601C3C58F1E" "13B4384940F95F8F"]
@@ -343,7 +360,7 @@
 			y: 3.4d
 		}
 		{
-			dependencies: ["42EB53090F7D4157" "59D827D95FDDAF55"]
+			dependencies: ["42EB53090F7D4157"]
 			icon: { id: "feedback:laser" }
 			id: "2A506440198D8ACC"
 			shape: "circle"
@@ -355,7 +372,7 @@
 			}
 			]
 			x: 9.0d
-			y: 4.6d
+			y: 2.3d
 		}
 		{
 			dependencies: ["637ACEE50B401F84"]

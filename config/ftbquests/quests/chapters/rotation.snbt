@@ -102,7 +102,8 @@
 			dependencies: ["30AAC9DE9C6AEC18"]
 			icon: { id: "feedback:bearing" }
 			id: "668F7D1EE6B7EC9F"
-			shape: "circle"
+			size: 1.50d
+			shape: "octagon"
 			tasks: [
 			{
 				id: "297FA9FAAD293E50"
@@ -112,6 +113,40 @@
 			]
 			x: 4.5d
 			y: 4.6d
+		}
+		{
+			dependencies: ["668F7D1EE6B7EC9F"]
+			icon: { id: "feedback:coupling_sleeve" }
+			id: "63237FBB842741EB"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "7D80D9D0D045F5F0"
+				item: { count: 1, id: "feedback:coupling_sleeve" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["668F7D1EE6B7EC9F"]
+			icon: { id: "feedback:levitation_sleeve" }
+			id: "48A595139F7ACAAE"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0FA76B649EDD9E66"
+				item: { count: 1, id: "feedback:levitation_sleeve" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["070E69AEE9364565"]
