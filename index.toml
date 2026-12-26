@@ -34,7 +34,7 @@ hash = "7f179618669b0003a6c34cef02f04e7c589265610d5b13c57b21d2abf5fac40f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food.snbt"
-hash = "ba8776404e1fc6d491cacf54c4931db22c28a8cb7882d3749bb89e61a9acc42c"
+hash = "a4c352189947e42aba2ed22e0239a083d1b7e71e0f0bb29d5cd9d11e3289ab10"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
@@ -102,7 +102,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "461ae426259f2373d320e2b98c0022599a87b9c11ec0e7f1e6027e22ed3d0504"
+hash = "02283271638bf66f04c1481185c7f31eee55ddacf5a3944c87401b5dfef9767f"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
