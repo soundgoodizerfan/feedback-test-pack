@@ -1135,7 +1135,7 @@
 	quest.6A17B05A74B53DC4.title: "The Nuclear School (Iron's Spells)"
 	quest.6A444ABB2CD68E96.quest_desc: ["a &6&lhopper&r, cast iron ingots and a chest, moves one item straight into the block it faces. a chain of hoppers is a longer conveyor, and a very patient one."]
 	quest.6A444ABB2CD68E96.title: "Hop Along"
-	quest.6AA47E0C6C42F0AF.quest_desc: ["stir a flask over the plant map until you land inside an effect. miss and you get a dud draft, but a residue mark hints which kind of compound you missed. the pot needs warmth; below a low temperature nothing comes out, however hard you stir."]
+	quest.6AA47E0C6C42F0AF.quest_desc: ["drop plants into the pot and stir with the spoon to walk the flask along the map until it sits on an effect, then squeeze the bellows to finish it. a ladle pours the flask back toward the center, at a cost in potency. bottle it off an effect and you get a dud draft. grinding a plant first carries it further along its path. effects you have not made are faint outlines that darken as you near them. the pot needs warmth; below a low temperature nothing finishes."]
 	quest.6AA47E0C6C42F0AF.title: "First Draft"
 	quest.6AB3C6DB45B0AFDB.quest_desc: ["thaumaturge-dependent. each of the 37 aspect alloys, Aerialite to Pteron, gives a perk to any modular tool, weapon, armor piece or pivot mast head with a part made of it. the tooltip lists the perk, such as featherlight, anchor, chill or glide. worn plates may also hit back at whatever strikes them."]
 	quest.6AB3C6DB45B0AFDB.title: "Aspect Alloys (Thaumaturge)"
