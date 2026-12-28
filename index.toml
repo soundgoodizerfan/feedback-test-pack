@@ -14,7 +14,7 @@ hash = "52984caa0e727e4ad9eadc5b26786518c57466ecc1ebdb7a305bd83909839ec6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars.snbt"
-hash = "f59fc0e83b7564e480f883d0d6d2b5de703c70a3e836a3efb89f0e7e7945cf05"
+hash = "07fa5e21dab7971e2fddb1e143e0075a4a823eeae25f13948cfb1aed28055314"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chemistry.snbt"
@@ -46,7 +46,7 @@ hash = "0c6c4e32ba7f69be95af9d90a12710e8b9432a6e04035bc943c4ebe922a05c79"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/goety.snbt"
-hash = "c5e11c6dc7ee74b70716055f206dea790517c2f2265792f47a9123be108a1655"
+hash = "78250dfbdfb38d1afd00974bb0e2aba008120768b2ddca7033fe892161558481"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heat.snbt"
@@ -54,7 +54,7 @@ hash = "521290196d9fd8a5e4c645070532ad4eeec1df1b1c811d9a6b283d0896d27da9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons.snbt"
-hash = "b9d2359425d794fe427ed8a94e491ac68e8955cb0f1ebbc41c488b5ce6f7b330"
+hash = "a38c199d77e16cba4bf2cca8aabc71ea930886448e77c2f918380f3410e32473"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/logistics.snbt"
@@ -66,11 +66,11 @@ hash = "8b65df77686115ddab94901830b0e42a98fb270ce040594912e68109ae890f5a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "19d41737f7a880c0ce8282b967e4da19b6342eb91761623a09b78799699967cd"
+hash = "53e5a6948027a1f5392b34dac329443ef4aad4512e07fe452bfeabc6a1cde5b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
-hash = "56dd80f31ef1a5f8cd7aeeffb509b82bebdbf320600a2c575b567bc9c54dd0cf"
+hash = "59dbf8a91975e0d5ff08070cc6742556ff5fa3ead9b1768b83a1c75e0932e92b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
@@ -78,7 +78,7 @@ hash = "e86a92f889ea22e866f934a6c04b24920a84f79ebeb94ad918a84c2e6681dce1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/occultism.snbt"
-hash = "1862a10b7051ea92dbbf88efa24d7e1c4fd89ec40c7386f582a1c246ecaee316"
+hash = "1558649f53de5c94cf7511ff27bb2a663e2664826844a646b942b5cac401d704"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/radiation.snbt"
@@ -102,7 +102,7 @@ hash = "fc0f374ed395a9e798a54359db58562dadba959a2bc7ee54fc1d4771491054b2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "c5522eaa0558431a84bfdab6f6b3e9e6c8af4dc35d6421f52132bcf38c544eb8"
+hash = "5b734598561da527233f0fc0a974a0a58f4ed0562f7a4156e25fc75d85c0d464"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trading.snbt"
@@ -130,7 +130,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "48e5d552348f61f6531bc1b89df6be823afae2034a3cdb3fd28640cec3bd8fd4"
+hash = "ec2a95a00f26c8f7e33afbc031d97080065cac9cf314834a4962ba036a616500"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"

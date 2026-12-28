@@ -13,9 +13,7 @@
 			dependencies: ["12E4D5B6A2AE56B2"]
 			icon: { id: "goety:totem_of_roots" }
 			id: "1881155D925050DC"
-			optional: true
-			size: 1.80d
-			shape: "octagon"
+			shape: "circle"
 			tasks: [
 			{
 				id: "754C09D784A4684D"
@@ -24,10 +22,245 @@
 			}
 			]
 			x: 0.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["1881155D925050DC" "558657879EC52D94"]
+			icon: { id: "goety:cursed_infuser" }
+			id: "03664BA08F4D2989"
+			shape: "circle"
+			tasks: [
+			{
+				id: "62696C950845E3C4"
+				item: { count: 1, id: "goety:cursed_infuser" }
+				type: "item"
+			}
+			{
+				id: "6398B80568DC98EA"
+				item: { count: 1, id: "goety:cursed_ingot" }
+				type: "item"
+			}
+			{
+				id: "1EDEB468C7383679"
+				item: { count: 1, id: "goety:magic_emerald" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["03664BA08F4D2989"]
+			icon: { id: "goety:dark_wand" }
+			id: "689E219B81FFE5C2"
+			shape: "circle"
+			tasks: [
+			{
+				id: "2D4A8B4B35A8D7E6"
+				item: { count: 1, id: "goety:dark_wand" }
+				type: "item"
+			}
+			{
+				id: "4FE27DAFAD974596"
+				item: { count: 1, id: "goety:empty_focus" }
+				type: "item"
+			}
+			{
+				id: "2E669B2DCDB4C7BF"
+				item: { count: 1, id: "goety:totem_of_souls" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["689E219B81FFE5C2"]
+			icon: { id: "goety:dark_robe" }
+			id: "39D0D4928AB8AE09"
+			shape: "circle"
+			tasks: [
+			{
+				id: "52382C3573EC4714"
+				item: { count: 1, id: "goety:dark_robe" }
+				type: "item"
+			}
+			{
+				id: "7B60D407FD45BA83"
+				item: { count: 1, id: "goety:dark_hat" }
+				type: "item"
+			}
+			{
+				id: "233DC09332515D01"
+				item: { count: 1, id: "goety:focus_bag" }
+				type: "item"
+			}
+			]
+			x: 4.5d
 			y: 2.3d
 		}
 		{
-			dependencies: ["1881155D925050DC"]
+			dependencies: ["689E219B81FFE5C2"]
+			icon: { id: "goety:dark_altar" }
+			id: "651C0AECBF1D6F8D"
+			shape: "circle"
+			tasks: [
+			{
+				id: "74808F552CCA25CF"
+				item: { count: 1, id: "goety:cursed_cage" }
+				type: "item"
+			}
+			{
+				id: "08362E00FB889044"
+				item: { count: 1, id: "goety:dark_altar" }
+				type: "item"
+			}
+			{
+				id: "594EC05A86586641"
+				item: { count: 1, id: "goety:pedestal" }
+				count: 4L
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["651C0AECBF1D6F8D"]
+			icon: { id: "goety:animation_core" }
+			id: "7376EDBDB1BC5FA9"
+			shape: "circle"
+			tasks: [
+			{
+				id: "3BC26AAE7C9F5713"
+				item: { count: 1, id: "goety:animation_core" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["7376EDBDB1BC5FA9"]
+			icon: { id: "goety:rotting_focus" }
+			id: "47402DAFBEDE0845"
+			shape: "circle"
+			tasks: [
+			{
+				id: "0C0D4951300B4E1A"
+				item: { count: 1, id: "goety:rotting_focus" }
+				type: "item"
+			}
+			{
+				id: "331DFE7A78364022"
+				item: { count: 1, id: "goety:necro_staff" }
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["47402DAFBEDE0845"]
+			icon: { id: "goety:rotting_focus" }
+			id: "51FA627167B3A36E"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "295700FF7FADCAE7"
+				type: "checkmark"
+			}
+			]
+			x: 9.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["47402DAFBEDE0845"]
+			icon: { id: "goety:dark_ingot" }
+			id: "2AECB37F44BA2F12"
+			shape: "circle"
+			tasks: [
+			{
+				id: "42B462720530C0B7"
+				item: { count: 1, id: "goety:necro_brazier" }
+				type: "item"
+			}
+			{
+				id: "0105B373A4685C18"
+				item: { count: 1, id: "goety:dark_ingot" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["2AECB37F44BA2F12"]
+			icon: { id: "goety:forbidden_scroll" }
+			id: "015312FD49F0F1AE"
+			shape: "circle"
+			tasks: [
+			{
+				id: "06183A5B244FFD6B"
+				item: { count: 1, id: "goety:forbidden_scroll" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AECB37F44BA2F12"]
+			icon: { id: "goety:arca" }
+			id: "6174CF71A5D7D431"
+			shape: "circle"
+			tasks: [
+			{
+				id: "6A183DBBE05E1D65"
+				item: { count: 1, id: "goety:arca" }
+				type: "item"
+			}
+			{
+				id: "005BFB5D9052D5B3"
+				item: { count: 1, id: "goety:soul_transfer" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["6174CF71A5D7D431"]
+			icon: { id: "goety:unholy_blood" }
+			id: "26B12CE8C591E307"
+			shape: "circle"
+			tasks: [
+			{
+				id: "061F44B03AC70630"
+				item: { count: 1, id: "goety:unholy_blood" }
+				type: "item"
+			}
+			]
+			x: 12.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["26B12CE8C591E307" "015312FD49F0F1AE"]
+			icon: { id: "goety:undeath_potion" }
+			id: "7640F42FD5F07703"
+			shape: "circle"
+			tasks: [
+			{
+				id: "793134DDD208986E"
+				item: { count: 1, id: "goety:undeath_potion" }
+				type: "item"
+			}
+			]
+			x: 13.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["651C0AECBF1D6F8D"]
 			icon: { id: "feedback:soul_gauge" }
 			id: "058C5A85753545F7"
 			optional: true
@@ -40,7 +273,7 @@
 				type: "item"
 			}
 			]
-			x: 1.5d
+			x: 6.0d
 			y: 0.0d
 		}
 		{
@@ -57,27 +290,27 @@
 				type: "item"
 			}
 			]
-			x: 3.0d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["1881155D925050DC"]
+			dependencies: ["651C0AECBF1D6F8D"]
 			icon: { id: "feedback:firebox" }
 			id: "520D0673EE345B41"
 			optional: true
-			size: 1.50d
-			shape: "octagon"
+			size: 0.85d
+			shape: "rdiamond"
 			tasks: [
 			{
 				id: "4109822F600763C6"
 				type: "checkmark"
 			}
 			]
-			x: 1.5d
-			y: 2.3d
+			x: 6.0d
+			y: 3.4d
 		}
 		{
-			dependencies: ["520D0673EE345B41"]
+			dependencies: ["2AECB37F44BA2F12"]
 			icon: { id: "feedback:hafted_tool" }
 			id: "35CC0262A8649057"
 			optional: true
@@ -89,11 +322,11 @@
 				type: "checkmark"
 			}
 			]
-			x: 3.0d
+			x: 10.5d
 			y: 2.3d
 		}
 		{
-			dependencies: ["1881155D925050DC"]
+			dependencies: ["47402DAFBEDE0845"]
 			icon: { id: "feedback:hafted_tool" }
 			id: "44AEDF5FE35FDBCB"
 			optional: true
@@ -105,8 +338,8 @@
 				type: "checkmark"
 			}
 			]
-			x: 1.5d
-			y: 3.4d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["35CC0262A8649057"]
@@ -121,7 +354,7 @@
 				type: "checkmark"
 			}
 			]
-			x: 4.5d
+			x: 12.0d
 			y: 2.3d
 		}
 		{
@@ -138,8 +371,8 @@
 				type: "item"
 			}
 			]
-			x: 3.0d
-			y: 1.1d
+			x: 7.5d
+			y: 4.6d
 		}
 		{
 			dependencies: ["520D0673EE345B41"]
@@ -154,7 +387,7 @@
 				type: "checkmark"
 			}
 			]
-			x: 3.0d
+			x: 7.5d
 			y: 3.4d
 		}
 		{
@@ -171,7 +404,7 @@
 				type: "item"
 			}
 			]
-			x: 4.5d
+			x: 9.0d
 			y: 3.4d
 		}
 		{
@@ -187,8 +420,8 @@
 				type: "checkmark"
 			}
 			]
-			x: 3.0d
-			y: 4.6d
+			x: 7.5d
+			y: 2.3d
 		}
 		{
 			dependencies: ["1881155D925050DC" "6AA47E0C6C42F0AF"]
@@ -204,7 +437,7 @@
 			}
 			]
 			x: 1.5d
-			y: 1.1d
+			y: 2.3d
 		}
 	]
 }

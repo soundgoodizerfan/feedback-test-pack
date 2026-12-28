@@ -13,9 +13,7 @@
 			dependencies: ["12E4D5B6A2AE56B2"]
 			icon: { id: "ars_nouveau:worn_notebook" }
 			id: "3AE59BF70598EE16"
-			optional: true
-			size: 1.80d
-			shape: "octagon"
+			shape: "circle"
 			tasks: [
 			{
 				id: "3D805ADF8D6FAE0E"
@@ -27,7 +25,235 @@
 			y: 4.6d
 		}
 		{
-			dependencies: ["3AE59BF70598EE16"]
+			dependencies: ["3AE59BF70598EE16" "71F23EC0CC6438C8"]
+			icon: { id: "ars_nouveau:novice_spell_book" }
+			id: "4EE51BF6DC726C20"
+			shape: "circle"
+			tasks: [
+			{
+				id: "7405EC993AD36C7F"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["4EE51BF6DC726C20"]
+			icon: { id: "ars_nouveau:scribes_table" }
+			id: "1BF05CEFC876FD91"
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "28CCD34E45A7227D"
+				item: { count: 1, id: "ars_nouveau:scribes_table" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["1BF05CEFC876FD91"]
+			icon: { id: "ars_nouveau:novice_spell_book" }
+			id: "3609A4FE1B2B7622"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "615A950DD416F2D4"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 5.8d
+		}
+		{
+			dependencies: ["1BF05CEFC876FD91"]
+			icon: { id: "ars_nouveau:source_gem" }
+			id: "1CE7D2287F9ACEFA"
+			shape: "circle"
+			tasks: [
+			{
+				id: "65F1F50CCA9CBC68"
+				item: { count: 1, id: "ars_nouveau:imbuement_chamber" }
+				type: "item"
+			}
+			{
+				id: "5F34AADC64B39517"
+				item: { count: 1, id: "ars_nouveau:source_gem" }
+				count: 8L
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["1CE7D2287F9ACEFA"]
+			icon: { id: "ars_nouveau:source_jar" }
+			id: "60C98BD12FA500E5"
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "4BE35A9BF7219534"
+				item: { count: 1, id: "ars_nouveau:source_jar" }
+				type: "item"
+			}
+			{
+				id: "28BFCFBEC653317A"
+				item: { count: 1, id: "ars_nouveau:agronomic_sourcelink" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["60C98BD12FA500E5"]
+			icon: { id: "ars_nouveau:enchanting_apparatus" }
+			id: "371B21599A3E01CF"
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "7DCD2A20F1CAA925"
+				item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }
+				type: "item"
+			}
+			{
+				id: "74873BD9F595E787"
+				item: { count: 1, id: "ars_nouveau:arcane_core" }
+				type: "item"
+			}
+			{
+				id: "5CF561A6C21D2C7A"
+				item: { count: 1, id: "ars_nouveau:arcane_pedestal" }
+				count: 4L
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["371B21599A3E01CF"]
+			icon: { id: "ars_nouveau:alteration_table" }
+			id: "162CDE277A680DDE"
+			shape: "circle"
+			tasks: [
+			{
+				id: "220CB3538763462A"
+				item: { count: 1, id: "ars_nouveau:alteration_table" }
+				type: "item"
+			}
+			{
+				id: "6B1DCD3ABCF964EA"
+				item: { count: 1, id: "ars_nouveau:blank_thread" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 6.9d
+		}
+		{
+			dependencies: ["371B21599A3E01CF"]
+			icon: { id: "ars_nouveau:starbuncle_charm" }
+			id: "04608747F9653A6C"
+			shape: "circle"
+			tasks: [
+			{
+				id: "296588292EDD5EEE"
+				item: { count: 1, id: "ars_nouveau:starbuncle_charm" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["04608747F9653A6C"]
+			icon: { id: "ars_nouveau:dominion_wand" }
+			id: "05F4612EE80708EC"
+			shape: "circle"
+			tasks: [
+			{
+				id: "4B3BCD0FEEA6C232"
+				item: { count: 1, id: "ars_nouveau:dominion_wand" }
+				type: "item"
+			}
+			{
+				id: "0B10139B8823EA38"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 5.8d
+		}
+		{
+			dependencies: ["371B21599A3E01CF"]
+			icon: { id: "ars_nouveau:ritual_brazier" }
+			id: "5C93DA23CDA65753"
+			shape: "circle"
+			tasks: [
+			{
+				id: "3B82898AB219C319"
+				item: { count: 1, id: "ars_nouveau:ritual_brazier" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["1BF05CEFC876FD91" "48ABA1210FB734F6"]
+			icon: { id: "ars_nouveau:apprentice_spell_book" }
+			id: "11B4A9C038E0ED48"
+			shape: "circle"
+			tasks: [
+			{
+				id: "1FA2852C2863F093"
+				item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 6.9d
+		}
+		{
+			dependencies: ["11B4A9C038E0ED48" "5C93DA23CDA65753"]
+			icon: { id: "ars_nouveau:wilden_tribute" }
+			id: "6F72EF025B315F8C"
+			shape: "circle"
+			tasks: [
+			{
+				id: "2A6493882F7E0A5F"
+				item: { count: 1, id: "ars_nouveau:wilden_tribute" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["6F72EF025B315F8C"]
+			icon: { id: "ars_nouveau:archmage_spell_book" }
+			id: "5C5C28D534306116"
+			shape: "circle"
+			tasks: [
+			{
+				id: "2329323035B2F02A"
+				item: { count: 1, id: "ars_nouveau:archmage_spell_book" }
+				type: "item"
+			}
+			]
+			x: 12.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["60C98BD12FA500E5"]
 			icon: { id: "feedback:thermal_sourcelink" }
 			id: "0470E3A528188890"
 			optional: true
@@ -40,8 +266,8 @@
 				type: "item"
 			}
 			]
-			x: 1.5d
-			y: 2.3d
+			x: 7.5d
+			y: 1.1d
 		}
 		{
 			dependencies: ["0470E3A528188890"]
@@ -57,8 +283,8 @@
 				type: "item"
 			}
 			]
-			x: 3.0d
-			y: 2.3d
+			x: 9.0d
+			y: 1.1d
 		}
 		{
 			dependencies: ["0470E3A528188890"]
@@ -74,11 +300,11 @@
 				type: "item"
 			}
 			]
-			x: 3.0d
-			y: 1.1d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["3AE59BF70598EE16"]
+			dependencies: ["60C98BD12FA500E5"]
 			icon: { id: "feedback:source_gauge" }
 			id: "275AAB139DC9ADB6"
 			optional: true
@@ -91,8 +317,8 @@
 				type: "item"
 			}
 			]
-			x: 1.5d
-			y: 6.9d
+			x: 7.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["275AAB139DC9ADB6"]
@@ -108,8 +334,8 @@
 				type: "item"
 			}
 			]
-			x: 3.0d
-			y: 6.9d
+			x: 9.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["275AAB139DC9ADB6"]
@@ -125,8 +351,8 @@
 				type: "item"
 			}
 			]
-			x: 3.0d
-			y: 8.0d
+			x: 9.0d
+			y: 9.2d
 		}
 		{
 			dependencies: ["593BCBD996D0A8FC"]
@@ -141,11 +367,11 @@
 				type: "checkmark"
 			}
 			]
-			x: 4.5d
-			y: 6.9d
+			x: 10.5d
+			y: 8.0d
 		}
 		{
-			dependencies: ["62A6E2D08ED6B271"]
+			dependencies: ["371B21599A3E01CF"]
 			icon: { id: "feedback:blank_rite" }
 			id: "47E4F873CDB71B65"
 			optional: true
@@ -157,11 +383,11 @@
 				type: "checkmark"
 			}
 			]
-			x: 3.0d
-			y: 9.2d
+			x: 9.0d
+			y: 2.3d
 		}
 		{
-			dependencies: ["3AE59BF70598EE16"]
+			dependencies: ["4EE51BF6DC726C20" "4A9F5BB8C3BA0D7E"]
 			icon: { id: "feedback:blank_rite" }
 			id: "62A6E2D08ED6B271"
 			optional: true
@@ -173,11 +399,11 @@
 				type: "checkmark"
 			}
 			]
-			x: 1.5d
-			y: 9.2d
+			x: 3.0d
+			y: 5.8d
 		}
 		{
-			dependencies: ["3AE59BF70598EE16"]
+			dependencies: ["371B21599A3E01CF"]
 			icon: { id: "feedback:hafted_tool" }
 			id: "541A9CAB4B029154"
 			optional: true
@@ -189,11 +415,11 @@
 				type: "checkmark"
 			}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: 9.0d
+			y: 3.4d
 		}
 		{
-			dependencies: ["3AE59BF70598EE16" "6AA47E0C6C42F0AF"]
+			dependencies: ["60C98BD12FA500E5" "6AA47E0C6C42F0AF"]
 			icon: { id: "feedback:brewing_stand" }
 			id: "1C3D6077724825EC"
 			optional: true
@@ -205,7 +431,7 @@
 				type: "checkmark"
 			}
 			]
-			x: 1.5d
+			x: 7.5d
 			y: 5.8d
 		}
 		{
@@ -221,11 +447,11 @@
 				type: "checkmark"
 			}
 			]
-			x: 3.0d
-			y: 0.0d
+			x: 10.5d
+			y: 3.4d
 		}
 		{
-			dependencies: ["3AE59BF70598EE16"]
+			dependencies: ["1BF05CEFC876FD91"]
 			icon: { id: "feedback:thermometer" }
 			id: "7BE6A42EC1732792"
 			optional: true
@@ -237,8 +463,8 @@
 				type: "checkmark"
 			}
 			]
-			x: 1.5d
-			y: 4.6d
+			x: 4.5d
+			y: 3.4d
 		}
 		{
 			dependencies: ["7BE6A42EC1732792"]
@@ -254,8 +480,8 @@
 				type: "item"
 			}
 			]
-			x: 3.0d
-			y: 5.8d
+			x: 6.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["7BE6A42EC1732792"]
@@ -276,8 +502,8 @@
 				type: "item"
 			}
 			]
-			x: 3.0d
-			y: 3.4d
+			x: 6.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["7BE6A42EC1732792"]
@@ -308,8 +534,8 @@
 				type: "item"
 			}
 			]
-			x: 3.0d
-			y: 4.6d
+			x: 6.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["537B6038A21E9C96"]
@@ -335,8 +561,8 @@
 				type: "item"
 			}
 			]
-			x: 4.5d
-			y: 4.6d
+			x: 7.5d
+			y: 3.4d
 		}
 		{
 			dependencies: ["537B6038A21E9C96"]
@@ -357,8 +583,8 @@
 				type: "item"
 			}
 			]
-			x: 4.5d
-			y: 5.8d
+			x: 7.5d
+			y: 2.3d
 		}
 		{
 			dependencies: ["537B6038A21E9C96"]
@@ -379,11 +605,11 @@
 				type: "item"
 			}
 			]
-			x: 4.5d
-			y: 3.4d
+			x: 7.5d
+			y: 6.9d
 		}
 		{
-			dependencies: ["3AE59BF70598EE16" "399833097802EC90"]
+			dependencies: ["1BF05CEFC876FD91" "399833097802EC90"]
 			icon: { id: "feedback:source_tuner" }
 			id: "279D5C802FE9D1E9"
 			optional: true
@@ -396,8 +622,8 @@
 				type: "item"
 			}
 			]
-			x: 1.5d
-			y: 3.4d
+			x: 4.5d
+			y: 2.3d
 		}
 	]
 }

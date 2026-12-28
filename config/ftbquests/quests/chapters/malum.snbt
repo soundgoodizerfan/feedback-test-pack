@@ -13,9 +13,7 @@
 			dependencies: ["12E4D5B6A2AE56B2"]
 			icon: { id: "malum:encyclopedia_arcana" }
 			id: "64AFD75C07598B82"
-			optional: true
-			size: 0.85d
-			shape: "rdiamond"
+			shape: "circle"
 			tasks: [
 			{
 				id: "22593116794F3EDA"
@@ -24,10 +22,249 @@
 			}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 2.3d
 		}
 		{
-			dependencies: ["64AFD75C07598B82"]
+			dependencies: ["64AFD75C07598B82" "558657879EC52D94"]
+			icon: { id: "malum:crude_scythe" }
+			id: "5A55E1E0A7C8BBC6"
+			shape: "circle"
+			tasks: [
+			{
+				id: "0E6269062B163365"
+				item: { count: 1, id: "malum:crude_scythe" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["5A55E1E0A7C8BBC6"]
+			icon: { id: "malum:spirit_altar" }
+			id: "70AB7E3D3D5DF25B"
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "5C35E869AF1AAD4B"
+				item: { count: 1, id: "malum:spirit_altar" }
+				type: "item"
+			}
+			{
+				id: "53AF7924FE3CE4FA"
+				item: { count: 1, id: "malum:runewood_item_stand" }
+				count: 4L
+				type: "item"
+			}
+			{
+				id: "69C25AD20B5185B3"
+				item: { count: 1, id: "malum:hex_ash" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["70AB7E3D3D5DF25B"]
+			icon: { id: "malum:hallowed_gold_ingot" }
+			id: "726B04DF57F6B601"
+			shape: "circle"
+			tasks: [
+			{
+				id: "3AEB00607DB317CF"
+				item: { count: 1, id: "malum:hallowed_gold_ingot" }
+				type: "item"
+			}
+			{
+				id: "52E15AAE4AC163D7"
+				item: { count: 1, id: "malum:soul_stained_steel_ingot" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["726B04DF57F6B601"]
+			icon: { id: "malum:gilded_ring" }
+			id: "2B363B3A01D04033"
+			shape: "circle"
+			tasks: [
+			{
+				id: "2E8A381496727FB8"
+				item: { count: 1, id: "malum:gilded_ring" }
+				type: "item"
+			}
+			{
+				id: "642DAECE325DEEA0"
+				item: { count: 1, id: "malum:ornate_ring" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["2B363B3A01D04033"]
+			icon: { id: "malum:runic_workbench" }
+			id: "7369BB36C6D88C2E"
+			shape: "circle"
+			tasks: [
+			{
+				id: "1BBC0C48D246B60F"
+				item: { count: 1, id: "malum:runic_workbench" }
+				type: "item"
+			}
+			{
+				id: "2F52D6E64CC11564"
+				item: { count: 1, id: "malum:runic_brooch" }
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["70AB7E3D3D5DF25B"]
+			icon: { id: "malum:spirit_crucible" }
+			id: "7DD46E389CAF4214"
+			shape: "circle"
+			tasks: [
+			{
+				id: "2C469EEFFBBA7DA7"
+				item: { count: 1, id: "malum:spirit_crucible" }
+				type: "item"
+			}
+			{
+				id: "464DB2CCDA024B92"
+				item: { count: 1, id: "malum:alchemical_impetus" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["70AB7E3D3D5DF25B"]
+			icon: { id: "malum:runewood_totem_base" }
+			id: "40DC09F679C29869"
+			shape: "circle"
+			tasks: [
+			{
+				id: "0584A09381AE27E5"
+				item: { count: 1, id: "malum:runewood_totem_base" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["40DC09F679C29869"]
+			icon: { id: "malum:runewood_totem_base" }
+			id: "5121C906B3E6E4F9"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "5B2034EFFC0BDD8E"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["40DC09F679C29869"]
+			icon: { id: "malum:soulwood_log" }
+			id: "18AE9D5DD860B22D"
+			shape: "circle"
+			tasks: [
+			{
+				id: "68F6047644EDBC1D"
+				item: { count: 1, id: "malum:soulwood_log" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["726B04DF57F6B601"]
+			icon: { id: "malum:null_slate" }
+			id: "450C6BEAAACF334E"
+			shape: "circle"
+			tasks: [
+			{
+				id: "6B08EC786318882E"
+				item: { count: 1, id: "malum:null_slate" }
+				type: "item"
+			}
+			{
+				id: "4E2AA6358601398C"
+				item: { count: 1, id: "malum:malignant_lead" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["450C6BEAAACF334E" "48ABA1210FB734F6"]
+			icon: { id: "minecraft:netherite_scrap" }
+			id: "2D77385B6A92C727"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "04122007FBADB71E"
+				item: { count: 1, id: "minecraft:netherite_scrap" }
+				count: 2L
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["450C6BEAAACF334E"]
+			icon: { id: "malum:malignant_pewter_ingot" }
+			id: "03F3AE49A02AEE9F"
+			shape: "circle"
+			tasks: [
+			{
+				id: "2160A4E4342BE2C2"
+				item: { count: 1, id: "malum:malignant_pewter_ingot" }
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["03F3AE49A02AEE9F"]
+			icon: { id: "malum:fused_consciousness" }
+			id: "3446156A07A7A856"
+			shape: "circle"
+			tasks: [
+			{
+				id: "3BE60C808D4E3267"
+				item: { count: 1, id: "malum:complete_design" }
+				type: "item"
+			}
+			{
+				id: "00A142DF0919F2C1"
+				item: { count: 1, id: "malum:fused_consciousness" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["5A55E1E0A7C8BBC6"]
 			icon: { id: "feedback:soul_trigger" }
 			id: "26BEE83457B702AA"
 			optional: true
@@ -40,7 +277,7 @@
 				type: "item"
 			}
 			]
-			x: 1.5d
+			x: 3.0d
 			y: 0.0d
 		}
 		{
@@ -57,11 +294,11 @@
 				type: "item"
 			}
 			]
-			x: 3.0d
-			y: 1.1d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["26BEE83457B702AA"]
+			dependencies: ["726B04DF57F6B601"]
 			icon: { id: "feedback:hafted_tool" }
 			id: "681928F56971ADBB"
 			optional: true
@@ -73,11 +310,11 @@
 				type: "checkmark"
 			}
 			]
-			x: 3.0d
-			y: 0.0d
+			x: 6.0d
+			y: 3.4d
 		}
 		{
-			dependencies: ["681928F56971ADBB"]
+			dependencies: ["5A55E1E0A7C8BBC6"]
 			icon: { id: "feedback:firebox" }
 			id: "2081442F650E8803"
 			optional: true
@@ -89,11 +326,11 @@
 				type: "checkmark"
 			}
 			]
-			x: 4.5d
-			y: 0.0d
+			x: 3.0d
+			y: 3.4d
 		}
 		{
-			dependencies: ["681928F56971ADBB"]
+			dependencies: ["681928F56971ADBB" "3446156A07A7A856"]
 			icon: { id: "feedback:hafted_tool" }
 			id: "2391FFC7BDDAE410"
 			optional: true
@@ -105,11 +342,11 @@
 				type: "checkmark"
 			}
 			]
-			x: 4.5d
-			y: 1.1d
+			x: 10.5d
+			y: 2.3d
 		}
 		{
-			dependencies: ["64AFD75C07598B82"]
+			dependencies: ["70AB7E3D3D5DF25B"]
 			icon: { id: "feedback:runic_sap_pipe" }
 			id: "29B83149265D73B3"
 			optional: true
@@ -121,7 +358,7 @@
 				type: "checkmark"
 			}
 			]
-			x: 1.5d
+			x: 4.5d
 			y: 1.1d
 		}
 	]

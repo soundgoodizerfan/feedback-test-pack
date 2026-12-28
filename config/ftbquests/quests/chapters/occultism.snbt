@@ -22,7 +22,7 @@
 			}
 			]
 			x: 0.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["1BE0845514AE19D1"]
@@ -37,10 +37,10 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
-			dependencies: ["68AFCE05DD65935A" "6EB3711E876C19F1"]
+			dependencies: ["68AFCE05DD65935A" "558657879EC52D94"]
 			icon: { id: "minecraft:flint_and_steel" }
 			id: "2896CC63FCA05481"
 			shape: "circle"
@@ -52,7 +52,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["2896CC63FCA05481"]
@@ -67,10 +67,25 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["26D2A071D5D2E1F7"]
+			icon: { id: "occultism:book_of_binding_bound_foliot" }
+			id: "4EEA289F9D5986EF"
+			shape: "circle"
+			tasks: [
+			{
+				id: "1425D7F3050E43E1"
+				item: { count: 1, id: "occultism:book_of_binding_bound_foliot" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["4EEA289F9D5986EF"]
 			icon: { id: "occultism:golden_sacrificial_bowl" }
 			id: "63E0CA921DC068D4"
 			size: 1.25d
@@ -94,15 +109,28 @@
 				type: "advancement"
 			}
 			]
-			x: 6.0d
-			y: 2.3d
+			x: 7.5d
+			y: 3.4d
 		}
 		{
 			dependencies: ["63E0CA921DC068D4"]
-			icon: { id: "occultism:familiar_ring" }
+			icon: { id: "minecraft:hopper" }
+			id: "50B5455AB1455A5F"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "3F2A0A7733A9204B"
+				type: "checkmark"
+			}
+			]
+			x: 9.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["63E0CA921DC068D4"]
+			icon: { id: "occultism:chalk_gold" }
 			id: "36CD4C2F8EB8B4C1"
-			size: 1.25d
-			shape: "hexagon"
+			shape: "circle"
 			tasks: [
 			{
 				id: "5617698F61E48B11"
@@ -110,14 +138,12 @@
 				type: "item"
 			}
 			{
-				advancement: "occultism:occultism/familiar/root"
-				criterion: ""
 				id: "6DD5AEA749B62E32"
-				type: "advancement"
+				type: "checkmark"
 			}
 			]
-			x: 7.5d
-			y: 2.3d
+			x: 9.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["36CD4C2F8EB8B4C1"]
@@ -131,8 +157,8 @@
 				type: "item"
 			}
 			]
-			x: 9.0d
-			y: 2.3d
+			x: 10.5d
+			y: 3.4d
 		}
 		{
 			dependencies: ["5CEF6D7F9407522E"]
@@ -151,8 +177,8 @@
 				type: "item"
 			}
 			]
-			x: 10.5d
-			y: 2.3d
+			x: 12.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["59405BBEF7E67738"]
@@ -177,8 +203,8 @@
 				type: "item"
 			}
 			]
-			x: 12.0d
-			y: 2.3d
+			x: 13.5d
+			y: 3.4d
 		}
 		{
 			dependencies: ["59405BBEF7E67738"]
@@ -192,8 +218,23 @@
 				type: "item"
 			}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 13.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["1CDC2A280CFC37AB"]
+			icon: { id: "occultism:storage_stabilizer_tier1" }
+			id: "26858D0233031133"
+			shape: "circle"
+			tasks: [
+			{
+				id: "61A0E03875C77F09"
+				item: { count: 1, id: "occultism:storage_stabilizer_tier1" }
+				type: "item"
+			}
+			]
+			x: 15.0d
+			y: 1.1d
 		}
 		{
 			dependencies: ["4FE0CA20F49901C9"]
@@ -212,8 +253,8 @@
 				type: "item"
 			}
 			]
-			x: 13.5d
-			y: 3.4d
+			x: 15.0d
+			y: 4.6d
 		}
 		{
 			dependencies: ["4FE0CA20F49901C9"]
@@ -232,8 +273,28 @@
 				type: "item"
 			}
 			]
-			x: 13.5d
-			y: 2.3d
+			x: 15.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["290A5718BB0EB147"]
+			icon: { id: "occultism:chalk_blue" }
+			id: "488757D692C0E4B9"
+			shape: "circle"
+			tasks: [
+			{
+				id: "342F5D719BF9D5D3"
+				item: { count: 1, id: "occultism:marid_essence" }
+				type: "item"
+			}
+			{
+				id: "74E9B7595F8EB495"
+				item: { count: 1, id: "occultism:chalk_blue" }
+				type: "item"
+			}
+			]
+			x: 16.5d
+			y: 3.4d
 		}
 		{
 			dependencies: ["1CDC2A280CFC37AB"]
@@ -249,7 +310,7 @@
 				type: "item"
 			}
 			]
-			x: 13.5d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -265,8 +326,8 @@
 				type: "checkmark"
 			}
 			]
-			x: 13.5d
-			y: 1.1d
+			x: 15.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["290A5718BB0EB147" "5D7FEC27507D5AD7"]
@@ -282,8 +343,8 @@
 				type: "item"
 			}
 			]
-			x: 15.0d
-			y: 2.3d
+			x: 16.5d
+			y: 4.6d
 		}
 		{
 			dependencies: ["4FE0CA20F49901C9"]
@@ -298,8 +359,8 @@
 				type: "checkmark"
 			}
 			]
-			x: 13.5d
-			y: 4.6d
+			x: 15.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["1BE0845514AE19D1"]
@@ -315,7 +376,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["290A5718BB0EB147" "7523352D731BEC90"]
@@ -331,8 +392,8 @@
 				type: "item"
 			}
 			]
-			x: 15.0d
-			y: 3.4d
+			x: 16.5d
+			y: 2.3d
 		}
 		{
 			dependencies: ["68AFCE05DD65935A" "6AA47E0C6C42F0AF"]
@@ -348,7 +409,7 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 4.6d
 		}
 	]
 }

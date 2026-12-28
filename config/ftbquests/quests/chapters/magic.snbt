@@ -24,6 +24,20 @@
 			y: 4.6d
 		}
 		{
+			dependencies: ["380B5FD56F79044C" "12E4D5B6A2AE56B2"]
+			icon: { id: "minecraft:writable_book" }
+			id: "2281F778952A2F01"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "3AEB2877905EAB64"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 3.4d
+		}
+		{
 			dependencies: ["380B5FD56F79044C" "558657879EC52D94"]
 			icon: { id: "feedback:brewing_stand" }
 			id: "7DDD38791AA20037"
