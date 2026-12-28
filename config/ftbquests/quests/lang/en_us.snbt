@@ -140,6 +140,8 @@
 	quest.04608747F9653A6C.title: "Hired Help"
 	quest.0470E3A528188890.quest_desc: ["a sourcelink that runs on heat and takes the volcanic one's place. heat it as you would a vessel and set a crystal in by hand, such as a source gem; an empty hand takes it back. &c&oheat leaving through its open faces makes source for jars nearby, so water or ice against it helps and hot country hurts.&r touching sourcelinks are one body, and a wide slab does better than a lump." "" "warning: a crystal run too hot cracks, gives less, and crumbles when taken out."]
 	quest.0470E3A528188890.title: "Thermal Sourcelink"
+	quest.049430C30822E6F4.quest_desc: ["find the ruins in the dark forest and set a boss trophy on the pedestal there. it opens the knights' stronghold below."]
+	quest.049430C30822E6F4.title: "Trophied Champion"
 	quest.04B72CACE79DA952.quest_desc: ["a furnace that cannot overheat, made for tempering. the calm one in the family."]
 	quest.04B72CACE79DA952.title: "Annealing Furnace"
 	quest.04D76AF57FBA9EE5.quest_desc: ["every effect draws on one of &6&lseven elements&r: ember, brine, loam, zephyr, fulgur, anima and moros. each has a mirror that counters it: stasis, oleum, plastos, desmos, obex, eidolon and thelema, in the same order." "" "writing a word loads one side of its element on the part, 10 for each level. every material leans toward one side of each pair, and holds more on the side it favours. jei's magic figures tab and the part's tooltip show how much." "" "write past what a part holds and it gains flaws. both sides of one element on one part weaken each other. generosity has limits."]
@@ -249,6 +251,8 @@
 	quest.0BA2ACCC7D1E0BA0.title: "Reactor Core"
 	quest.0BA9F94EEF56E318.quest_desc: ["arcane cloth quilted over lead plate. &c&oas the lining of modular armour it gives nuclear spell power, nuclear resistance and mana, and its weight shields from radiation.&r fashionably heavy."]
 	quest.0BA9F94EEF56E318.title: "Radiation-Lined Cloth"
+	quest.0CFADBA93E2D0AF2.quest_desc: ["dig a two by two pool in grass or dirt, fill it with water, put flowers or other plants all the way round and throw in a diamond. stand back, lightning strikes it." "" "the twilight forest has an order to it. its harder lands turn you away until you have beaten what comes before them."]
+	quest.0CFADBA93E2D0AF2.title: "Into the Twilight"
 	quest.0D44C57A49029473.quest_desc: ["iron wants a hotter fire that also strips the oxygen from the ore. push more air, hold more heat, line a chamber." "" "notice that no vessel turns iron ore straight into an ingot. shortcuts were not invited."]
 	quest.0D44C57A49029473.title: "Iron Needs Air"
 	quest.0DE31F4448AD8161.quest_desc: ["now you can make scrolls instead of finding them, from paper, ink and a focus. ink sets how strong the spell is and the focus sets the school: a blaze rod for fire, an ender pearl for ender, an emerald for evocation." "" "stick to one school and dress for it, or mix them."]
@@ -263,6 +267,8 @@
 	quest.0E86245A9F97365C.title: "Machine Shop Treatise I"
 	quest.0E9B8FE5E6E6E428.quest_desc: ["grow sculk in a &6&lculture dish&r fed xp and breathable gas. oxygen from an electrolyser front face works best." "" "warning: a ripe culture left unharvested eventually buds a shrieker set to summon a warden. harvest your pet project before it gets ideas."]
 	quest.0E9B8FE5E6E6E428.title: "Culture Dish"
+	quest.0EAC6507D4D968C6.quest_desc: ["there is a labyrinth under the swamp, and a minoshroom in it. it drops meef stroganoff. &c&oeat some, or the fire swamp will burn you.&r"]
+	quest.0EAC6507D4D968C6.title: "Mighty Stroganoff"
 	quest.0ECF1FE023D6A2AC.quest_desc: ["a &6&lmechanical hammer&r does the swinging for you. it needs a crank linkage right behind it and a loose hammer head part seated in it, shaped at a part bench. a hammer on a handle will not seat. it draws a lot of power, so a hand crank will not do." "" "warning: machines do not know when they are done. a hammer keeps striking finished output, taking an ingot to plate, to foil, to scrap. it has the enthusiasm of someone who never reads the instructions. take it off in time."]
 	quest.0ECF1FE023D6A2AC.title: "The First Real Machine"
 	quest.0F3A9B2F40F15721.quest_desc: ["a bracer-slot piece that punches projectiles back faster than they came and lets you parry bare-handed. needs electricity &d&o&ntreatise iii&r: circuits and an engineering table. also a rare find in chests. returning an arrow with interest is its own reward."]
@@ -587,6 +593,10 @@
 	quest.279D5C802FE9D1E9.title: "Source Tuner"
 	quest.27D2EEA3FB03B763.quest_desc: ["a &6&lcowl&r is a cloth hood with its own curios slot, worn over any helmet. an &6&lovergarment&r is a tabard or surcoat with its own slot, worn over any chest piece and under a cloak. shape the cloth at the part bench from cloth, skin, mat or cord, then finish the piece." "" "a deeper cowl hides you from mobs. an overgarment's trim plate is its livery. a cloak can have a hood sewn on, and it folds away under a cowl." "" "cowl, mask, cloak and overgarment layer over armour or an exosuit. every piece worn, armour and curios alike, adds its mass to one load, and past what the body carries easily it slows your walk. dress to taste."]
 	quest.27D2EEA3FB03B763.title: "Dressing Over"
+	quest.281701A7AE87CBB3.quest_desc: ["with the hydra, the ur-ghast and the snow queen all beaten, the acid rain over the highlands stops hurting you."]
+	quest.281701A7AE87CBB3.title: "Ultimate Showdown"
+	quest.28418B64E68EBEE9.quest_desc: ["the hydra lives in the fire swamp, past the labyrinth's swamp."]
+	quest.28418B64E68EBEE9.title: "More Than One Head"
 	quest.2896CC63FCA05481.quest_desc: ["throw a demon's dream fruit on the ground and light it. the blue fire changes what you drop in it, and does not hurt you. andesite comes out as &6&lotherstone&r, an oak sapling as an otherworld sapling." "" "flint and steel takes real steel here. a fire charge works too. no steel? goety's ignite focus will not light the fruit, but it does light a nether portal."]
 	quest.2896CC63FCA05481.title: "Spirit Fire"
 	quest.28A835F06E968F99.quest_desc: ["ring the chamber with &6&lfield coils&r, eight or more, joined together. a wider ring is a different machine."]
@@ -962,6 +972,8 @@
 	quest.46C3F729B9B7E71E.title: "Stagger Breaks Casting"
 	quest.46E77CCA4D946039.quest_desc: ["the gap is not empty. asteroids of tuff hold iron, pentlandite, sperrylite, osmiridium and the odd rare beryl, and rare derelict iron wrecks drift by with a chest still aboard. a craft that overshoots every destination does not coast on for ever: far out the gap drags at it until it drifts to rest, intact, and another craft can fly out and recover it. look around you."]
 	quest.46E77CCA4D946039.title: "Salvage"
+	quest.46F05E247645914D.quest_desc: ["the lamp of cinders is in the troll caves under the highlands. it clears the thorns that block the land beyond." "" "the twilight forest is unfinished past this point, so this is a good place to stop."]
+	quest.46F05E247645914D.title: "More Burning"
 	quest.472C57B1903727BB.quest_desc: ["eight uranium glass blocks round a blank rune. eight of these runes round an upgrade orb make a nuclear upgrade orb, which an Arcane Anvil works into gear for nuclear spell power."]
 	quest.472C57B1903727BB.title: "Nuclear Rune"
 	quest.4738E0EFDF12225E.quest_desc: ["a hammer from cobblestone, sticks and a strip of leather. hold it in one hand and a workpiece in the other, and hold right-click to swing. it works only metals that need no heat: copper, bronze and lead. iron, wrought iron and steel are shaped at the smithing table instead." "" "a blow weaker than a metal's hardness does nothing, and swinging past a plate turns it to foil, then scrap. enthusiasm is not a plan."]
@@ -1105,6 +1117,8 @@
 	quest.521249D2A2E00425.title: "Ancient Debris"
 	quest.52426234C382776D.quest_desc: ["spectacles take an optional stone in their frame. a gem attuned to a cast side gives them &6&la held cast&r: hold the cast key to charge, release to cast, stronger the longer you hold up to two seconds, and a blow taken breaks the charge. sustained acts (heat, rile, gleam, tide, charge, impulse, mend, hunger, bloom, wards) are channelled while the key is held instead, at a quarter of a cast's experience per half second. it sits on a cast key like a ring or bangle cast."]
 	quest.52426234C382776D.title: "A Held Cast"
+	quest.52965CEA043AAE82.quest_desc: ["the knight phantoms haunt the bottom of the stronghold, and they fight as a group. put every one of them to rest."]
+	quest.52965CEA043AAE82.title: "The Restless Knights"
 	quest.536A2ED241504E3D.quest_desc: ["frostmaws sleep in the snow. you can steal the ice crystal from one without waking it, or you can wake it."]
 	quest.536A2ED241504E3D.title: "Let It Sleep"
 	quest.537B6038A21E9C96.quest_desc: ["strike is a hammer blow from nowhere, for workpieces on the ground or on a station. torque kicks a turning part faster, or spins a creature around. weld joins what it strikes to what lies behind it. carve cuts a mote out of finespace or out of a block that can be cut." "" "inverted, torque brakes a part or spins a creature the other way, weld cuts the weld and carve sets a mote from your pack. the shop has never been so lazy."]
@@ -1394,6 +1408,8 @@
 	quest.6BD15CDF09A544E1.quest_desc: ["kick is a technique in the pressure tree, and some gear grants it. it costs 10 stamina and the foot itself does little. a body it sends into a wall or another creature takes the damage there, by its speed and mass. with three combo steps to spend, a kick takes them and breaks any guard. kick a wall, or something much heavier than you, and you are the one who moves." "" "your boot matters: a heavy one hits harder and a hard one bites. &c&oanything harder than the boot hurts your foot, and hard targets wear the boot.&r wool, dirt and other soft blocks do not mind. iron golems are not soft."]
 	quest.6BD15CDF09A544E1.quest_subtitle: "Slot the kick and see what it hits."
 	quest.6BD15CDF09A544E1.title: "Put the Boot In"
+	quest.6BE9B113FF0862DF.quest_desc: ["a raven feather, torchberries and glowstone dust make a magic map focus. put paper all round it for a magic map, which marks the places worth finding."]
+	quest.6BE9B113FF0862DF.title: "I Can See Forever"
 	quest.6BEA8E2C245BD75A.quest_desc: ["opens suit modules, the exosuit frames and the charging gantry. leans on electricity ii. proven by a powered suit that does its work. dressing up, but with engineering. librarians sell it."]
 	quest.6BEA8E2C245BD75A.title: "Exosuits Treatise"
 	quest.6C59433EECF6DB4E.quest_desc: ["each &6&lcrystal bank&r block holds one xp container, and banks touching join into one node on the run, standing at their common level. a fuller vial gives to an emptier one. attuned machines draw their upkeep from the bank, and from a holder or wire touching them, rather than from whoever is nearby; below a minimum run level an attunement just goes quiet, and nothing is lost."]
@@ -1464,6 +1480,8 @@
 	quest.716204AE134027F8.title: "Rust and Bad Temper"
 	quest.71BA803B623A9AA9.quest_desc: ["a &6&lfusion chamber&r holds a plasma loop. hydrogen goes in and helium comes out of the same port. &c&oa heat source above ignition beside it, such as a star burner, lights it while its magnet field is powered from an extra high voltage line.&r lit, it heats the block it faces and leaves no waste but helium. needs &d&o&nnuclear treatise ii&r at the engineering table." "" "warning: notice what the magnets are doing before the plasma is lit. &c&olosing the field while lit wears the wall until it bursts.&r" "" "field coils joined in a ring round the chamber, eight or more, make the magnet field. &c&othe radius of the ring sets field power, burn rate and hold time.&r"]
 	quest.71BA803B623A9AA9.title: "A Held Star"
+	quest.71E98782A267F7BA.quest_desc: ["the alpha yeti has a cave in the snowy forest. beating it lets you stand the cold of the glacier."]
+	quest.71E98782A267F7BA.title: "Alpha Fur"
 	quest.71F23EC0CC6438C8.quest_desc: ["beat the slag out of a hot bloom at an anvil or smithing table: light and heavy blows, turn it, and finish. heavy blows split the piece, and each reheat loses iron as scale. a hearth keeps it warm. it is a lot of hitting with a lot of rules."]
 	quest.71F23EC0CC6438C8.title: "Wrought Iron"
 	quest.7214DAC1E7B2AD0B.quest_desc: ["a spring or steam &6&llauncher&r throws shells and rockets. the fuse pressed into a shell decides when it goes off: a delay, an impact, an inertia or a proximity fuse, shaped at a part bench. needs guns &d&o&ntreatise i&r." "" "&c&oexplosives hurt whoever stands next to them.&r that includes you, and you were standing next to you."]
@@ -1557,6 +1575,8 @@
 	quest.788765E6FD9E15ED.title: "Modifiers"
 	quest.788E1A7BF5A5DCE5.quest_desc: ["a &6&lscram trip&r, with a bimetallic strip, drops all rods when the core gets too hot. build it into the shell. think of it as the emergency brake you hope to never admire. reflectors bounce neutrons back in, and the coolant port can go anywhere in the shell."]
 	quest.788E1A7BF5A5DCE5.title: "Scram Trip"
+	quest.78B53528F4FB3C24.quest_desc: ["the naga circles a walled courtyard in the forest. beating it opens the lich's tower."]
+	quest.78B53528F4FB3C24.title: "Even the Scales"
 	quest.78DDBFB84F6C8568.quest_desc: ["each essentia crystal is a brewing stand ingredient too. on the alchemy map it walks toward the node of its own effect."]
 	quest.78DDBFB84F6C8568.title: "Crystals in the Pot"
 	quest.791159D451BAB90E.quest_desc: ["an instrument that reads how a craft is flying: altitude, airspeed, pitch, roll and the rest, handed to a controller. it is made at the engineering table under the propellers &d&o&ntreatise&r. mount it on a machine casing or a controller aboard the vehicle and link it up. the craft finally gets to say how it is doing."]
@@ -1577,6 +1597,8 @@
 	quest.79BDA124A0641476.title: "A Dish for an Order"
 	quest.79C49BBA8937EC4D.quest_desc: ["use the pot on a block and the dish is set down there as a feast, leaving the pot empty. breaking a feast nobody has touched gives the dish back whole."]
 	quest.79C49BBA8937EC4D.title: "A Feast Set Down"
+	quest.79D7B04DF40B1D3D.quest_desc: ["the aurora palace stands on the glacier, with the snow queen at the top."]
+	quest.79D7B04DF40B1D3D.title: "Clear Skies"
 	quest.79FDC13FE72AC335.quest_desc: ["netherite melts at &b2600 tu&r, hotter than any fuel fire. notice that the hearth wears at high heat; a lining helps. even bricks get tired."]
 	quest.79FDC13FE72AC335.title: "Hotter Still"
 	quest.7A077FE5D85A30D8.quest_desc: ["mince packs into a rod. shape minced raw meat at the prep table, where the mince of one whole meat makes one, or roll raw meat in the rolling mill. each meat gives its own &6&lsausage&r." "" "notice that it is raw until you cook it."]
@@ -1620,10 +1642,14 @@
 	quest.7C09330719AB9F2E.title: "Nuclear Foci"
 	quest.7C10A82D44D528C4.quest_desc: ["the research asks for brass first, and feedback's brass counts. if it does not notice, drop the ingot and pick it up again. then an iron ingot in the magic crucible becomes &6&lthaumium&r, and the artifice side of the book opens up." "" "you can also mix it molten, in feedback's crucible, from iron and two essentias. jei has the window."]
 	quest.7C10A82D44D528C4.title: "Thaumium"
+	quest.7C4CC2639C993CDD.quest_desc: ["the lich waits at the top of its tower. beat it and three ways open: the swamp, the dark forest and the snowy forest. take them in any order."]
+	quest.7C4CC2639C993CDD.title: "Bring Out Your Dead"
 	quest.7CBA086F31F8CD09.quest_desc: ["a temple in the clouds, held by the valkyries. their queen wants proof that you beat the others first."]
 	quest.7CBA086F31F8CD09.title: "The Silver Dungeon"
 	quest.7D0106CA2B287909.quest_desc: ["galvanic cells that touch join into a bank. stacked is series and raises voltage; side by side is parallel and raises current. a cell placed looking up is reversed and subtracts, which is rarely what you wanted. pool them and notice how many it takes to climb a band."]
 	quest.7D0106CA2B287909.title: "Cells Joined"
+	quest.7D50F774F6E0C12E.quest_desc: ["the ur-ghast floats over the dark tower, in the middle of the dark forest. kill the small ghastlings near a ghast trap to charge it, then set it off to pull the big one down."]
+	quest.7D50F774F6E0C12E.title: "Tears of Fire"
 	quest.7DAA7B9B75F85D4B.quest_desc: ["some gun affixes work on the target, not the holder. Wearying, Corrosive, Barbed, Rending and Blighted put an effect on what a bullet strikes. Storm-Charged shots hurt the enemies near the one struck, and Executing finishes an enemy that is low on health."]
 	quest.7DAA7B9B75F85D4B.title: "Gun Hit Effects"
 	quest.7DC03331E52B416A.quest_desc: ["a nether star set against a vessel heats it for as long as the star lasts, hotter than an arc can hold. it cannot be turned off or dimmed, and it decays over about twenty hours of loaded time. needs &d&o&nnuclear treatise ii&r at the engineering table." "" "&c&owarning: taking the star back out burns the hand.&r think before you seat it."]

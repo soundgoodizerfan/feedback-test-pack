@@ -22,7 +22,7 @@
 			}
 			]
 			x: 0.0d
-			y: 4.6d
+			y: 8.0d
 		}
 		{
 			dependencies: ["321A702C94A1FE7D"]
@@ -36,7 +36,7 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 8.0d
 		}
 		{
 			dependencies: ["19A3CDDBE4EC0159"]
@@ -51,7 +51,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 9.2d
 		}
 		{
 			dependencies: ["19A3CDDBE4EC0159"]
@@ -66,7 +66,7 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 8.0d
 		}
 		{
 			dependencies: ["321A702C94A1FE7D"]
@@ -80,7 +80,7 @@
 			}
 			]
 			x: 1.5d
-			y: 6.9d
+			y: 10.3d
 		}
 		{
 			dependencies: ["3D7E93EB1DAB5845"]
@@ -97,7 +97,7 @@
 			}
 			]
 			x: 3.0d
-			y: 6.9d
+			y: 10.3d
 		}
 		{
 			dependencies: ["321A702C94A1FE7D"]
@@ -114,7 +114,7 @@
 			}
 			]
 			x: 1.5d
-			y: 8.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["13CC4AB40EE3F3EE"]
@@ -131,7 +131,7 @@
 			}
 			]
 			x: 3.0d
-			y: 8.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["321A702C94A1FE7D"]
@@ -148,7 +148,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 6.9d
 		}
 		{
 			dependencies: ["716204AE134027F8"]
@@ -165,7 +165,7 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 6.9d
 		}
 		{
 			dependencies: ["716204AE134027F8"]
@@ -182,7 +182,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 5.8d
 		}
 		{
 			dependencies: ["716204AE134027F8"]
@@ -199,7 +199,7 @@
 			}
 			]
 			x: 3.0d
-			y: 1.1d
+			y: 4.6d
 		}
 		{
 			dependencies: ["50EBE2C4154AD6B5"]
@@ -214,7 +214,7 @@
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3055DB39A6AE9050"]
@@ -237,7 +237,7 @@
 			}
 			]
 			x: 6.0d
-			y: 4.6d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3055DB39A6AE9050"]
@@ -260,7 +260,7 @@
 			}
 			]
 			x: 6.0d
-			y: 5.8d
+			y: 9.2d
 		}
 		{
 			dependencies: ["3055DB39A6AE9050"]
@@ -283,7 +283,7 @@
 			}
 			]
 			x: 6.0d
-			y: 3.4d
+			y: 6.9d
 		}
 		{
 			dependencies: ["3055DB39A6AE9050"]
@@ -306,7 +306,7 @@
 			}
 			]
 			x: 6.0d
-			y: 6.9d
+			y: 10.3d
 		}
 		{
 			dependencies: ["3055DB39A6AE9050"]
@@ -329,7 +329,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 5.8d
 		}
 		{
 			dependencies: ["3055DB39A6AE9050"]
@@ -352,7 +352,7 @@
 			}
 			]
 			x: 6.0d
-			y: 8.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["3055DB39A6AE9050"]
@@ -375,7 +375,7 @@
 			}
 			]
 			x: 6.0d
-			y: 1.1d
+			y: 4.6d
 		}
 		{
 			dependencies: ["3055DB39A6AE9050"]
@@ -398,7 +398,7 @@
 			}
 			]
 			x: 6.0d
-			y: 9.2d
+			y: 12.6d
 		}
 		{
 			dependencies: ["627EAC51048A2E12" "252231A436A83BBD" "3FA022CA8FCDC251" "24E379540688CCDC" "77225C0EDB67F516" "11229CDA5F4DE325" "1D80FB826006E4B0"]
@@ -415,7 +415,7 @@
 			}
 			]
 			x: 7.5d
-			y: 4.6d
+			y: 8.0d
 		}
 		{
 			dependencies: ["321A702C94A1FE7D"]
@@ -432,7 +432,7 @@
 			}
 			]
 			x: 1.5d
-			y: 0.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["6485E00CE192E1A7"]
@@ -449,7 +449,7 @@
 			}
 			]
 			x: 3.0d
-			y: 0.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["724544C031F5485A"]
@@ -466,7 +466,7 @@
 			}
 			]
 			x: 4.5d
-			y: 0.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["7CBA086F31F8CD09"]
@@ -483,7 +483,228 @@
 			}
 			]
 			x: 6.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["321A702C94A1FE7D"]
+			icon: { id: "twilightforest:twilight_portal_miniature_structure" }
+			id: "0CFADBA93E2D0AF2"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:root"
+				criterion: ""
+				id: "7941D50EDD605F3F"
+				type: "advancement"
+			}
+			]
+			x: 1.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["0CFADBA93E2D0AF2"]
+			icon: { id: "twilightforest:magic_map" }
+			id: "6BE9B113FF0862DF"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:magic_map"
+				criterion: ""
+				id: "74441235F95F5EA8"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["0CFADBA93E2D0AF2"]
+			icon: { id: "twilightforest:naga_trophy" }
+			id: "78B53528F4FB3C24"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_naga"
+				criterion: ""
+				id: "3C954D69E89B70B3"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["78B53528F4FB3C24"]
+			icon: { id: "twilightforest:lich_trophy" }
+			id: "7C4CC2639C993CDD"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_lich"
+				criterion: ""
+				id: "572AE60BDCBA8821"
+				type: "advancement"
+			}
+			]
+			x: 4.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["7C4CC2639C993CDD"]
+			icon: { id: "twilightforest:meef_stroganoff" }
+			id: "0EAC6507D4D968C6"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_labyrinth"
+				criterion: ""
+				id: "2C6FD8C45C20773F"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["0EAC6507D4D968C6"]
+			icon: { id: "twilightforest:hydra_trophy" }
+			id: "28418B64E68EBEE9"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_hydra"
+				criterion: ""
+				id: "3899BABD1A72B16B"
+				type: "advancement"
+			}
+			]
+			x: 7.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["7C4CC2639C993CDD"]
+			icon: { id: "twilightforest:trophy_pedestal" }
+			id: "049430C30822E6F4"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_trophy_pedestal"
+				criterion: ""
+				id: "5B0B79A28A14BD45"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["049430C30822E6F4"]
+			icon: { id: "twilightforest:knight_phantom_trophy" }
+			id: "52965CEA043AAE82"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_knights"
+				criterion: ""
+				id: "2FFB5258F3B3A820"
+				type: "advancement"
+			}
+			]
+			x: 7.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["52965CEA043AAE82"]
+			icon: { id: "twilightforest:ur_ghast_trophy" }
+			id: "7D50F774F6E0C12E"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_ur_ghast"
+				criterion: ""
+				id: "41E941C2A9060346"
+				type: "advancement"
+			}
+			]
+			x: 9.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["7C4CC2639C993CDD"]
+			icon: { id: "twilightforest:alpha_yeti_fur" }
+			id: "71E98782A267F7BA"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_yeti"
+				criterion: ""
+				id: "209AA55AB39EB1E6"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["71E98782A267F7BA"]
+			icon: { id: "twilightforest:snow_queen_trophy" }
+			id: "79D7B04DF40B1D3D"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_glacier"
+				criterion: ""
+				id: "409F3EC43A557402"
+				type: "advancement"
+			}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28418B64E68EBEE9" "7D50F774F6E0C12E" "79D7B04DF40B1D3D"]
+			icon: { id: "twilightforest:uberous_soil" }
+			id: "281701A7AE87CBB3"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_merge"
+				criterion: ""
+				id: "6D5286B409039B83"
+				type: "advancement"
+			}
+			]
+			x: 10.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["281701A7AE87CBB3"]
+			icon: { id: "twilightforest:lamp_of_cinders" }
+			id: "46F05E247645914D"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "twilightforest:progress_troll"
+				criterion: ""
+				id: "355044CE408AB7E9"
+				type: "advancement"
+			}
+			]
+			x: 12.0d
+			y: 1.1d
 		}
 		{
 			dependencies: ["321A702C94A1FE7D"]
@@ -500,7 +721,7 @@
 			}
 			]
 			x: 1.5d
-			y: 10.3d
+			y: 13.8d
 		}
 		{
 			dependencies: ["032BA513EEE94F1C"]
@@ -517,7 +738,7 @@
 			}
 			]
 			x: 3.0d
-			y: 10.3d
+			y: 13.8d
 		}
 		{
 			dependencies: ["554D2D4353A4A932"]
@@ -534,7 +755,7 @@
 			}
 			]
 			x: 4.5d
-			y: 10.3d
+			y: 13.8d
 		}
 		{
 			dependencies: ["06273966B3068921"]
@@ -551,7 +772,7 @@
 			}
 			]
 			x: 6.0d
-			y: 10.3d
+			y: 13.8d
 		}
 	]
 }

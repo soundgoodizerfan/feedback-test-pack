@@ -122,7 +122,7 @@ hash = "5cf1290ecebcc4661cda1d76c0f4806b70a837f48178d648552bd4edaa91ca69"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/world.snbt"
-hash = "0c453fdbc13caf2be102256d26991133eaf1b770b5e483e757557487e4d78634"
+hash = "7a9cd5bfd4312287ce82463dd2eec600320491c24ea43db260c25eac3e9db216"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -130,7 +130,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "aa11d4ddca53a319f8d39c0192032d537781c00926837f1eea6fb7e59b485399"
+hash = "129e41842801c1423d9a8d7fecef3c97072cf535fcb844f958f4421581547f56"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
@@ -781,6 +781,11 @@ metafile = true
 [[files]]
 file = "mods/thaumic-tracker.pw.toml"
 hash = "571c56d0ac0f542ca1c9b8d07691311469ba0bf01ae4f3b49b30b0fb8a8e0ed8"
+metafile = true
+
+[[files]]
+file = "mods/the-twilight-forest.pw.toml"
+hash = "9088f93a00bc3242f0239a7115bdcbc4480e19c6120f5396fb3af27d77abda3e"
 metafile = true
 
 [[files]]
