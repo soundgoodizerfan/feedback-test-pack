@@ -1,0 +1,409 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "thaumaturge"
+	group: "50E3F5E4803DB84E"
+	icon: { id: "thaumaturge:thaumonomicon" }
+	id: "01F50D278A67985C"
+	images: [ ]
+	order_index: 29
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["12E4D5B6A2AE56B2"]
+			icon: { id: "thaumaturge:salis_mundus" }
+			id: "40C8D4BA2895DAF5"
+			shape: "circle"
+			tasks: [
+			{
+				id: "3ABA5E55A537CAAA"
+				item: { count: 1, id: "thaumaturge:salis_mundus" }
+				type: "item"
+			}
+			]
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["40C8D4BA2895DAF5"]
+			icon: { id: "thaumaturge:thaumonomicon" }
+			id: "301FB3BC0DB687CA"
+			shape: "circle"
+			tasks: [
+			{
+				id: "7FE27EB09FBD5248"
+				item: { count: 1, id: "thaumaturge:thaumonomicon" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["301FB3BC0DB687CA"]
+			icon: { id: "thaumaturge:thaumometer" }
+			id: "044827E72CEA0B40"
+			shape: "circle"
+			tasks: [
+			{
+				id: "68CB56E7A58D7532"
+				item: { count: 1, id: "thaumaturge:arcane_workbench" }
+				type: "item"
+			}
+			{
+				id: "2C3006015D5F2333"
+				item: { count: 1, id: "thaumaturge:thaumometer" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["044827E72CEA0B40"]
+			icon: { id: "thaumaturge:research_table" }
+			id: "113923B34E7E588D"
+			shape: "circle"
+			tasks: [
+			{
+				id: "756DF06F7F1D69A5"
+				item: { count: 1, id: "thaumaturge:scribing_tools" }
+				type: "item"
+			}
+			{
+				id: "39679DD4D47EF6D0"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["113923B34E7E588D" "558657879EC52D94"]
+			icon: { id: "thaumaturge:crucible" }
+			id: "42A841944C2CCD58"
+			shape: "circle"
+			tasks: [
+			{
+				id: "03C4AC4A39A5555A"
+				item: { count: 1, id: "thaumaturge:crucible" }
+				type: "item"
+			}
+			{
+				id: "182AD6983F22122F"
+				item: { count: 1, id: "thaumaturge:nitor_yellow" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["42A841944C2CCD58"]
+			icon: { id: "thaumaturge:ingot_thaumium" }
+			id: "7C10A82D44D528C4"
+			shape: "circle"
+			tasks: [
+			{
+				id: "21065BFC59EB6747"
+				item: { count: 1, id: "thaumaturge:ingot_thaumium" }
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["42A841944C2CCD58"]
+			icon: { id: "thaumaturge:wand" }
+			id: "1066BD86563133F1"
+			shape: "circle"
+			tasks: [
+			{
+				id: "0E01F74D8A3BE127"
+				item: { count: 1, id: "thaumaturge:wand" }
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["1066BD86563133F1"]
+			icon: { id: "thaumaturge:focus_1" }
+			id: "6E572FDF9F443658"
+			shape: "circle"
+			tasks: [
+			{
+				id: "3AA232F3245E5552"
+				item: { count: 1, id: "thaumaturge:focus_1" }
+				type: "item"
+			}
+			{
+				id: "51B1B4CFBE085F04"
+				item: { count: 1, id: "thaumaturge:focal_manipulator" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["7C10A82D44D528C4"]
+			icon: { id: "thaumaturge:smelter_basic" }
+			id: "3F758E1C3C4865AA"
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "07CE164FF059B218"
+				item: { count: 1, id: "thaumaturge:smelter_basic" }
+				type: "item"
+			}
+			{
+				id: "2950D08367438350"
+				item: { count: 1, id: "thaumaturge:alembic" }
+				type: "item"
+			}
+			{
+				id: "61F62C840B8FEBA6"
+				item: { count: 1, id: "thaumaturge:jar_normal" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["3F758E1C3C4865AA"]
+			icon: { id: "thaumaturge:infusion_matrix" }
+			id: "30799D8954804D28"
+			shape: "circle"
+			tasks: [
+			{
+				id: "6DEC405D6696D85A"
+				item: { count: 1, id: "thaumaturge:infusion_matrix" }
+				type: "item"
+			}
+			{
+				id: "66D759227DE8414C"
+				item: { count: 1, id: "thaumaturge:pedestal_arcane" }
+				count: 5L
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["30799D8954804D28" "6E572FDF9F443658"]
+			icon: { id: "thaumaturge:mind_clockwork" }
+			id: "6D304A353B36F3BA"
+			shape: "circle"
+			tasks: [
+			{
+				id: "1429C8F247B79D90"
+				item: { count: 1, id: "thaumaturge:mind_clockwork" }
+				type: "item"
+			}
+			]
+			x: 12.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["6E572FDF9F443658" "7C10A82D44D528C4"]
+			icon: { id: "thaumaturge:ingot_void" }
+			id: "2028144E48BDBAEE"
+			shape: "circle"
+			tasks: [
+			{
+				id: "57AC23008CD48E66"
+				item: { count: 1, id: "thaumaturge:curio_rites" }
+				type: "item"
+			}
+			{
+				id: "4B04D46A681D2F22"
+				item: { count: 1, id: "thaumaturge:ingot_void" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30799D8954804D28"]
+			icon: { id: "thaumaturge:eldritch_eye" }
+			id: "33ABAB4A7FB64F0A"
+			shape: "circle"
+			tasks: [
+			{
+				id: "04EB5D663AC998C2"
+				item: { count: 1, id: "thaumaturge:eldritch_eye" }
+				count: 4L
+				type: "item"
+			}
+			{
+				id: "1FB079C949A2C2F3"
+				type: "checkmark"
+			}
+			]
+			x: 12.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["6E572FDF9F443658"]
+			icon: { id: "feedback:vis_coil" }
+			id: "0911B5BD34011BE8"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0BF062B5748E8F7F"
+				item: { count: 1, id: "feedback:vis_coil" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["0911B5BD34011BE8"]
+			icon: { id: "feedback:vis_tap" }
+			id: "437513F68489B775"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0A338FDB6025510E"
+				item: { count: 1, id: "feedback:vis_tap" }
+				type: "item"
+			}
+			]
+			x: 12.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["7C10A82D44D528C4"]
+			icon: { id: "feedback:aura_sensor" }
+			id: "1B8CB0A41F4AC83A"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3A74B55460381ACD"
+				item: { count: 1, id: "feedback:aura_sensor" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["3F758E1C3C4865AA"]
+			icon: { id: "feedback:essentia_adapter" }
+			id: "3F60BA8D27ACE616"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "7DA9BFD1A401A14B"
+				item: { count: 1, id: "feedback:essentia_adapter" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["3F758E1C3C4865AA"]
+			icon: { id: "feedback:essentia_vent" }
+			id: "2B9AA1F5DF1C9C5B"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "15D3C04C52C6D82A"
+				item: { count: 1, id: "feedback:essentia_vent" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["3F758E1C3C4865AA"]
+			icon: { id: "feedback:taint_glaze" }
+			id: "6929599BFFB00AFB"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "15535F3C4366BB10"
+				item: { count: 1, id: "feedback:taint_glaze" }
+				type: "item"
+			}
+			{
+				id: "0EE9F4C2D634CED8"
+				item: { count: 1, id: "feedback:scrubbing_bed" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 5.8d
+		}
+		{
+			dependencies: ["40C8D4BA2895DAF5" "6AA47E0C6C42F0AF"]
+			icon: { id: "feedback:brewing_stand" }
+			id: "78DDBFB84F6C8568"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "50A196984D9D6CEC"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["7C10A82D44D528C4"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "6AB3C6DB45B0AFDB"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "12D7791069CA1312"
+				type: "checkmark"
+			}
+			]
+			x: 9.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["30799D8954804D28"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "179B7864535D3B8A"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3369BB64C076E816"
+				type: "checkmark"
+			}
+			]
+			x: 12.0d
+			y: 2.3d
+		}
+	]
+}

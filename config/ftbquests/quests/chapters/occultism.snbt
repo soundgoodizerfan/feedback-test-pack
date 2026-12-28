@@ -13,9 +13,7 @@
 			dependencies: ["12E4D5B6A2AE56B2"]
 			icon: { id: "occultism:dictionary_of_spirits" }
 			id: "1BE0845514AE19D1"
-			optional: true
-			size: 1.80d
-			shape: "octagon"
+			shape: "circle"
 			tasks: [
 			{
 				id: "3DD4DB5BF2080EBB"
@@ -24,10 +22,221 @@
 			}
 			]
 			x: 0.0d
-			y: 3.4d
+			y: 2.3d
 		}
 		{
 			dependencies: ["1BE0845514AE19D1"]
+			icon: { id: "occultism:datura" }
+			id: "68AFCE05DD65935A"
+			shape: "circle"
+			tasks: [
+			{
+				id: "73079DAE4261823C"
+				item: { count: 1, id: "occultism:datura" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["68AFCE05DD65935A" "6EB3711E876C19F1"]
+			icon: { id: "minecraft:flint_and_steel" }
+			id: "2896CC63FCA05481"
+			shape: "circle"
+			tasks: [
+			{
+				id: "473978AB171628B3"
+				item: { count: 1, id: "occultism:otherstone" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["2896CC63FCA05481"]
+			icon: { id: "occultism:chalk_white" }
+			id: "26D2A071D5D2E1F7"
+			shape: "circle"
+			tasks: [
+			{
+				id: "2EC2772136753B40"
+				item: { count: 1, id: "occultism:chalk_white" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["26D2A071D5D2E1F7"]
+			icon: { id: "occultism:golden_sacrificial_bowl" }
+			id: "63E0CA921DC068D4"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				id: "5B6B8FCFB802AF15"
+				item: { count: 1, id: "occultism:golden_sacrificial_bowl" }
+				type: "item"
+			}
+			{
+				id: "3D57713718DE3EB9"
+				item: { count: 1, id: "occultism:sacrificial_bowl" }
+				count: 4L
+				type: "item"
+			}
+			{
+				advancement: "occultism:occultism/summon_foliot_crusher"
+				criterion: ""
+				id: "6A1CEFF1265A0D43"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["63E0CA921DC068D4"]
+			icon: { id: "occultism:familiar_ring" }
+			id: "36CD4C2F8EB8B4C1"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				id: "5617698F61E48B11"
+				item: { count: 1, id: "occultism:chalk_gold" }
+				type: "item"
+			}
+			{
+				advancement: "occultism:occultism/familiar/root"
+				criterion: ""
+				id: "6DD5AEA749B62E32"
+				type: "advancement"
+			}
+			]
+			x: 7.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["36CD4C2F8EB8B4C1"]
+			icon: { id: "occultism:chalk_purple" }
+			id: "5CEF6D7F9407522E"
+			shape: "circle"
+			tasks: [
+			{
+				id: "1731FDFB46AB0EB7"
+				item: { count: 1, id: "occultism:chalk_purple" }
+				type: "item"
+			}
+			]
+			x: 9.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["5CEF6D7F9407522E"]
+			icon: { id: "occultism:chalk_lime" }
+			id: "59405BBEF7E67738"
+			shape: "circle"
+			tasks: [
+			{
+				id: "6E526CF5FC8B24DF"
+				item: { count: 1, id: "occultism:chalk_lime" }
+				type: "item"
+			}
+			{
+				id: "0AA7038F03C26018"
+				item: { count: 1, id: "occultism:chalk_light_gray" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["59405BBEF7E67738"]
+			icon: { id: "occultism:iesnium_ingot" }
+			id: "4FE0CA20F49901C9"
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "09700EC55C16038D"
+				item: { count: 1, id: "occultism:otherworld_goggles" }
+				type: "item"
+			}
+			{
+				id: "2FCE62D4A979FCE7"
+				item: { count: 1, id: "occultism:infused_pickaxe" }
+				type: "item"
+			}
+			{
+				id: "021B6389411B924B"
+				item: { count: 1, id: "occultism:iesnium_ingot" }
+				type: "item"
+			}
+			]
+			x: 12.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["59405BBEF7E67738"]
+			icon: { id: "occultism:storage_controller" }
+			id: "1CDC2A280CFC37AB"
+			shape: "circle"
+			tasks: [
+			{
+				id: "2A6575936FCCA9A4"
+				item: { count: 1, id: "occultism:storage_controller" }
+				type: "item"
+			}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FE0CA20F49901C9"]
+			icon: { id: "occultism:dimensional_mineshaft" }
+			id: "6774BD3E7D9556B5"
+			shape: "circle"
+			tasks: [
+			{
+				id: "46567F8B95028350"
+				item: { count: 1, id: "occultism:dimensional_mineshaft" }
+				type: "item"
+			}
+			{
+				id: "44F90D4EC116058B"
+				item: { count: 1, id: "occultism:miner_foliot_unspecialized" }
+				type: "item"
+			}
+			]
+			x: 13.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["4FE0CA20F49901C9"]
+			icon: { id: "occultism:chalk_red" }
+			id: "290A5718BB0EB147"
+			shape: "circle"
+			tasks: [
+			{
+				id: "705D212B9A678BB5"
+				item: { count: 1, id: "occultism:afrit_essence" }
+				type: "item"
+			}
+			{
+				id: "6843591A9DAD90E4"
+				item: { count: 1, id: "occultism:chalk_red" }
+				type: "item"
+			}
+			]
+			x: 13.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["1CDC2A280CFC37AB"]
 			icon: { id: "feedback:matrix_tally" }
 			id: "473BEA0DC0A7AD3D"
 			optional: true
@@ -40,11 +249,11 @@
 				type: "item"
 			}
 			]
-			x: 1.5d
-			y: 3.4d
+			x: 13.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["1BE0845514AE19D1"]
+			dependencies: ["4FE0CA20F49901C9"]
 			icon: { id: "feedback:resonator_crystal" }
 			id: "3BF772D0EB6FB330"
 			optional: true
@@ -56,11 +265,11 @@
 				type: "checkmark"
 			}
 			]
-			x: 1.5d
-			y: 4.6d
+			x: 13.5d
+			y: 1.1d
 		}
 		{
-			dependencies: ["1BE0845514AE19D1" "5D7FEC27507D5AD7"]
+			dependencies: ["290A5718BB0EB147" "5D7FEC27507D5AD7"]
 			icon: { id: "feedback:binding_brazier" }
 			id: "626231AFF3BA2406"
 			optional: true
@@ -73,11 +282,11 @@
 				type: "item"
 			}
 			]
-			x: 1.5d
+			x: 15.0d
 			y: 2.3d
 		}
 		{
-			dependencies: ["1BE0845514AE19D1"]
+			dependencies: ["4FE0CA20F49901C9"]
 			icon: { id: "feedback:hafted_tool" }
 			id: "2C5CEEB3B7CAC1AE"
 			optional: true
@@ -89,8 +298,8 @@
 				type: "checkmark"
 			}
 			]
-			x: 1.5d
-			y: 5.8d
+			x: 13.5d
+			y: 4.6d
 		}
 		{
 			dependencies: ["1BE0845514AE19D1"]
@@ -106,10 +315,10 @@
 			}
 			]
 			x: 1.5d
-			y: 1.1d
+			y: 3.4d
 		}
 		{
-			dependencies: ["1BE0845514AE19D1" "7523352D731BEC90"]
+			dependencies: ["290A5718BB0EB147" "7523352D731BEC90"]
 			icon: { id: "feedback:demon_core" }
 			id: "2911BCC4207ECFA7"
 			optional: true
@@ -122,11 +331,11 @@
 				type: "item"
 			}
 			]
-			x: 1.5d
-			y: 6.9d
+			x: 15.0d
+			y: 3.4d
 		}
 		{
-			dependencies: ["1BE0845514AE19D1" "6AA47E0C6C42F0AF"]
+			dependencies: ["68AFCE05DD65935A" "6AA47E0C6C42F0AF"]
 			icon: { id: "feedback:brewing_stand" }
 			id: "6CF502BD9EF3BF41"
 			optional: true
@@ -138,8 +347,8 @@
 				type: "checkmark"
 			}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: 3.0d
+			y: 3.4d
 		}
 	]
 }

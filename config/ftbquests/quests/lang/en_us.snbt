@@ -3,11 +3,13 @@
 	chapter.0004F753021F792F.title: "&#EAA842Machine Shop&r"
 	chapter.01444FD66C887136.subtitle: "Some rocks give off more than heat."
 	chapter.01444FD66C887136.title: "&#EAA842Radiation&r"
+	chapter.01F50D278A67985C.subtitle: "Vis, essentia and research"
+	chapter.01F50D278A67985C.title: "&#B084F5Thaumaturge&r"
 	chapter.04A46C02458195AF.subtitle: "Bodies, camps and hands"
 	chapter.04A46C02458195AF.title: "&#52B788Survival&r"
 	chapter.04AD47A849CCDEE3.subtitle: "Armor, packs, suits, robots and the tables that build them."
 	chapter.04AD47A849CCDEE3.title: "&#E76F51Gear&r"
-	chapter.0F060B9E16F27A6C.subtitle: "Brewing, experience, enchanting and Thaumaturge"
+	chapter.0F060B9E16F27A6C.subtitle: "Brewing, experience and enchanting"
 	chapter.0F060B9E16F27A6C.title: "&#B084F5Magic and Experience&r"
 	chapter.0F992F6BBD0E4A5B.subtitle: "A push you can carry along a wire."
 	chapter.0F992F6BBD0E4A5B.title: "&#EAA842Electricity&r"
@@ -126,6 +128,8 @@
 	quest.03A6C41AA6A9D939.title: "Gem Dust"
 	quest.03C84BB7A2AA55B0.quest_desc: ["make your first tool or part out of stainless steel, nickel, chromium, aluminum, titanium, tungsten, a carbide, cermet, netherite, osmium or their alloys. yes, that is a long list." "" "fission opens here, and space, by way of a telescope sighting of a planet. &d&o&ntreatises&r name the age their types belong to, but reading is never gated by age."]
 	quest.03C84BB7A2AA55B0.title: "Alloy Age"
+	quest.044827E72CEA0B40.quest_desc: ["more dust on a crafting table makes the &6&larcane workbench&r, and the workbench makes a &6&lthaumometer&r. point it at blocks, items and creatures to learn the aspects in them. that is where research points come from." "" "nearly every feedback item can be scanned too, and a tool with a different head counts as a new thing to scan."]
+	quest.044827E72CEA0B40.title: "Look at Everything"
 	quest.0470E3A528188890.quest_desc: ["a sourcelink that runs on heat and takes the volcanic one's place. heat it as you would a vessel and set a crystal in by hand, such as a source gem; an empty hand takes it back. &c&oheat leaving through its open faces makes source for jars nearby, so water or ice against it helps and hot country hurts.&r touching sourcelinks are one body, and a wide slab does better than a lump." "" "warning: a crystal run too hot cracks, gives less, and crumbles when taken out."]
 	quest.0470E3A528188890.title: "Thermal Sourcelink"
 	quest.04B72CACE79DA952.quest_desc: ["a furnace that cannot overheat, made for tempering. the calm one in the family."]
@@ -183,8 +187,8 @@
 	quest.08CD5BC477FFA52A.title: "Ledger Board"
 	quest.09030A2B4D02A481.quest_desc: ["the graphical desktop is no longer built in: it is installed from a Desktop Blob Disk. the disk is researched at the research table, with a lectern as its about item. every other blob disk needs the desktop before it will run. its one file manager, files, browses the same folders as the terminal, from /: pick a row, right-click to copy or move it, then paste it into another folder, or click a drive icon to look inside that bay."]
 	quest.09030A2B4D02A481.title: "A Place to Put Things"
-	quest.0911B5BD34011BE8.quest_desc: ["thaumaturge. fine wire of copper, silver or gold wound on a steel core around a vis resonator. a recharge pedestal fills it with primal vis from the aura; the finer the conductor, the more it holds. made at the arcane workbench once its thaumonomicon research is done."]
-	quest.0911B5BD34011BE8.title: "Vis Coil (Thaumaturge)"
+	quest.0911B5BD34011BE8.quest_desc: ["fine wire of copper, silver or gold wound on a steel core around a vis resonator. a recharge pedestal fills it with primal vis from the aura; the finer the conductor, the more it holds. made at the arcane workbench once its thaumonomicon research is done."]
+	quest.0911B5BD34011BE8.title: "Vis Coil"
 	quest.09404C3359A8566E.quest_desc: ["point at any item and press r for how to make it, or u for what it is used in. if a vanilla recipe you remember does not work, look it up: it has probably moved."]
 	quest.09404C3359A8566E.title: "How Do I Make That"
 	quest.096CDFF9C8FDAAF5.quest_desc: ["a &6&lsawblade&r in the tool slot of an engineering table cuts a plain block into &6&lmote&rs, the pieces of finespace. motes let you build at a fraction of block size. go on, think small."]
@@ -261,6 +265,8 @@
 	quest.0FF745C3B7D24C21.title: "Soul Quench"
 	quest.1009C75C5968D50D.quest_desc: ["a shaft only carries work as far as the gears go, and gears have commitment issues. turn rotation into something that travels." "" "a &6&ldynamo&rtor is built from a frame, a winding, a core and a housing, and needs electricity &d&o&ntreatise ii&r. sneak-right-click it with an empty hand to switch between generator and motor."]
 	quest.1009C75C5968D50D.title: "Dynamo"
+	quest.1066BD86563133F1.quest_desc: ["before the book will talk about &6&lwand&rs you have to go as deep as the world goes, and as high. then it is two iron caps on a stick." "" "hold it up to pull vis out of the air, or point it at an aura node, which is much faster."]
+	quest.1066BD86563133F1.title: "First Wand"
 	quest.10732AAC89614078.quest_desc: ["&c&oa landing hurts everyone aboard like a fall of the speed change.&r a very hard one also shatters brittle blocks aboard, glass and panes first, anywhere on the craft rather than only where it touched. glass is lovely until it meets the ground."]
 	quest.10732AAC89614078.title: "Hard Landing"
 	quest.10781B34C3C24BC8.quest_desc: ["a rack has no item recipe of its own: draw it at the blueprint table, with a frame of rod stock and shelves of plate stock, and assemble it at the engineering table. the weaker of the two metals sets how much a bay bears, so a pretty frame on tin shelves is a tin rack." "" "each rack block is one bay, and racks touching join. &c&oa load hotter than the shelf stands wears it, and a frame that burns makes a rack that burns.&r"]
@@ -271,6 +277,8 @@
 	quest.10A4E51862D9F0AD.title: "A Fire You Can Read"
 	quest.11229CDA5F4DE325.quest_desc: ["a much larger desert pyramid. brush the suspicious sand inside to wake the ancient remnant."]
 	quest.11229CDA5F4DE325.title: "The Cursed Pyramid"
+	quest.113923B34E7E588D.quest_desc: ["put two wooden tables side by side and use &6&lscribing tools&r on one. here you combine aspects into new ones, and solve research notes by linking matching aspects across the page." "" "feedback has a &6&lresearch table&r of its own, for rites. same name, different table."]
+	quest.113923B34E7E588D.title: "Research Table"
 	quest.1175FDCBC833D14D.quest_desc: ["an iron ingot (cast iron) and an oxidizer give a clean bloom, which hammers out as wrought iron. stir gently."]
 	quest.1175FDCBC833D14D.title: "Puddling Furnace"
 	quest.11A62EE014C79BF5.quest_desc: ["a &6&lcoherer clapper&r taps a coherer open again after each spark, so you no longer have to. wire it in and notice what changes."]
@@ -338,8 +346,8 @@
 	quest.1743CB8B004AD83B.title: "Count the Fringes"
 	quest.177E4C1869F50C62.quest_desc: ["&c&orotten flesh is dangerous raw: it carries pathogens and toxin.&r salt it, dry it on a rack, then cook it, and it becomes &6&lbiltong&r, a poor but safe food. notice that it needs no hunting, which matters when the passive mobs do not come back. it is not good eating. it is eating."]
 	quest.177E4C1869F50C62.title: "Biltong"
-	quest.179B7864535D3B8A.quest_desc: ["thaumaturge. the infusion altar puts its tool enchantments on modular tools according to what the working heads dig. burrowing wants a pick or an axe, sounding a pick, arcing something that hits." "" "they stay Thaumaturge's own enchantments, not attunements. the altar does not care what you call the thing, only what it can do."]
-	quest.179B7864535D3B8A.title: "Infused Tools (Thaumaturge)"
+	quest.179B7864535D3B8A.quest_desc: ["the infusion altar puts its tool enchantments on modular tools according to what the working heads dig. burrowing wants a pick or an axe, sounding a pick, arcing something that hits." "" "they stay Thaumaturge's own enchantments, not attunements. the altar does not care what you call the thing, only what it can do."]
+	quest.179B7864535D3B8A.title: "Infused Tools"
 	quest.179BF7DF0CDC12D3.quest_desc: ["a lot of mods share this keyboard, and several want the same key. g and v are the worst. open options, controls, key binds, use the search box, and move what you care about before a fight teaches you." "" "worth finding first: parry, roll, the cast slots and the skill tree, all under feedback."]
 	quest.179BF7DF0CDC12D3.title: "Too Many Keys"
 	quest.182EF8362E87316D.quest_desc: ["with Apothic Enchanting, the table reads the shelves' Eterna, Quanta and Arcana. Eterna past 30 lifts how high a rite can go, Quanta widens the judging, Arcana lets a write run past capacity (overload still costs flaws). Clues show more of the aim. a filtering shelf of rites hides effects, and a library in the ring supplies rites."]
@@ -402,13 +410,13 @@
 	quest.1B658DC821789202.title: "Heat to Current"
 	quest.1B8B4D8305F1C1A7.quest_desc: ["three wood slabs over a crafting table over a block of iron make the table where complex things are assembled. tabs for crafting, fit, repair and &d&o&ntreatise&r; hand tools and fasteners go in the slots. a worn hafted-tool head can be mended with fewer ingots than a whole head, of its own material." "" "some builds need a &d&o&ntreatise&r held. without it they are missing, or offered only as a prototype, which is the table's way of being coy. a machine whose parts could never work together gives nothing either, such as a battery with two electrodes of the same metal."]
 	quest.1B8B4D8305F1C1A7.title: "Engineering Table"
-	quest.1B8CB0A41F4AC83A.quest_desc: ["thaumaturge. an instrument that reads the vis and flux of its chunk for a controller to act on. it mounts only on a machine casing or a controller. it watches and nothing more. made at the arcane workbench once its thaumonomicon research is done."]
-	quest.1B8CB0A41F4AC83A.title: "Aura Sensor (Thaumaturge)"
+	quest.1B8CB0A41F4AC83A.quest_desc: ["an instrument that reads the vis and flux of its chunk for a controller to act on. it mounts only on a machine casing or a controller. it watches and nothing more. made at the arcane workbench once its thaumonomicon research is done."]
+	quest.1B8CB0A41F4AC83A.title: "Aura Sensor"
 	quest.1BAA61B1CDF7452E.quest_desc: ["silica glass, a redstone chromium ingot and liquid teleportant at high heat make a pearl that is not from an enderman. the enderman was not consulted, and has not noticed."]
 	quest.1BAA61B1CDF7452E.title: "Synthetic Pearl"
 	quest.1BADC7C2557DDAA0.quest_desc: ["melt copper in a furnace with a casting basin right under it. with no mold in it the basin is an open pool: nine ingots' worth fills it, sets as a copper block, and the block crafts into ingots. sneak and right-click with an empty hand to knock it out." "" "once you own an ingot, press it into a clay blank on a casting table and you have an ingot mold, which takes one ingot at a time."]
 	quest.1BADC7C2557DDAA0.title: "Copper Ingot"
-	quest.1BE0845514AE19D1.quest_desc: ["&6&loccultism&r is chalk circles and the spirits you call into them, who then do your chores. its dictionary teaches it, so start there." "" "the rest of this chapter is what changes when it meets feedback."]
+	quest.1BE0845514AE19D1.quest_desc: ["&6&loccultism&r is chalk circles and the spirits you call into them, who then do your chores. break grass until it drops demon's dream seeds, and craft one with a book for the dictionary. it teaches the rest." "" "the big icons are the mod's own path. the small diamonds hanging off it are what feedback adds or changes."]
 	quest.1BE0845514AE19D1.title: "Occultism"
 	quest.1C0067045883D04D.quest_desc: ["get a &6&lpallet rack&r. hold calipers in your main hand and the rack in your off hand, then use them: bay strength and the heat its shelves stand are printed on it. a rack with stock in it cannot be taken apart, so empty it first."]
 	quest.1C0067045883D04D.title: "A Rack to Fill"
@@ -424,6 +432,8 @@
 	quest.1CB4576B1D85EA64.title: "Refrigeration"
 	quest.1CBF0FE52A1F501F.quest_desc: ["a pack worn on the back. its strap sets how much weight it carries before it slows you, so the strap has the final word."]
 	quest.1CBF0FE52A1F501F.title: "Backpack"
+	quest.1CDC2A280CFC37AB.quest_desc: ["one block that holds 128 kinds of item, 256000 in all, before any stabilizers. a djinni circle makes the matrix and a foliot circle makes the base. break it and it keeps what is inside." "" "probably the reason you came."]
+	quest.1CDC2A280CFC37AB.title: "Dimensional Storage"
 	quest.1D0C1024D1B4FF4A.quest_desc: ["sand melts if the fire is hot and the vessel holds. what it gives is clear. a beach, in essence, with a better attitude."]
 	quest.1D0C1024D1B4FF4A.title: "Melted Sand"
 	quest.1D14816FE224CAFE.quest_desc: ["the last stage runs in a reactor with an arc head against it, with redstone. hold it in a tank; it is what pays for every crossing. think of it as postage, but weirder."]
@@ -442,6 +452,8 @@
 	quest.1F1E5C095CE1A706.title: "Empty, Not Unoccupied"
 	quest.1F5041895CB19CA5.quest_desc: ["sneak and use to throw a potion. &c&owarning: fire and explosion potions act on you too.&r aim like you mean it, and stand like you doubt it."]
 	quest.1F5041895CB19CA5.title: "Splash"
+	quest.2028144E48BDBAEE.quest_desc: ["scan a crimson cultist, then find the book they carry. it leads to void seeds and void metal." "" "this side of the research gives you warp. some of it fades and some never does, and it gets strange. your call."]
+	quest.2028144E48BDBAEE.title: "The Crimson Rites"
 	quest.2081442F650E8803.quest_desc: ["the nine &6&lspirit crystals&r feed their elements, and some do more. &c&oinfernal burns hot and short, and aqueous lets stock harden from further below its window.&r aerial blows extra air through a firebox, earthen is a coarse grit, arcane strikes a spark, and sacred lifts slag out of a bloom."]
 	quest.2081442F650E8803.title: "Spirit Crystals"
 	quest.20D2FFC25C4F16B4.quest_desc: ["a dish is named for how it was made as well as what it is. an egg or a potato cooked in a pot of water is a boiled one, and an egg in a skillet is a fried one." "" "notice what the name says about the method."]
@@ -513,6 +525,8 @@
 	quest.26B55526CB35001C.title: "Tallow"
 	quest.26BEE83457B702AA.quest_desc: ["an instrument that pulses for a moment when a soul shatters within reach. it mounts only on a machine casing or a controller."]
 	quest.26BEE83457B702AA.title: "Soul Trigger"
+	quest.26D2A071D5D2E1F7.quest_desc: ["grow the otherworld sapling. it looks like an oak until your third eye is open, so eat a fruit before you chop it. &c&oburn the logs in spirit fire for ashes, and smelt polished otherstone for the other half.&r" "" "the chalk comes out impure. one more trip through the spirit fire cleans it."]
+	quest.26D2A071D5D2E1F7.title: "White Chalk"
 	quest.26D83E436C4FFF2B.quest_desc: ["steel fails at heat and wear. press and sinter something harder. steel has limits, and now you get to find them."]
 	quest.26D83E436C4FFF2B.title: "A Hard Part"
 	quest.26E443E74B2147A2.quest_desc: ["three bricks in an l shape, applied to a crucible or furnace. slower to heat and cool, steadier, and not hotter. reliable, a little dull, very useful."]
@@ -537,6 +551,8 @@
 	quest.279D5C802FE9D1E9.title: "Source Tuner"
 	quest.27D2EEA3FB03B763.quest_desc: ["a &6&lcowl&r is a cloth hood with its own curios slot, worn over any helmet. an &6&lovergarment&r is a tabard or surcoat with its own slot, worn over any chest piece and under a cloak. shape the cloth at the part bench from cloth, skin, mat or cord, then finish the piece." "" "a deeper cowl hides you from mobs. an overgarment's trim plate is its livery. a cloak can have a hood sewn on, and it folds away under a cowl." "" "cowl, mask, cloak and overgarment layer over armour or an exosuit. every piece worn, armour and curios alike, adds its mass to one load, and past what the body carries easily it slows your walk. dress to taste."]
 	quest.27D2EEA3FB03B763.title: "Dressing Over"
+	quest.2896CC63FCA05481.quest_desc: ["throw a demon's dream fruit on the ground and light it. the blue fire changes what you drop in it, and does not hurt you. andesite comes out as &6&lotherstone&r, a diamond as a spirit attuned gem, an oak sapling as an otherworld sapling." "" "in this pack flint and steel takes real steel. a fire charge lights it too, if you get to the nether first."]
+	quest.2896CC63FCA05481.title: "Spirit Fire"
 	quest.28A835F06E968F99.quest_desc: ["ring the chamber with &6&lfield coils&r, eight or more, joined together. a wider ring is a different machine."]
 	quest.28A835F06E968F99.title: "Field Coils"
 	quest.28B715465E7AA451.quest_desc: ["a nozzle on a swivel swings its jet up to 15 degrees in pitch and yaw, on two controller channels, for a little less push and a heavier nozzle. steer a craft by where the jet points."]
@@ -545,6 +561,8 @@
 	quest.28C838079D9F1213.title: "Spirit Gauge"
 	quest.28EC4E0F73C71EB4.quest_desc: ["a dynamotor made up to flange onto a machine, keeping the figures it was built with. use it on a face that takes a shaft and has nothing turning against it, then run a line to that face. a pry bar takes it off. needs electricity &d&o&ntreatise i&r."]
 	quest.28EC4E0F73C71EB4.title: "Motor Fitting"
+	quest.290A5718BB0EB147.quest_desc: ["the strong ones need red chalk, and red chalk needs &6&lafrit essence&r. so first you call an &6&lafrit&r with nothing holding it, and kill it. &c&oit is dangerous to everybody nearby, so bring armour and warn your friends.&r" "" "orange chalk is the bait, and a possessed bee drops the honey for it. the circle wants gray chalk too. after red you can bind an afrit properly. black and blue chalk go on to the marid."]
+	quest.290A5718BB0EB147.title: "Afrit"
 	quest.2911BCC4207ECFA7.quest_desc: ["a plutonium sphere in a bound afrit's shell, made by an Occultism ritual from two plutonium ingots, a spirit attuned crystal and a lead ingot. alone it idles with a small dose. living bodies near it, and neutron reflector blocks against it, push it toward criticality. &c&opast that it flashes a lethal burst of radiation and becomes core slag.&r" "" "core slag drops nothing and stays radioactive for hours of play. keep away from it. the book never asks you to set one off."]
 	quest.2911BCC4207ECFA7.title: "Demon Core"
 	quest.291F355288A55856.quest_desc: ["a chest that keeps food cold for as long as it has ice. without ice it is just a chest, and a smug one."]
@@ -577,8 +595,8 @@
 	quest.2B4E070C331004B4.title: "Dish Codex"
 	quest.2B6B93A9B2CF4769.quest_desc: ["ordinary brick cracks in a hot fire. a particular clay, fired hard, does not. some bricks just have their life together."]
 	quest.2B6B93A9B2CF4769.title: "Brick That Does Not Burn"
-	quest.2B9AA1F5DF1C9C5B.quest_desc: ["thaumaturge. a relief valve with a gauge for essentia stores; it opens when the store is nearly full and lets the excess out into the aura as flux. empty-hand click to read it, since the gauge is shy. made at the arcane workbench once its thaumonomicon research is done."]
-	quest.2B9AA1F5DF1C9C5B.title: "Essentia Vent (Thaumaturge)"
+	quest.2B9AA1F5DF1C9C5B.quest_desc: ["a relief valve with a gauge for essentia stores; it opens when the store is nearly full and lets the excess out into the aura as flux. empty-hand click to read it, since the gauge is shy. made at the arcane workbench once its thaumonomicon research is done."]
+	quest.2B9AA1F5DF1C9C5B.title: "Essentia Vent"
 	quest.2BDB553829E5C234.quest_desc: ["steam is heavy for its power. &c&oburn something refined inside the machine instead.&r" "" "engines are built from a block, pistons, crankshaft, spark plug and head. match the cylinder head's compression to the fuel: the wrong pairing misfires or knocks and wears the engine, and a knocking engine is not a polite visitor."]
 	quest.2BDB553829E5C234.title: "Heat Engine"
 	quest.2C4866A70BAB0533.quest_desc: ["a &6&lsuit module&r is one mechanism in a casing with wiring: an optic, actuator, thruster, coil, heat pump, mask, dispenser or winch, each with one axis to tune. where a mechanism needs a motor, it takes a dynamotor in the module's motor slot. fit it into an upgrade slot of an exo or armour piece. where a mechanism does nothing on that piece, the module sits idle and the suit screen says so. needs the exosuits &d&o&ntreatise&r. it reads like a shopping list for a very odd shopper." "" "the spring, tread, armour plate, heat plate and filter bed are no longer modules: they are parts of the suit pieces themselves and draw no power. every module and part also shows on the worn suit, and glowing parts light while their switch is on." "" "a thruster in the chest is a backpack jet. with the jet flight switch on (suit screen, J) and a thruster in the chest or boots, hold jump in the air to fly. chest and boot thrusters pool their lift, and only the backpack steers with the movement keys. &c&oit burns fuel from a fluid container you carry.&r"]
@@ -619,6 +637,8 @@
 	quest.2FFB0A1ECF667D40.title: "Arcane and Bloody Vellum"
 	quest.2FFEE5651FBA9F68.quest_desc: ["hammer a copper ingot into a plate. let go in time; the next stage is foil, and foil is where plates go to be disappointing."]
 	quest.2FFEE5651FBA9F68.title: "Copper Plate"
+	quest.301FB3BC0DB687CA.quest_desc: ["use the dust on a bookshelf. the book that comes out holds all of the mod's research, and each entry lists what it wants from you next." "" "when you are stuck, open it. it usually knows."]
+	quest.301FB3BC0DB687CA.title: "Thaumonomicon"
 	quest.302FC6319252EE02.quest_desc: ["build the thing before you have the book. take one finished apart onto a &d&o&nblank treatise&r at the &6&lengineering table&r. find a volume rarely in dungeon, mineshaft, desert temple, stronghold or bastion chests, or buy one from a villager. knowledge is earned, never handed out by a level, so the grind is the point."]
 	quest.302FC6319252EE02.title: "Ways to a Volume"
 	quest.3055DB39A6AE9050.quest_desc: ["the eight great bosses of cataclysm each live in their own structure, and each structure has an eye that leads to it, thrown like an eye of ender. &c&oan explorer's compass works as well.&r" "" "these are the hardest fights in the pack. steel at the very least."]
@@ -628,6 +648,8 @@
 	quest.30791451F5CB4C40.quest_desc: ["offense. &c&osize up, exploit, quiet kill, opening, coin flip, crack vial, steam burst, flashpoint and execute.&r &c&oflashpoint sets off the rest of a burning body's fire at once.&r attribute nodes: known quarry, long memory and true ring. modifiers: duelist and cull. a coin can be struck by bullets, arrows and thrown weapons, and an unstruck coin comes back."]
 	quest.30791451F5CB4C40.quest_subtitle: "Learn a skill in the finisher tree."
 	quest.30791451F5CB4C40.title: "Finisher"
+	quest.30799D8954804D28.quest_desc: ["a runic matrix over a pedestal, four pillars, more pedestals in a ring, and jars close by. it pours essentia into an item, and it is how you get the best gear in the mod." "" "it can go wrong. keep the ring symmetrical, and have all the essentia ready before you start."]
+	quest.30799D8954804D28.title: "Infusion Altar"
 	quest.30A38593274786FF.quest_desc: ["spent rods are about ten times as radioactive as fresh. make a &6&lspent fuel pool&r, keep it topped up, and keep spent rods in lead." "" "warning: a dry pool is extremely radioactive and rods in it melt to slag. check the water like it is a houseplant." "" "spent rods are not only waste. a thermal vessel with hydrochloric acid dissolves one into plutonium. an extraction column does it at scale."]
 	quest.30A38593274786FF.title: "Spent Fuel"
 	quest.30AAC9DE9C6AEC18.quest_desc: ["many parts want a &d&o&ntreatise&r on the shelf before you can draw or assemble them. &d&o&ntreatises&r are kept, never used up, and each volume stands alone, so no cliffhangers." "" "&6&lengines treatise i&r covers engines, flywheels, the steam engine and turbine and the stoker. it is a lot of reading for a book about spinning things."]
@@ -666,6 +688,8 @@
 	quest.33A533D3F950D4C1.quest_desc: ["hold b for the stance wheel. one ring picks the grip: auto, one hand, two hands or bare fists. the other picks the style: auto, or one of the styles the held build offers. a build with only one style shows no second ring." "" "auto lets the weapon answer. a grip that cannot carry the weapon swings slower, hits softer, parries worse and costs stamina each blow (wide arcs like sweep and smash lose the most, a thrust the least, and auto picks the style the grip handles best), and two hands leave the off hand idle. it governs blades and hammers, and any pick, axe or scythe that hits hard. a light mining tool ignores it. the wheel permits many things. it endorses few."]
 	quest.33A533D3F950D4C1.quest_subtitle: "Hold B and choose how to hold it."
 	quest.33A533D3F950D4C1.title: "Take a Stance"
+	quest.33ABAB4A7FB64F0A.quest_desc: ["seat four &6&leldritch eye&rs in the keystone at one of the cult's altars, then hold your wand on it until the way opens. after the third eye its guardians come for you, so do not go alone." "" "as far as this road goes."]
+	quest.33ABAB4A7FB64F0A.title: "The Outer Lands"
 	quest.34A85830D4EACFE3.quest_desc: ["a card that remembers a dish, in kinds of food. at the prep table, put a finished dish in the centre, paper in the paper slot and a knife in the knife slot, and write a card from it. a card in the table's card slot lists what it takes, and in your off hand while you plate it says which kinds the dish still needs. villagers sell cards, and they turn up in village house chests in the local cuisine. it narrows the choice, and locks nothing."]
 	quest.34A85830D4EACFE3.title: "Recipe Card"
 	quest.34CCDE9AF11F7811.quest_desc: ["a pallet bay stacks things, and stacking forgets. a cabinet holds up to 16 single pieces of any item and each keeps its own wear and charge. a worn tool goes in worn and comes out worn."]
@@ -684,13 +708,15 @@
 	quest.35DF9258637F1466.title: "Turn It a Quarter"
 	quest.3646DE7F16895B82.quest_desc: ["a forged part and a metal plate in the crafting grid make a cam, and the part comes back. right-click a mechanical hammer with it to seat it, and the hammer plays that forged shape's pattern by itself."]
 	quest.3646DE7F16895B82.title: "Hammer Cam"
+	quest.36CD4C2F8EB8B4C1.quest_desc: ["yellow chalk lets a spirit wear an animal. &6&la familiar&r follows you about and gives you something for it: the greedy one fetches items, others help you fall, breathe or fight." "" "a familiar ring carries one on your finger."]
+	quest.36CD4C2F8EB8B4C1.title: "A Familiar"
 	quest.36D2C6C169B2EAFE.quest_desc: ["chorus fruit and water in the reactor give a raw spatial slurry. it is the first of four stages toward liquid teleportant, so do not get attached."]
 	quest.36D2C6C169B2EAFE.title: "Raw Slurry"
 	quest.374B91B768A44597.quest_desc: ["a &6&ltuned eye&r finds a port's partner. useful when you have forgotten where you put it, which is a normal thing to forget."]
 	quest.374B91B768A44597.title: "Tuned Eye"
 	quest.37F2952E1ED167BE.quest_desc: ["a lode tip held in your main hand leans a needle in the action bar toward the nearest rock that shares what the tip's own material is strongest in. &c&oan iron tip finds what is magnetic, copper what carries current, lead what is dense, and wood what burns.&r scatter on the tip points the needle away instead. a drill bit or a machine frame does the same, read in Jade." "" "make a tip of the right metal, write lode on it, and go looking. notice what a different metal finds."]
 	quest.37F2952E1ED167BE.title: "A Needle Toward Ore"
-	quest.380B5FD56F79044C.quest_desc: ["Brewing, experience, enchanting and Thaumaturge"]
+	quest.380B5FD56F79044C.quest_desc: ["Brewing, experience and enchanting"]
 	quest.380B5FD56F79044C.title: "Magic and Experience"
 	quest.388B901EFC2DE7E6.quest_desc: ["hand-made things cannot &6&llift&r themselves, however much they believe in themselves." "" "a thruster needs rockets &d&o&ntreatise i&r. it needs air for oxygen, so it does not work in the end or under water, and it does nothing unless the craft is lifted."]
 	quest.388B901EFC2DE7E6.title: "Lift"
@@ -778,8 +804,10 @@
 	quest.3EB3E80BE9BE5B61.title: "Between Two Slices"
 	quest.3F32AFC70979FEBA.quest_desc: ["two optional additions to a spellbook. ribbon markers shorten cooldowns and cost a little mana." "" "a spine inlay turns the book's general spell power into power for the one school whose element its material holds best, and every other school pays for it. a book with no general power to spare gives it nothing to work with."]
 	quest.3F32AFC70979FEBA.title: "Ribbons and Spine Inlay"
-	quest.3F60BA8D27ACE616.quest_desc: ["thaumaturge. turns essentia from a store into gas, one way only. no returns. made at the arcane workbench once its thaumonomicon research is done."]
-	quest.3F60BA8D27ACE616.title: "Essentia Adapter (Thaumaturge)"
+	quest.3F60BA8D27ACE616.quest_desc: ["turns essentia from a store into gas, one way only. no returns. made at the arcane workbench once its thaumonomicon research is done."]
+	quest.3F60BA8D27ACE616.title: "Essentia Adapter"
+	quest.3F758E1C3C4865AA.quest_desc: ["a smeltery breaks items down into essentia, &6&lalembic&rs on top of it collect that, and warded jars store it. everything big from here on drinks from jars." "" "it runs at the heat of its fuel, so better fuel or a bellows makes it quicker." "" "some of it leaks out as flux. a little is fine. a lot opens rifts in the air, so watch the dark bar on the thaumometer."]
+	quest.3F758E1C3C4865AA.title: "Bottled Essentia"
 	quest.3F98FDDA03DBC73E.quest_desc: ["body, legs and feet have light, thin shells too. a chestplate plate can be shaped as a robe, a leggings plate as sash trousers or a long skirt, and a boots plate as a folded boot or sandals." "" "sandals are the lightest thing for a foot. they are also mostly foot. tabards and surcoats are overgarments now, worn over a chest piece."]
 	quest.3F98FDDA03DBC73E.title: "Something Softer"
 	quest.3F9ED06D0896AD3A.quest_desc: ["a &6&lcharge&r is the powder behind a bullet. gunpowder and blaze powder cook off at different heats, which matters in a hot barrel. pick the one that suits your barrel's temperament."]
@@ -788,6 +816,8 @@
 	quest.3FA022CA8FCDC251.title: "The Burning Arena"
 	quest.409144DDD0AEDF57.quest_desc: ["&c&oa radiation instrument mounted on a block and linked hands the rate to a controller, so a machine can react to it.&r a &6&lleaf detector&r is the crude one: two gold leaves that fall in a strong field, silently. a geiger counter or a scintillation counter mounts the same way (sneak-use a block face) and reads fainter fields." "" "uranium glass also glows as a rough visible dosimeter, a nightlight with a past."]
 	quest.409144DDD0AEDF57.title: "Sensing Radiation"
+	quest.40C8D4BA2895DAF5.quest_desc: ["thaumaturge is research magic: you study the world, work out how it fits together, and build with what you learn. it starts with the coloured vis crystals growing in caves." "" "mine a few kinds, then sleep. you wake up with a note. do what it says: three different crystals, redstone, flint and a bowl make &6&lsalis mundus&r." "" "the big icons are the mod's own path. the small diamonds hanging off it are what feedback adds or changes."]
+	quest.40C8D4BA2895DAF5.title: "Strange Dreams"
 	quest.41370EDD8F570279.quest_desc: ["dense material shields. ordinary chests do not, but a &6&llead chest&r does, which makes it the world's heaviest coat closet. carry sources in your hands and store them behind lead."]
 	quest.41370EDD8F570279.title: "Lead Lining"
 	quest.418203F23FB05231.quest_desc: ["a radio set hears best when its &6&lantenna&r is a quarter of its band's wavelength long. cut a whip at the part bench to the length you like, add a loading coil of wire to stretch it, then use it with a radio set in the other hand and the set takes its length and its metal." "" "a metal that conducts poorly hears less, whatever the length."]
@@ -808,6 +838,8 @@
 	quest.421DF84517D28A13.title: "Pick a Road"
 	quest.421F33D73E72DEFD.quest_desc: ["a hammer head staggers by the weight of its blow when it smashes. fall onto something to smash it, or swing fully charged at the top of a block while standing to slam a ring of shove out of the ground." "" "smash and slam grow with the head's mass and cost stamina to match. short of it, the blow lands plain, and a light head makes no ring at all. a small striking face goes through armor in the pierce style instead. big and small, each with its own way of being rude."]
 	quest.421F33D73E72DEFD.title: "Hammer Time"
+	quest.42A841944C2CCD58.quest_desc: ["salis mundus on a cauldron. set it over fire, fill it with water, dissolve things for their aspects, then throw in the item you want changed. nitor, a light that never goes out, is the first recipe." "" "not feedback's &6&lcrucible&r, which melts metal. but the heat is feedback's: a campfire boils it at normal speed, and hotter fires go up to twice that."]
+	quest.42A841944C2CCD58.title: "Magic Crucible"
 	quest.42AC0F1CD6F05B2A.quest_desc: ["a derrick bores down to the basin. the &6&lderrick base&r comes from engines &d&o&ntreatise ii&r: transmissions. choke the &6&lwellhead&r as you like, but note that drawing too hard cones the basin. the ground has feelings about being sucked dry."]
 	quest.42AC0F1CD6F05B2A.title: "Real Extraction"
 	quest.42AFB04516F010FE.quest_desc: ["a &6&lgrapple&r and a winch put a line where you want it. a very pointy way of saying hello to a wall."]
@@ -826,8 +858,8 @@
 	quest.43390F7CEE15258A.title: "Bauxite Gives Way"
 	quest.434C6AF587B7F4EF.quest_desc: ["sneak-use a feast with an empty hand and you eat one helping of it. it is eaten in four, and the dish's own risks come with every helping. manners are optional."]
 	quest.434C6AF587B7F4EF.title: "Helpings"
-	quest.437513F68489B775.quest_desc: ["thaumaturge. a &6&lvis tap&r turns vis from a thaumaturge relay into medium voltage current. made at the arcane workbench once its thaumonomicon research is done." "" "warning: left running with nothing connected it fouls the aura with flux."]
-	quest.437513F68489B775.title: "Vis Tap (Thaumaturge)"
+	quest.437513F68489B775.quest_desc: ["a &6&lvis tap&r turns vis from a thaumaturge relay into medium voltage current. made at the arcane workbench once its thaumonomicon research is done." "" "warning: left running with nothing connected it fouls the aura with flux."]
+	quest.437513F68489B775.title: "Vis Tap"
 	quest.43DA2EA1811B681A.quest_desc: ["iron with a little carbon, melted clean. &c&othe band is narrow and a fresh melt burns above it.&r notice that a light crucible on a blown fire climbs too fast; mass and lining slow it. fast is not always good." "" "the carbon can be charcoal, hard charcoal or coke."]
 	quest.43DA2EA1811B681A.title: "Steel in the Crucible"
 	quest.43E390E6CBD85FD7.quest_desc: ["hold to stir, tap to skim. a very small job done with great authority." "" "tap a skimmed pot of meat and the fat that floated up comes away as tallow. a very small job done with great authority, and a greasy one."]
@@ -965,6 +997,8 @@
 	quest.4F94A73D1AFCAA05.title: "Grinding Wheel"
 	quest.4FC8262913B96623.quest_desc: ["piglins and piglin brutes killed by a player may drop bits. the piglins did not volunteer."]
 	quest.4FC8262913B96623.title: "Worn Netherite Bits"
+	quest.4FE0CA20F49901C9.quest_desc: ["a nether ore that looks like netherrack. wear &6&lotherworld goggles&r to see it, and mine it with an &6&linfused pickaxe&r, which a djinni circle makes. a divination rod set to netherrack points the way." "" "the infused pickaxe is brittle, so spend it on enough &6&liesnium&r for a proper one."]
+	quest.4FE0CA20F49901C9.title: "Iesnium"
 	quest.4FF83B65BCE51C84.quest_desc: ["slow a line down, speed it up, or send it around a corner. a &6&lsmall cog&r goes around a shaft and a &6&llarge cog&r goes around a &6&lsmall cog&r." "" "try meshing different sizes and see what happens to speed and force. gearing up costs the line more torque, and gearing down costs less. loops of gears that disagree with each other will jam, and gears hold a grudge."]
 	quest.4FF83B65BCE51C84.title: "Cogs and Corners"
 	quest.501EBB7F716B3666.quest_desc: ["a node on the xp wire that harvests a ripe culture dish beside it, in the dark, for run xp. it holds none of its own, and the dish sets the pace."]
@@ -1056,6 +1090,8 @@
 	quest.5921987543C125B2.title: "Enrichment"
 	quest.593BCBD996D0A8FC.quest_desc: ["a block that notices a spell striking it. it reports the strike, how many glyphs the spell held and how many Amplify augments. it counts; it does not care which glyphs they were."]
 	quest.593BCBD996D0A8FC.title: "Spell Receiver"
+	quest.59405BBEF7E67738.quest_desc: ["foliots are the junior staff. lime chalk and light gray chalk reach the next rank up, the djinni. lime needs research fragment dust, which is emerald dust and two bottles o' enchanting put through a purple circle." "" "these circles want skeleton skulls as well."]
+	quest.59405BBEF7E67738.title: "Calling a Djinni"
 	quest.59D827D95FDDAF55.quest_desc: ["electricity &d&o&ntreatise iv&r covers making light keep step with itself: a flash into a clear crystal, two mirrors, a narrow beam. it opens the laser."]
 	quest.59D827D95FDDAF55.title: "Treatise: Lasers"
 	quest.5A1DCC10EB537776.quest_desc: ["a ring takes attunements on its stone, a bangle on its inlay, written at the enchanting table like any part. a stone that holds several attunements acts on its strongest."]
@@ -1080,6 +1116,8 @@
 	quest.5C786FF823F1FB48.title: "The Fight"
 	quest.5C8D7712CBB15731.quest_desc: ["a rarer basin lies under the deep dark, marked by &6&lecho seep&rs on cave floors. the survey meter reads it as an &6&lecho crude&r basin. the oil carries experience, and a fractionating column concentrates it in the heavy bottoms. &c&oa wellhead lifting it rings, then shrieks, then bursts if it is run too fast; flywheel inertia on the shaft damps it.&r"]
 	quest.5C8D7712CBB15731.title: "Echo Crude"
+	quest.5CEF6D7F9407522E.quest_desc: ["purple is the chalk for binding a spirit into an object, and most of the good items need it. it takes end stone dust, but not a trip to the end: a possessed endermite, called with yellow chalk, always drops end stone." "" "your crusher does the grinding."]
+	quest.5CEF6D7F9407522E.title: "Purple Chalk"
 	quest.5D34168FC4ADB432.quest_desc: ["hand-made parts are loose and rough, a bit like a first pancake. make a machine cut to size." "" "the lathe turns rod, cuts coil springs and makes screws and machine bolts, with a screw or machine bolt die seated. be aware it needs fasteners itself, so hand-file a few to start: a plate files down to a screw and an ingot to a machine bolt, no die needed. and yes, the irony is noted. cutting a first part on a lathe, drill press or grinding wheel is how you enter the machine age."]
 	quest.5D34168FC4ADB432.title: "Tolerances"
 	quest.5D65CCF713BD6362.quest_desc: ["with Iron's Spells every staff casts, but one with a focus on its rod casts better. a longer rod lends more school power, a shorter one casts faster, and a rod that lets mana flow shortens cooldowns." "" "the focus head comes as a block, cage, braced, pronged or fin, each with its own trade. every head is shaped from a frame and a core: the core decides what school power the focus lends, the frame only holds it, and both add weight. leave the core slot empty and it is cut from the frame's stock." "" "the blueprint table lists the figures before you commit your gems to any of them."]
@@ -1144,6 +1182,8 @@
 	quest.637ACEE50B401F84.title: "Static Cling"
 	quest.63D584E6C3A70AFF.quest_desc: ["both ends of a pair must be loaded. a &6&lchunk anchor&r keeps a port's chunk loaded, so the parcel does not arrive at a locked door."]
 	quest.63D584E6C3A70AFF.title: "Chunk Anchor"
+	quest.63E0CA921DC068D4.quest_desc: ["one golden ritual bowl in the middle, chalk and candles round it as the dictionary shows, and at least four &6&lsacrificial bowl&rs within &b8 blocks&r. the dictionary can preview the circle in the world for you." "" "iron, gold, copper and silver ingots go in the bowls. use a bound foliot book on the golden one. the crusher that turns up makes extra dust out of ore, and wants no wages."]
+	quest.63E0CA921DC068D4.title: "First Spirit"
 	quest.63E40FE8D6BE7297.quest_desc: ["the last one, and the sun spirit. it is as hot as it sounds."]
 	quest.63E40FE8D6BE7297.title: "The Gold Dungeon"
 	quest.640493A814B77267.quest_desc: ["a &6&llocked joint&r holds a body rigid. with an empty hand and nothing in front of it but another body touching the cell, it docks that body. use it again to let go with a spring kick." "" "link one to a controller and it has a release channel: a program value of half or more lets go, so a rocket can drop a spent stage."]
@@ -1204,6 +1244,8 @@
 	quest.6766D515656752AF.title: "Spatula"
 	quest.676B1FCA974B29A3.quest_desc: ["two different metals and a wet gap give a steady push with nothing moving, which feels like cheating. make a galvanic cell." "" "&6&la cell&r is drawn at the blueprint table, so its parts depend on what metals you choose. a close metal pair gives lv, a wider pair more."]
 	quest.676B1FCA974B29A3.title: "A Cell"
+	quest.6774BD3E7D9556B5.quest_desc: ["put a miner spirit's lamp in a &6&ldimensional mineshaft&r and it digs in another dimension and hands you the results. the lamp wears out, and better spirits bring better things."]
+	quest.6774BD3E7D9556B5.title: "Mining by Proxy"
 	quest.679F18CC9784ADED.quest_desc: ["a &6&lrespirator&r takes a face piece, a strap and a filter or an air cylinder. &c&oa filter cuts the poison from fumes; it does not make radiation go away.&r do not mistake it for a force field."]
 	quest.679F18CC9784ADED.title: "Breathe Easy"
 	quest.67B9B1B0586379E3.quest_desc: ["a chest ringed with eight bronze plates: 27 slots of bronze-lined storage for rounds and magazines. keep your small, loud things in one place, preferably not the same place you sleep."]
@@ -1214,6 +1256,8 @@
 	quest.681928F56971ADBB.title: "Soul Edge"
 	quest.68A818E5F6A42A60.quest_desc: ["other foci do shop work: soul-fire heat on a vessel, a quench, fangs that hammer a workpiece, a poor sort of dynamo, fluid siphoned from tank to tank, loose items relayed to a chest." "" "the avaricious eye focus marks, through walls, blocks of the same material as what your other hand holds. greed, with a lens."]
 	quest.68A818E5F6A42A60.title: "Working Foci"
+	quest.68AFCE05DD65935A.quest_desc: ["grow the seeds and eat the fruit. sometimes it opens your third eye, and then you can see and harvest otherworld blocks that look like plain ones to everybody else." "" "it is not a clean ride. &c&oit can also poison you.&r"]
+	quest.68AFCE05DD65935A.title: "Demon's Dream"
 	quest.68B112D66AEC9F04.quest_desc: ["press k to open &6&lthe skill screen&r. combat skills come in two halves: defense (tank, dodge, parry) and offense (heavy, pressure, finisher). every tree holds nine to twelve skills, two modifiers and three small attribute nodes, and points and learned skills survive death. death takes plenty, but not this." "" "nothing here gates making anything. a skill nudges a figure or opens a technique the body could always attempt badly, and frequently did."]
 	quest.68B112D66AEC9F04.quest_subtitle: "Press K and look around."
 	quest.68B112D66AEC9F04.title: "The Skill Screen"
@@ -1225,8 +1269,8 @@
 	quest.6904675BDE404643.title: "Burn Notice"
 	quest.69138601C3C58F1E.quest_desc: ["build an &6&lelectrostatic generator&r. a click gives a short pulse at high voltage band but stores nothing, and it throws a spark you can hear nearby. very dramatic, very unhelpful."]
 	quest.69138601C3C58F1E.title: "Turn the Handle"
-	quest.6929599BFFB00AFB.quest_desc: ["thaumaturge. brush it on a placed block so that block does not corrode in a chunk flooded with flux. made at the arcane workbench once its thaumonomicon research is done. a &6&lscrubbing bed&r protects them all, which is the lazy and sensible option."]
-	quest.6929599BFFB00AFB.title: "Taint Glaze (Thaumaturge)"
+	quest.6929599BFFB00AFB.quest_desc: ["brush it on a placed block so that block does not corrode in a chunk flooded with flux. made at the arcane workbench once its thaumonomicon research is done. a &6&lscrubbing bed&r protects them all, which is the lazy and sensible option."]
+	quest.6929599BFFB00AFB.title: "Taint Glaze"
 	quest.696ADBB37997C4EE.quest_desc: ["drive two &6&lpiton&rs and run a grapple between them for a fixed climbable line. the mountain stays put, which is the whole point."]
 	quest.696ADBB37997C4EE.title: "Piton"
 	quest.69866D4867693C05.quest_desc: ["a &6&lclutch&r lets you break a shaft line with a right-click. it does not brake, so the far side coasts on, blissfully unaware." "" "a hand-made clutch needs a coil spring, which is easier to turn once you have a lathe."]
@@ -1243,8 +1287,8 @@
 	quest.6A444ABB2CD68E96.title: "Hop Along"
 	quest.6AA47E0C6C42F0AF.quest_desc: ["drop plants into the pot and stir with the spoon to walk the flask along the map until it sits on an effect, then squeeze the bellows to finish it. a ladle pours the flask back toward the center, at a cost in potency. bottle it off an effect and you get a dud draft. grinding a plant first carries it further along its path. effects you have not made are faint outlines that darken as you near them. the pot needs warmth; below a low temperature nothing finishes."]
 	quest.6AA47E0C6C42F0AF.title: "First Draft"
-	quest.6AB3C6DB45B0AFDB.quest_desc: ["thaumaturge-dependent. each of the 37 aspect alloys, Aerialite to Pteron, gives a perk to any modular tool, weapon, armor piece or pivot mast head with a part made of it. the tooltip lists the perk, such as featherlight, anchor, chill or glide. worn plates may also hit back at whatever strikes them."]
-	quest.6AB3C6DB45B0AFDB.title: "Aspect Alloys (Thaumaturge)"
+	quest.6AB3C6DB45B0AFDB.quest_desc: ["each of the 37 &6&laspect alloys&r, Aerialite to Pteron, gives a perk to any modular tool, weapon, armor piece or pivot mast head with a part made of it. the tooltip lists the perk, such as featherlight, anchor, chill or glide. worn plates may also hit back at whatever strikes them."]
+	quest.6AB3C6DB45B0AFDB.title: "Aspect Alloys"
 	quest.6AE1678E347D298F.quest_desc: ["other attunements need a rite, researched at the research table and shelved on a ring of chiseled bookshelves around the table. the shelves are load-bearing, in a magical sense." "" "the research game plays on the elements themselves, each side and its mirror a colour of its own. a run uses three pairs: the effect's own, and two more picked by what the offering holds most of and by the reagent. murk is cleansed only by the other side of its pair in the line, and an offering rich in the effect's own element helps most."]
 	quest.6AE1678E347D298F.title: "Rites"
 	quest.6B51989087D9EF67.quest_desc: ["fat rendered from a pork chop in hot water gives stearic acid. stearic acid joined to glycerol is a fat, and fat with lye makes &6&lsoap&r and gives the glycerol back. nobody said chemistry had to be glamorous."]
@@ -1282,12 +1326,16 @@
 	quest.6CF502BD9EF3BF41.title: "Datura and Demon's Dream"
 	quest.6D1A98D35E19FC80.quest_desc: ["experience can be held, if you find something to hold it. make an xp container, and stop leaving your levels lying around."]
 	quest.6D1A98D35E19FC80.title: "Experience, Bottled"
+	quest.6D304A353B36F3BA.quest_desc: ["you need artifice, auromancy and infusion open first. a clockwork mind and a golem press give you small workers, and control seals tell them what to do: collect, store, guard, and more later on."]
+	quest.6D304A353B36F3BA.title: "Golems"
 	quest.6D73FE070DADDF0B.quest_desc: ["a shop &6&lcounter&r with a nine-slot shelf. stock it and villagers walk over and buy at your prices. you are now a shopkeeper, apologies."]
 	quest.6D73FE070DADDF0B.title: "Counter"
 	quest.6D8B36A11E39E1FE.quest_desc: ["Knowledge of the Ages reads as spill (experience leaks from what is struck), Berserker's Fury as edge, with the fury twist (harder blows for health), Chainsaw as felling (a cut log brings down the joined logs) and Chromatic as a cosmetic hue. affixes and gems on a part read as attunements on gear."]
 	quest.6D8B36A11E39E1FE.title: "New Attunements"
 	quest.6E4FB51AE356753C.quest_desc: ["a built heating coil made up to clamp onto a furnace, crucible or boiler, keeping the figures it was built with. use it on a face and run a line to that face: the element heats that vessel alone. a pry bar takes it off. needs electricity &d&o&ntreatise i&r."]
 	quest.6E4FB51AE356753C.title: "Coil Fitting"
+	quest.6E572FDF9F443658.quest_desc: ["a focus is the spell and the wand is what casts it. grow a blank one in the crucible, then set the pattern on a &6&lfocal manipulator&r. fire comes first, and the book wants you to scan some fire before it will show you."]
+	quest.6E572FDF9F443658.title: "Foci"
 	quest.6E84557FCBC8F3FF.quest_desc: ["&c&oa hot dish burns the hand that serves from it, same as lifting it would.&r notice what the dish was doing before you reached for it."]
 	quest.6E84557FCBC8F3FF.title: "Serving Hot"
 	quest.6EB3711E876C19F1.quest_desc: ["make your first tool or part out of steel, tempered steel, hardened steel or manganese steel, with the carbon under control. chemistry and ender open from here." "" "steel wants more heat than a fuel fire gives up easily, and some care while it cools. it is a bit precious like that."]
@@ -1400,7 +1448,7 @@
 	quest.788E1A7BF5A5DCE5.quest_desc: ["a &6&lscram trip&r, with a bimetallic strip, drops all rods when the core gets too hot. build it into the shell. think of it as the emergency brake you hope to never admire. reflectors bounce neutrons back in, and the coolant port can go anywhere in the shell."]
 	quest.788E1A7BF5A5DCE5.title: "Scram Trip"
 	quest.78DDBFB84F6C8568.quest_desc: ["each essentia crystal is a brewing stand ingredient too. on the alchemy map it walks toward the node of its own effect."]
-	quest.78DDBFB84F6C8568.title: "Crystals in the Pot (Thaumaturge)"
+	quest.78DDBFB84F6C8568.title: "Crystals in the Pot"
 	quest.791159D451BAB90E.quest_desc: ["an instrument that reads how a craft is flying: altitude, airspeed, pitch, roll and the rest, handed to a controller. it is made at the engineering table under the propellers &d&o&ntreatise&r. mount it on a machine casing or a controller aboard the vehicle and link it up. the craft finally gets to say how it is doing."]
 	quest.791159D451BAB90E.title: "Flight Sensor"
 	quest.791DB1728B66E3DD.quest_desc: ["a modular part of a cloth material can be dyed: put it in the crafting grid with one or more vanilla dyes. the dyes mix the way leather armour's do, a dyed part can be dyed again, and the colour carries into the finished tool, curio, shield or bed. a finished bed can be dyed as it is: put it in the grid with a dye and its mattress takes the colour. a charcoal alone also crafts a black dye." "" "wool, arcane cloth, manaweave, polyester and aramid take dye, and leather does too. coated cloth does not. the cloth was already coated, so it is past caring."]
@@ -1458,6 +1506,8 @@
 	quest.7C053E54FFEF4495.title: "Controller"
 	quest.7C09330719AB9F2E.quest_desc: ["&c&ofoci built on radiation, filed under void, so void robes and crown help them.&r made by ritual, then cast from a wand or staff, or loaded into a weapon with a soul channeler." "" "a held gamma lance drags toward where you look. a fission bomb plants a core that pulls things in before it blows, or, cast crouching, leaves a hot spot instead. a decay ward draws your dose into the focus, and a crouching cast lets all of it out around you. transfusion moves your own dose into whatever you look at." "" "   &c&owarning: your dose climbs for as long as you hold the lance, and neither a fallout cloud nor a bursting core cares who cast it.&r"]
 	quest.7C09330719AB9F2E.title: "Nuclear Foci"
+	quest.7C10A82D44D528C4.quest_desc: ["the research asks for brass first, and feedback's brass counts. then an iron ingot in the magic crucible becomes &6&lthaumium&r, and the artifice side of the book opens up." "" "you can also mix it molten, in feedback's crucible, from iron and two essentias. jei has the window."]
+	quest.7C10A82D44D528C4.title: "Thaumium"
 	quest.7CBA086F31F8CD09.quest_desc: ["a temple in the clouds, held by the valkyries. their queen wants proof that you beat the others first."]
 	quest.7CBA086F31F8CD09.title: "The Silver Dungeon"
 	quest.7D0106CA2B287909.quest_desc: ["galvanic cells that touch join into a bank. stacked is series and raises voltage; side by side is parallel and raises current. a cell placed looking up is reversed and subtracts, which is rarely what you wanted. pool them and notice how many it takes to climb a band."]
