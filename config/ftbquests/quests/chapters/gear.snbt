@@ -6,7 +6,7 @@
 	icon: { id: "feedback:chestplate" }
 	id: "04AD47A849CCDEE3"
 	images: [ ]
-	order_index: 19
+	order_index: 21
 	quest_links: [ ]
 	quests: [
 		{

@@ -1,0 +1,145 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "occultism"
+	group: "50E3F5E4803DB84E"
+	icon: { id: "occultism:dictionary_of_spirits" }
+	id: "1C3260BB24FC82AE"
+	images: [ ]
+	order_index: 28
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["12E4D5B6A2AE56B2"]
+			icon: { id: "occultism:dictionary_of_spirits" }
+			id: "1BE0845514AE19D1"
+			optional: true
+			size: 1.80d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "3DD4DB5BF2080EBB"
+				item: { count: 1, id: "occultism:dictionary_of_spirits" }
+				type: "item"
+			}
+			]
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["1BE0845514AE19D1"]
+			icon: { id: "feedback:matrix_tally" }
+			id: "473BEA0DC0A7AD3D"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "74FA95B60E4B7631"
+				item: { count: 1, id: "feedback:matrix_tally" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["1BE0845514AE19D1"]
+			icon: { id: "feedback:resonator_crystal" }
+			id: "3BF772D0EB6FB330"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "60B4D4A96FC37ACA"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["1BE0845514AE19D1" "5D7FEC27507D5AD7"]
+			icon: { id: "feedback:binding_brazier" }
+			id: "626231AFF3BA2406"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5F89BC6F0FF7FD33"
+				item: { count: 1, id: "feedback:binding_brazier" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["1BE0845514AE19D1"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "2C5CEEB3B7CAC1AE"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "404DEEFA53A1D090"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 5.8d
+		}
+		{
+			dependencies: ["1BE0845514AE19D1"]
+			icon: { id: "feedback:blank_rite" }
+			id: "7B30F3D709D1E014"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "33C08593FA519148"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["1BE0845514AE19D1" "7523352D731BEC90"]
+			icon: { id: "feedback:demon_core" }
+			id: "2911BCC4207ECFA7"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3CA959CD93D5C0AC"
+				item: { count: 1, id: "feedback:demon_core" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 6.9d
+		}
+		{
+			dependencies: ["1BE0845514AE19D1" "6AA47E0C6C42F0AF"]
+			icon: { id: "feedback:brewing_stand" }
+			id: "6CF502BD9EF3BF41"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "55971F236774585D"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

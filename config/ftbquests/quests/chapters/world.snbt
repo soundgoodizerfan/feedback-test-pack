@@ -1,0 +1,557 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "world"
+	group: "776EC15DBCD97A6F"
+	icon: { id: "minecraft:map" }
+	id: "7BF5349BA0D44B64"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2C706CB90D017957"]
+			icon: { id: "minecraft:map" }
+			id: "321A702C94A1FE7D"
+			size: 1.80d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "1DE658157D420EB4"
+				type: "checkmark"
+			}
+			]
+			x: 0.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["321A702C94A1FE7D"]
+			icon: { id: "minecraft:filled_map" }
+			id: "19A3CDDBE4EC0159"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "3A754E38D5C2C12E"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["19A3CDDBE4EC0159"]
+			icon: { id: "naturescompass:naturescompass" }
+			id: "6432CC9A2EAFB50F"
+			shape: "circle"
+			tasks: [
+			{
+				id: "4312FB1193DC885A"
+				item: { count: 1, id: "naturescompass:naturescompass" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["19A3CDDBE4EC0159"]
+			icon: { id: "explorerscompass:explorerscompass" }
+			id: "50EBE2C4154AD6B5"
+			shape: "circle"
+			tasks: [
+			{
+				id: "78107B7014BC9B10"
+				item: { count: 1, id: "explorerscompass:explorerscompass" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["321A702C94A1FE7D"]
+			icon: { id: "minecraft:zombie_head" }
+			id: "3D7E93EB1DAB5845"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "79709D7D3E8F89F3"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 6.9d
+		}
+		{
+			dependencies: ["3D7E93EB1DAB5845"]
+			icon: { id: "minecraft:splash_potion" }
+			id: "7E4B28223EE3F25A"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "mutantmonsters:gunpowder_spice"
+				criterion: ""
+				id: "4B61FE84C7D8F20F"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 6.9d
+		}
+		{
+			dependencies: ["321A702C94A1FE7D"]
+			icon: { id: "minecraft:chest" }
+			id: "13CC4AB40EE3F3EE"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "artifacts:amateur_archaeologist"
+				criterion: ""
+				id: "4BE7C6B14CA1DE7F"
+				type: "advancement"
+			}
+			]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["13CC4AB40EE3F3EE"]
+			icon: { id: "minecraft:trapped_chest" }
+			id: "5BDCD768D10F2BEA"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "artifacts:chest_slayer"
+				criterion: ""
+				id: "0E6BF7F275FA223B"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["321A702C94A1FE7D"]
+			icon: { id: "minecraft:iron_axe" }
+			id: "716204AE134027F8"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "mowziesmobs:kill_ferrous_wroughtnaut"
+				criterion: ""
+				id: "3345CCF0975A70D4"
+				type: "advancement"
+			}
+			]
+			x: 1.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["716204AE134027F8"]
+			icon: { id: "minecraft:snow_block" }
+			id: "536A2ED241504E3D"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "mowziesmobs:kill_frostmaw"
+				criterion: ""
+				id: "634DBE8BD33758A8"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["716204AE134027F8"]
+			icon: { id: "minecraft:sunflower" }
+			id: "69F2E1718523346F"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "mowziesmobs:kill_umvuthi"
+				criterion: ""
+				id: "4A4697A2B5BEDF04"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["716204AE134027F8"]
+			icon: { id: "minecraft:chiseled_stone_bricks" }
+			id: "7B9A949FC62BE988"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "mowziesmobs:sculptor_challenge"
+				criterion: ""
+				id: "0627B5DEDC236E7D"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["50EBE2C4154AD6B5"]
+			icon: { id: "cataclysm:mech_eye" }
+			id: "3055DB39A6AE9050"
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "5C4131E88962D0BB"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["3055DB39A6AE9050"]
+			icon: { id: "cataclysm:void_eye" }
+			id: "627EAC51048A2E12"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "cataclysm:find_ruined_citadel"
+				criterion: ""
+				id: "561D9A3EB122CD9A"
+				type: "advancement"
+			}
+			{
+				advancement: "cataclysm:kill_ender_guardian"
+				criterion: ""
+				id: "4C663CDE8061AB1A"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["3055DB39A6AE9050"]
+			icon: { id: "cataclysm:monstrous_eye" }
+			id: "252231A436A83BBD"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "cataclysm:find_soul_black_smith"
+				criterion: ""
+				id: "6CC20E5D3EBE4E99"
+				type: "advancement"
+			}
+			{
+				advancement: "cataclysm:kill_monstrosity"
+				criterion: ""
+				id: "6A32F467F83A536D"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["3055DB39A6AE9050"]
+			icon: { id: "cataclysm:flame_eye" }
+			id: "3FA022CA8FCDC251"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "cataclysm:find_burning_arena"
+				criterion: ""
+				id: "590B6F92A9F38C50"
+				type: "advancement"
+			}
+			{
+				advancement: "cataclysm:kill_ignis"
+				criterion: ""
+				id: "3F9FC860286EF8E3"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["3055DB39A6AE9050"]
+			icon: { id: "cataclysm:mech_eye" }
+			id: "24E379540688CCDC"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "cataclysm:find_ancient_factory"
+				criterion: ""
+				id: "68EC286B73DCE804"
+				type: "advancement"
+			}
+			{
+				advancement: "cataclysm:kill_harbinger"
+				criterion: ""
+				id: "7CD04D3C03E8699C"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 6.9d
+		}
+		{
+			dependencies: ["3055DB39A6AE9050"]
+			icon: { id: "cataclysm:abyss_eye" }
+			id: "77225C0EDB67F516"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "cataclysm:find_sunken_city"
+				criterion: ""
+				id: "5D20C793792872CE"
+				type: "advancement"
+			}
+			{
+				advancement: "cataclysm:kill_leviathan"
+				criterion: ""
+				id: "0E576AEDA16EB04B"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["3055DB39A6AE9050"]
+			icon: { id: "cataclysm:desert_eye" }
+			id: "11229CDA5F4DE325"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "cataclysm:find_cursed_pyramid"
+				criterion: ""
+				id: "0F4B5E6F2196766C"
+				type: "advancement"
+			}
+			{
+				advancement: "cataclysm:kill_remnant"
+				criterion: ""
+				id: "15574386493B4D86"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3055DB39A6AE9050"]
+			icon: { id: "cataclysm:cursed_eye" }
+			id: "1D80FB826006E4B0"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "cataclysm:find_frosted_prison"
+				criterion: ""
+				id: "366993803E5A3A1F"
+				type: "advancement"
+			}
+			{
+				advancement: "cataclysm:kill_maledictus"
+				criterion: ""
+				id: "1208FDAE8B66CAB3"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["3055DB39A6AE9050"]
+			icon: { id: "cataclysm:storm_eye" }
+			id: "18C7702B2C1FCAB2"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "cataclysm:find_acropolis"
+				criterion: ""
+				id: "2ED509F9EE321DB4"
+				type: "advancement"
+			}
+			{
+				advancement: "cataclysm:kill_scylla"
+				criterion: ""
+				id: "6645FE2A5C513ACF"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["627EAC51048A2E12" "252231A436A83BBD" "3FA022CA8FCDC251" "24E379540688CCDC" "77225C0EDB67F516" "11229CDA5F4DE325" "1D80FB826006E4B0"]
+			icon: { id: "minecraft:nether_star" }
+			id: "0FC32CB8B4F54167"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "cataclysm:kill_all_bosses"
+				criterion: ""
+				id: "4C7FD561EA865D91"
+				type: "advancement"
+			}
+			]
+			x: 7.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["321A702C94A1FE7D"]
+			icon: { id: "minecraft:glowstone" }
+			id: "6485E00CE192E1A7"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "aether:enter_aether"
+				criterion: ""
+				id: "679966748ECA8085"
+				type: "advancement"
+			}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6485E00CE192E1A7"]
+			icon: { id: "minecraft:copper_block" }
+			id: "724544C031F5485A"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "aether:bronze_dungeon"
+				criterion: ""
+				id: "6AF0962C27BE937F"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["724544C031F5485A"]
+			icon: { id: "minecraft:iron_block" }
+			id: "7CBA086F31F8CD09"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "aether:silver_dungeon"
+				criterion: ""
+				id: "65EB0B3B74F8D97F"
+				type: "advancement"
+			}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7CBA086F31F8CD09"]
+			icon: { id: "minecraft:gold_block" }
+			id: "63E40FE8D6BE7297"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "aether:gold_dungeon"
+				criterion: ""
+				id: "5CE7C2876355DA32"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["321A702C94A1FE7D"]
+			icon: { id: "minecraft:sculk_shrieker" }
+			id: "032BA513EEE94F1C"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "deeperdarker:main/find_ancient_city"
+				criterion: ""
+				id: "58E1D859E7A09CCE"
+				type: "advancement"
+			}
+			]
+			x: 1.5d
+			y: 10.3d
+		}
+		{
+			dependencies: ["032BA513EEE94F1C"]
+			icon: { id: "deeperdarker:heart_of_the_deep" }
+			id: "554D2D4353A4A932"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "deeperdarker:main/kill_warden"
+				criterion: ""
+				id: "0CFC08844A8CAFF2"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 10.3d
+		}
+		{
+			dependencies: ["554D2D4353A4A932"]
+			icon: { id: "minecraft:sculk" }
+			id: "06273966B3068921"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "deeperdarker:main/enter_otherside"
+				criterion: ""
+				id: "1549AABD63812DB7"
+				type: "advancement"
+			}
+			]
+			x: 4.5d
+			y: 10.3d
+		}
+		{
+			dependencies: ["06273966B3068921"]
+			icon: { id: "minecraft:reinforced_deepslate" }
+			id: "3513B244D2A3C4E9"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "deeperdarker:main/find_ancient_temple"
+				criterion: ""
+				id: "6B57D3D580AE32FC"
+				type: "advancement"
+			}
+			]
+			x: 6.0d
+			y: 10.3d
+		}
+	]
+}

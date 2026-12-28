@@ -6,7 +6,7 @@
 	icon: { id: "feedback:counter" }
 	id: "68D207779E17E0CD"
 	images: [ ]
-	order_index: 15
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{

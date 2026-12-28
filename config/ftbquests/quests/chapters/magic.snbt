@@ -2,11 +2,11 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "magic"
-	group: "30D13E4776495F39"
+	group: "50E3F5E4803DB84E"
 	icon: { id: "feedback:brewing_stand" }
 	id: "0F060B9E16F27A6C"
 	images: [ ]
-	order_index: 11
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{

@@ -6,7 +6,7 @@
 	icon: { id: "feedback:lathe" }
 	id: "0004F753021F792F"
 	images: [ ]
-	order_index: 4
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{

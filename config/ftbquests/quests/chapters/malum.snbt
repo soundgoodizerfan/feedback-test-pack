@@ -1,0 +1,128 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "malum"
+	group: "50E3F5E4803DB84E"
+	icon: { id: "malum:encyclopedia_arcana" }
+	id: "146D7AC844D64CE5"
+	images: [ ]
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["12E4D5B6A2AE56B2"]
+			icon: { id: "malum:encyclopedia_arcana" }
+			id: "64AFD75C07598B82"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "22593116794F3EDA"
+				item: { count: 1, id: "malum:encyclopedia_arcana" }
+				type: "item"
+			}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64AFD75C07598B82"]
+			icon: { id: "feedback:soul_trigger" }
+			id: "26BEE83457B702AA"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "1C1E677BCBFE2416"
+				item: { count: 1, id: "feedback:soul_trigger" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26BEE83457B702AA"]
+			icon: { id: "feedback:spirit_gauge" }
+			id: "28C838079D9F1213"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "602E4AE9408ED0D5"
+				item: { count: 1, id: "feedback:spirit_gauge" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["26BEE83457B702AA"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "681928F56971ADBB"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "11D1D4DEEB60FA32"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["681928F56971ADBB"]
+			icon: { id: "feedback:firebox" }
+			id: "2081442F650E8803"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0874183D03819334"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["681928F56971ADBB"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "2391FFC7BDDAE410"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "59E78A2CAC65485E"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["64AFD75C07598B82"]
+			icon: { id: "feedback:runic_sap_pipe" }
+			id: "29B83149265D73B3"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4C55B30A49BA2DF2"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 1.1d
+		}
+	]
+}

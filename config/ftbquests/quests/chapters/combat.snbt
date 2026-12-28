@@ -6,7 +6,7 @@
 	icon: { id: "feedback:gun" }
 	id: "34FA1FFC0241A397"
 	images: [ ]
-	order_index: 16
+	order_index: 18
 	quest_links: [ ]
 	quests: [
 		{

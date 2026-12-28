@@ -6,7 +6,7 @@
 	icon: { id: "feedback:treatise_chemistry_1" }
 	id: "3B462A8F5EBB4A80"
 	images: [ ]
-	order_index: 12
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{

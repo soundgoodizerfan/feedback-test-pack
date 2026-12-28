@@ -1,0 +1,210 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "goety"
+	group: "50E3F5E4803DB84E"
+	icon: { id: "goety:totem_of_roots" }
+	id: "324B27696DA46DCE"
+	images: [ ]
+	order_index: 26
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["12E4D5B6A2AE56B2"]
+			icon: { id: "goety:totem_of_roots" }
+			id: "1881155D925050DC"
+			optional: true
+			size: 1.80d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "754C09D784A4684D"
+				item: { count: 1, id: "goety:totem_of_roots" }
+				type: "item"
+			}
+			]
+			x: 0.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["1881155D925050DC"]
+			icon: { id: "feedback:soul_gauge" }
+			id: "058C5A85753545F7"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3956E14AF6621720"
+				item: { count: 1, id: "feedback:soul_gauge" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["058C5A85753545F7"]
+			icon: { id: "feedback:soul_coil" }
+			id: "14029D9CB93784EC"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "46BC1547C4E6C6B3"
+				item: { count: 1, id: "feedback:soul_coil" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1881155D925050DC"]
+			icon: { id: "feedback:firebox" }
+			id: "520D0673EE345B41"
+			optional: true
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "4109822F600763C6"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["520D0673EE345B41"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "35CC0262A8649057"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "53892E0499DFB654"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["1881155D925050DC"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "44AEDF5FE35FDBCB"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "67F7070DE49838FC"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["35CC0262A8649057"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "00307DA01672DCDE"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "014372F0FF6689BC"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["520D0673EE345B41" "399833097802EC90"]
+			icon: { id: "feedback:soul_channeler" }
+			id: "635C9777D780033E"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "6A4D0B6052D65615"
+				item: { count: 1, id: "feedback:soul_channeler" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["520D0673EE345B41"]
+			icon: { id: "feedback:gamma_lance_focus" }
+			id: "7C09330719AB9F2E"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "279A00AA138C3784"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["7C09330719AB9F2E"]
+			icon: { id: "feedback:irradiated_ghoul_focus" }
+			id: "54462BE323DE3EAD"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5B6CCB2BA0313795"
+				item: { count: 1, id: "feedback:irradiated_ghoul_focus" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["520D0673EE345B41"]
+			icon: { id: "feedback:avaricious_eye_focus" }
+			id: "68A818E5F6A42A60"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0EE9A6F2C3E1AA48"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["1881155D925050DC" "6AA47E0C6C42F0AF"]
+			icon: { id: "feedback:brewing_stand" }
+			id: "1A7432E63D1613ED"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5125C0FA51BD7E7B"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 1.1d
+		}
+	]
+}

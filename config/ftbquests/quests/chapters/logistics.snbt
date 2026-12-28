@@ -6,7 +6,7 @@
 	icon: { id: "feedback:warehouse_dock" }
 	id: "6190C0260C31C601"
 	images: [ ]
-	order_index: 20
+	order_index: 22
 	quest_links: [ ]
 	quests: [
 		{

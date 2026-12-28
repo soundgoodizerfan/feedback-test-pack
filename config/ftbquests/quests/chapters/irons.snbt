@@ -1,0 +1,249 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "irons"
+	group: "50E3F5E4803DB84E"
+	icon: { id: "irons_spellbooks:inscription_table" }
+	id: "5BFC4605498540F0"
+	images: [ ]
+	order_index: 25
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["12E4D5B6A2AE56B2"]
+			icon: { id: "irons_spellbooks:inscription_table" }
+			id: "50FC811CDADEA8F3"
+			optional: true
+			size: 1.80d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "3E1864F8E6D4F684"
+				item: { count: 1, id: "irons_spellbooks:inscription_table" }
+				type: "item"
+			}
+			]
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["50FC811CDADEA8F3"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "32A31887514A52C9"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "42828911D75DE067"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["32A31887514A52C9"]
+			icon: { id: "feedback:ward_gauge" }
+			id: "14B1566ACCB6016D"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "2A9508CB048634F5"
+				item: { count: 1, id: "feedback:ward_gauge" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["50FC811CDADEA8F3" "16B971BDEB1EA601"]
+			icon: { id: "feedback:bracer" }
+			id: "46C3F729B9B7E71E"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "41ACC4543371F95B"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["32A31887514A52C9"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "17276AB97B8C1916"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "26B29E21496D05B2"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["50FC811CDADEA8F3" "399833097802EC90"]
+			icon: { id: "feedback:field_manipulator" }
+			id: "146E44873A711A9A"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "39BEC475003B2FA4"
+				item: { count: 1, id: "feedback:field_manipulator" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["50FC811CDADEA8F3"]
+			icon: { id: "feedback:uranium_glass_block" }
+			id: "6A17B05A74B53DC4"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "462928919463B950"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["6A17B05A74B53DC4"]
+			icon: { id: "feedback:nuclear_rune" }
+			id: "472C57B1903727BB"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "63D160740840B50F"
+				item: { count: 1, id: "feedback:nuclear_rune" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["6A17B05A74B53DC4"]
+			icon: { id: "feedback:radiation_lined_cloth" }
+			id: "0BA9F94EEF56E318"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "7E00519A27A029F2"
+				item: { count: 1, id: "feedback:radiation_lined_cloth" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["50FC811CDADEA8F3"]
+			icon: { id: "feedback:thermometer" }
+			id: "454BE7FA2D11510B"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "2FA859C27EEEEE39"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 6.9d
+		}
+		{
+			dependencies: ["50FC811CDADEA8F3"]
+			icon: { id: "feedback:spellbook" }
+			id: "462D7BA7AF8B30F2"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "74F5E86457091C3D"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 5.8d
+		}
+		{
+			dependencies: ["462D7BA7AF8B30F2"]
+			icon: { id: "feedback:spellbook_ribbons" }
+			id: "3F32AFC70979FEBA"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "57889C6ABAF6AB68"
+				item: { count: 1, id: "feedback:spellbook_ribbons" }
+				type: "item"
+			}
+			{
+				id: "559278CF7EE33263"
+				item: { count: 1, id: "feedback:spellbook_inlay" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["462D7BA7AF8B30F2"]
+			icon: { id: "feedback:spellbook_clasp" }
+			id: "2FFB0A1ECF667D40"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "1D253CCC2CFF5E46"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 6.9d
+		}
+		{
+			dependencies: ["50FC811CDADEA8F3" "497B60C3DCFD7866"]
+			icon: { id: "feedback:staff_focus" }
+			id: "5D65CCF713BD6362"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "256F3192F8363979"
+				item: { count: 1, id: "feedback:staff_focus" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

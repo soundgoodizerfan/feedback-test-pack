@@ -6,7 +6,7 @@
 	icon: { id: "feedback:galvanic_cell" }
 	id: "0F992F6BBD0E4A5B"
 	images: [ ]
-	order_index: 6
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{

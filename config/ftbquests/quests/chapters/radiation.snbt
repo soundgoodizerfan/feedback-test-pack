@@ -6,7 +6,7 @@
 	icon: { id: "feedback:geiger_counter" }
 	id: "01444FD66C887136"
 	images: [ ]
-	order_index: 8
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{

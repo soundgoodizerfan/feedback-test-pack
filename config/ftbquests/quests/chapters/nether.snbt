@@ -6,7 +6,7 @@
 	icon: { id: "minecraft:netherrack" }
 	id: "4CD66899CAD50361"
 	images: [ ]
-	order_index: 2
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{

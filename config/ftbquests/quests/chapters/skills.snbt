@@ -6,7 +6,7 @@
 	icon: { id: "minecraft:book" }
 	id: "300E7291674AE0A7"
 	images: [ ]
-	order_index: 17
+	order_index: 19
 	quest_links: [ ]
 	quests: [
 		{

@@ -6,7 +6,7 @@
 	icon: { id: "minecraft:flint" }
 	id: "48190EF942CBA65B"
 	images: [ ]
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

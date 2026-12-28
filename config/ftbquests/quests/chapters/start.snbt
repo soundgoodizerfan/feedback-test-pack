@@ -1,0 +1,284 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "start"
+	group: "776EC15DBCD97A6F"
+	icon: { id: "feedback:unified_theory" }
+	id: "31181882F3A53657"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "minecraft:grass_block" }
+			id: "518AF3688205FA24"
+			size: 1.80d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "795F0A971758263A"
+				type: "checkmark"
+			}
+			]
+			x: 0.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["518AF3688205FA24"]
+			icon: { id: "feedback:unified_theory" }
+			id: "55044A9FEE9722E5"
+			shape: "circle"
+			tasks: [
+			{
+				id: "6DE63B5ED555B3BB"
+				item: { count: 1, id: "feedback:unified_theory" }
+				type: "item"
+			}
+			]
+			x: 1.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["518AF3688205FA24"]
+			icon: { id: "minecraft:crafting_table" }
+			id: "09404C3359A8566E"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "647AF5A52DA17878"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["518AF3688205FA24"]
+			icon: { id: "minecraft:lever" }
+			id: "179BF7DF0CDC12D3"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "2055D7B9ED379B50"
+				type: "checkmark"
+			}
+			]
+			x: 1.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["518AF3688205FA24"]
+			icon: { id: "minecraft:stone_pickaxe" }
+			id: "2F32AC25BBB8D677"
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				advancement: "feedback:progress/survival/hafted"
+				criterion: ""
+				id: "5DBD330B87AA99DC"
+				type: "advancement"
+			}
+			]
+			x: 1.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["2F32AC25BBB8D677"]
+			icon: { id: "minecraft:campfire" }
+			id: "544DB8E115A7F649"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "feedback:progress/survival/campfire"
+				criterion: ""
+				id: "4F703E4A39576890"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["2F32AC25BBB8D677"]
+			icon: { id: "feedback:furnace" }
+			id: "7B327A14298400D1"
+			shape: "circle"
+			tasks: [
+			{
+				id: "222114F79A6AEFA1"
+				item: { count: 1, id: "feedback:furnace" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["2F32AC25BBB8D677"]
+			icon: { id: "feedback:bed" }
+			id: "6C5AF67286B5D579"
+			size: 1.25d
+			shape: "hexagon"
+			tasks: [
+			{
+				advancement: "feedback:progress/survival/bedroll"
+				criterion: ""
+				id: "146A54031EB530D8"
+				type: "advancement"
+			}
+			]
+			x: 3.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["2F32AC25BBB8D677"]
+			icon: { id: "storagedrawers:oak_full_drawers_1" }
+			id: "658D53EED99A64FE"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3EB43E07280D2DFD"
+				item: { count: 1, id: "storagedrawers:oak_full_drawers_1" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["7B327A14298400D1"]
+			icon: { id: "minecraft:brick" }
+			id: "4631EA2511FF728E"
+			shape: "circle"
+			tasks: [
+			{
+				id: "5A4EDF9FBBA66082"
+				item: { count: 1, id: "minecraft:brick" }
+				count: 8L
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["4631EA2511FF728E"]
+			icon: { id: "feedback:casting_basin" }
+			id: "22533A2B7474186E"
+			shape: "circle"
+			tasks: [
+			{
+				id: "70999A7E6A45D80D"
+				item: { count: 1, id: "feedback:casting_basin" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["22533A2B7474186E"]
+			icon: { id: "minecraft:copper_ingot" }
+			id: "1ABB12A15049C472"
+			shape: "circle"
+			tasks: [
+			{
+				id: "5CA907B3241625B0"
+				item: { count: 1, id: "minecraft:copper_ingot" }
+				type: "item"
+			}
+			]
+			x: 7.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["1ABB12A15049C472"]
+			icon: { id: "minecraft:compass" }
+			id: "421DF84517D28A13"
+			size: 1.50d
+			shape: "octagon"
+			tasks: [
+			{
+				id: "019809541A156A99"
+				type: "checkmark"
+			}
+			]
+			x: 9.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["421DF84517D28A13"]
+			icon: { id: "feedback:firebox" }
+			id: "4C8854FFF4E31885"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "1E905E691BBF1B85"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 2.3d
+		}
+		{
+			dependencies: ["421DF84517D28A13"]
+			icon: { id: "minecraft:shield" }
+			id: "5C786FF823F1FB48"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "6A9FAC021862D582"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["421DF84517D28A13"]
+			icon: { id: "feedback:enchanting_table" }
+			id: "12E4D5B6A2AE56B2"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "2BD4CD752AAC04CA"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["421DF84517D28A13"]
+			icon: { id: "minecraft:emerald" }
+			id: "1541F75296B58083"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "51E1BEC0C1BB6BAC"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 4.6d
+		}
+		{
+			dependencies: ["421DF84517D28A13"]
+			icon: { id: "minecraft:map" }
+			id: "2C706CB90D017957"
+			shape: "rsquare"
+			tasks: [
+			{
+				id: "295B29AB52E49F8E"
+				type: "checkmark"
+			}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+	]
+}

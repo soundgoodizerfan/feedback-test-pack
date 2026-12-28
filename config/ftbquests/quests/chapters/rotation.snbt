@@ -6,7 +6,7 @@
 	icon: { id: "feedback:shaft" }
 	id: "470F3AD9ED1F75BC"
 	images: [ ]
-	order_index: 3
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{

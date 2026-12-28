@@ -6,7 +6,7 @@
 	icon: { id: "feedback:lift" }
 	id: "71B9668A4E7650CB"
 	images: [ ]
-	order_index: 5
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
