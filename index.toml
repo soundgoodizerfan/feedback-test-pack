@@ -130,7 +130,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ec2a95a00f26c8f7e33afbc031d97080065cac9cf314834a4962ba036a616500"
+hash = "529b3b8a6e53b790e11337e4dd051418b9065d84891a18a7260df626b68c9db5"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
@@ -472,6 +472,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "cfb60a9d4548bebc6c03c0e4050d3bc1d5360c27c77ec4bea0337fc943cff5f6"
+metafile = true
+
+[[files]]
+file = "mods/keybind-atlas.pw.toml"
+hash = "5f48508a9cac7b291600d3b91149911278ccea79b65f7a45aa92e5b06882f8ad"
 metafile = true
 
 [[files]]
