@@ -538,5 +538,21 @@
 			x: 6.0d
 			y: 11.5d
 		}
+		{
+			dependencies: ["0911B5BD34011BE8"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "179B7864535D3B8A"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3369BB64C076E816"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 8.0d
+		}
 	]
 }

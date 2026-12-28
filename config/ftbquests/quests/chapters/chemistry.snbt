@@ -62,13 +62,13 @@
 		}
 		{
 			dependencies: ["0242EAEEF85A1464"]
-			icon: { id: "feedback:treatise_chemical_1" }
+			icon: { id: "feedback:treatise_chemistry_1" }
 			id: "2516CD7B854AE284"
 			shape: "circle"
 			tasks: [
 			{
 				id: "10230BD7B723B667"
-				item: { count: 1, id: "feedback:treatise_chemical_1" }
+				item: { count: 1, id: "feedback:treatise_chemistry_1" }
 				type: "item"
 			}
 			]
@@ -150,7 +150,7 @@
 			tasks: [
 			{
 				id: "71815B7911C32F4E"
-				item: { count: 1, id: "feedback:treatise_chemical_2" }
+				item: { count: 1, id: "feedback:treatise_chemistry_2" }
 				type: "item"
 			}
 			{

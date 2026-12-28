@@ -229,13 +229,13 @@
 		}
 		{
 			dependencies: ["3DD80F2973F8178B"]
-			icon: { id: "feedback:treatise_aerospace_1" }
+			icon: { id: "feedback:treatise_propellers_1" }
 			id: "052D43F29EA638A7"
 			shape: "circle"
 			tasks: [
 			{
 				id: "22DD183C35510A51"
-				item: { count: 1, id: "feedback:treatise_aerospace_1" }
+				item: { count: 1, id: "feedback:treatise_propellers_1" }
 				type: "item"
 			}
 			]

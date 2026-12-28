@@ -84,14 +84,14 @@
 		}
 		{
 			dependencies: ["070E69AEE9364565"]
-			icon: { id: "feedback:treatise_mechanical_1" }
+			icon: { id: "feedback:treatise_engines_1" }
 			id: "30AAC9DE9C6AEC18"
 			size: 1.50d
 			shape: "octagon"
 			tasks: [
 			{
 				id: "39FDA0F0ED2A0E6D"
-				item: { count: 1, id: "feedback:treatise_mechanical_1" }
+				item: { count: 1, id: "feedback:treatise_engines_1" }
 				type: "item"
 			}
 			]
@@ -247,13 +247,13 @@
 		}
 		{
 			dependencies: ["30AAC9DE9C6AEC18"]
-			icon: { id: "feedback:treatise_mechanical_2" }
+			icon: { id: "feedback:treatise_engines_2" }
 			id: "701AD4797E2034DD"
 			shape: "circle"
 			tasks: [
 			{
 				id: "40762C4429E86395"
-				item: { count: 1, id: "feedback:treatise_mechanical_2" }
+				item: { count: 1, id: "feedback:treatise_engines_2" }
 				type: "item"
 			}
 			]
@@ -311,13 +311,13 @@
 		}
 		{
 			dependencies: ["30AAC9DE9C6AEC18"]
-			icon: { id: "feedback:treatise_chemical_1" }
+			icon: { id: "feedback:treatise_chemistry_1" }
 			id: "2AE380C7E24931FD"
 			shape: "circle"
 			tasks: [
 			{
 				id: "4FF66A5FBCC4C633"
-				item: { count: 1, id: "feedback:treatise_chemical_1" }
+				item: { count: 1, id: "feedback:treatise_chemistry_1" }
 				type: "item"
 			}
 			]

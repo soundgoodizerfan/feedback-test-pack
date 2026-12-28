@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "treatises"
 	group: "30D13E4776495F39"
-	icon: { id: "feedback:treatise_chemical_1" }
+	icon: { id: "feedback:treatise_chemistry_1" }
 	id: "3B462A8F5EBB4A80"
 	images: [ ]
 	order_index: 12
@@ -21,27 +21,36 @@
 			}
 			]
 			x: 0.0d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["5425EA12527503A4"]
-			icon: { id: "feedback:research_table" }
+			icon: { id: "feedback:engineering_table" }
 			id: "302FC6319252EE02"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "46ED7919D5FBC8C2"
-				item: { count: 1, id: "feedback:research_table" }
-				type: "item"
-			}
-			{
-				id: "0F8F4A1BF5728999"
 				item: { count: 1, id: "feedback:engineering_table" }
 				type: "item"
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 6.9d
+		}
+		{
+			dependencies: ["302FC6319252EE02"]
+			icon: { id: "feedback:engineering_table" }
+			id: "7B55945474B03A39"
+			shape: "puzzle"
+			tasks: [
+			{
+				id: "7AF001A7ADD1D751"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["302FC6319252EE02"]
@@ -62,257 +71,272 @@
 			}
 			]
 			x: 3.0d
-			y: 4.6d
+			y: 6.9d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
-			icon: { id: "feedback:treatise_weapons_1" }
-			id: "1DACE8815CC35CD7"
-			shape: "puzzle"
-			tasks: [
-			{
-				id: "432CEF8B195779F2"
-				item: { count: 1, id: "feedback:treatise_weapons_1" }
-				type: "item"
-			}
-			]
-			x: 4.5d
-			y: 5.8d
-		}
-		{
-			dependencies: ["1DACE8815CC35CD7"]
-			icon: { id: "feedback:treatise_weapons_2" }
+			icon: { id: "feedback:treatise_guns_1" }
 			id: "24D1B8114133AE84"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "3F16838CDB1EAF8B"
-				item: { count: 1, id: "feedback:treatise_weapons_2" }
+				item: { count: 1, id: "feedback:treatise_guns_1" }
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 5.8d
+			x: 4.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["24D1B8114133AE84"]
-			icon: { id: "feedback:treatise_weapons_3" }
+			icon: { id: "feedback:treatise_guns_2" }
 			id: "2949F54C63C68B4B"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "3B79217EFFD37D67"
-				item: { count: 1, id: "feedback:treatise_weapons_3" }
+				item: { count: 1, id: "feedback:treatise_guns_2" }
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 5.8d
+			x: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
-			icon: { id: "feedback:treatise_mechanical_1" }
+			icon: { id: "feedback:treatise_engines_1" }
 			id: "0FBA1F18B3AD4B99"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "18EB2031ED11C914"
-				item: { count: 1, id: "feedback:treatise_mechanical_1" }
+				item: { count: 1, id: "feedback:treatise_engines_1" }
 				type: "item"
 			}
 			]
 			x: 4.5d
-			y: 1.1d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0FBA1F18B3AD4B99"]
-			icon: { id: "feedback:treatise_mechanical_2" }
+			icon: { id: "feedback:treatise_engines_2" }
 			id: "57F7848FDFE7469F"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "591191271BA0A149"
-				item: { count: 1, id: "feedback:treatise_mechanical_2" }
+				item: { count: 1, id: "feedback:treatise_engines_2" }
 				type: "item"
 			}
 			]
 			x: 6.0d
-			y: 1.1d
+			y: 5.8d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
-			icon: { id: "feedback:treatise_aerospace_1" }
+			icon: { id: "feedback:treatise_propellers_1" }
 			id: "5DAE8F639F0F0E30"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "6FEA561CF8BB9B9B"
-				item: { count: 1, id: "feedback:treatise_aerospace_1" }
+				item: { count: 1, id: "feedback:treatise_propellers_1" }
 				type: "item"
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 2.3d
 		}
 		{
-			dependencies: ["5DAE8F639F0F0E30"]
-			icon: { id: "feedback:treatise_aerospace_2" }
+			dependencies: ["1594E709C46D0364"]
+			icon: { id: "feedback:treatise_rockets_1" }
 			id: "4D9912C3F2925E59"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "2022C188E76165CF"
-				item: { count: 1, id: "feedback:treatise_aerospace_2" }
+				item: { count: 1, id: "feedback:treatise_rockets_1" }
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 4.6d
+			x: 4.5d
+			y: 9.2d
 		}
 		{
 			dependencies: ["4D9912C3F2925E59"]
-			icon: { id: "feedback:treatise_aerospace_3" }
+			icon: { id: "feedback:treatise_rockets_2" }
 			id: "07828FB75E773972"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "1333D5BF0AB64778"
-				item: { count: 1, id: "feedback:treatise_aerospace_3" }
+				item: { count: 1, id: "feedback:treatise_rockets_2" }
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 4.6d
+			x: 6.0d
+			y: 9.2d
 		}
 		{
-			dependencies: ["07828FB75E773972"]
-			icon: { id: "feedback:treatise_aerospace_4" }
+			dependencies: ["1594E709C46D0364"]
+			icon: { id: "feedback:treatise_wandering_lights_1" }
 			id: "7E1345D57EA0162A"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "44B278C8538D0C24"
-				item: { count: 1, id: "feedback:treatise_aerospace_4" }
+				item: { count: 1, id: "feedback:treatise_wandering_lights_1" }
 				type: "item"
 			}
 			]
-			x: 9.0d
-			y: 4.6d
+			x: 4.5d
+			y: 12.6d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
-			icon: { id: "feedback:treatise_robotics_1" }
+			icon: { id: "feedback:treatise_exosuits_1" }
 			id: "6BEA8E2C245BD75A"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "54C2A082EAA49E12"
-				item: { count: 1, id: "feedback:treatise_robotics_1" }
+				item: { count: 1, id: "feedback:treatise_exosuits_1" }
 				type: "item"
 			}
 			]
 			x: 4.5d
-			y: 9.2d
+			y: 1.1d
 		}
 		{
-			dependencies: ["6BEA8E2C245BD75A"]
-			icon: { id: "feedback:treatise_robotics_2" }
+			dependencies: ["1594E709C46D0364"]
+			icon: { id: "feedback:treatise_robots_1" }
 			id: "25610486151EC877"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "2E9C6905C69B1E64"
-				item: { count: 1, id: "feedback:treatise_robotics_2" }
+				item: { count: 1, id: "feedback:treatise_robots_1" }
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 9.2d
+			x: 4.5d
+			y: 13.8d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
-			icon: { id: "feedback:treatise_chemical_1" }
+			icon: { id: "feedback:treatise_chemistry_1" }
 			id: "0990178BB899BA6D"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "3BCA2BCB975355D5"
-				item: { count: 1, id: "feedback:treatise_chemical_1" }
+				item: { count: 1, id: "feedback:treatise_chemistry_1" }
 				type: "item"
 			}
 			]
 			x: 4.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["0990178BB899BA6D"]
-			icon: { id: "feedback:treatise_chemical_2" }
+			icon: { id: "feedback:treatise_chemistry_2" }
 			id: "4436A699651A8DFC"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "4107D8EBDA728DA6"
-				item: { count: 1, id: "feedback:treatise_chemical_2" }
+				item: { count: 1, id: "feedback:treatise_chemistry_2" }
 				type: "item"
 			}
 			]
 			x: 6.0d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
-			dependencies: ["4436A699651A8DFC"]
-			icon: { id: "feedback:treatise_chemical_3" }
+			dependencies: ["1594E709C46D0364"]
+			icon: { id: "feedback:treatise_explosives_1" }
 			id: "79419957CE54EF03"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "21BF5CDD4F46DA6C"
-				item: { count: 1, id: "feedback:treatise_chemical_3" }
+				item: { count: 1, id: "feedback:treatise_explosives_1" }
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 3.4d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
-			icon: { id: "feedback:treatise_materials_1" }
+			icon: { id: "feedback:treatise_machine_shop_1" }
 			id: "0E86245A9F97365C"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "058AD2299A1E8CEB"
-				item: { count: 1, id: "feedback:treatise_materials_1" }
+				item: { count: 1, id: "feedback:treatise_machine_shop_1" }
 				type: "item"
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 10.3d
 		}
 		{
 			dependencies: ["0E86245A9F97365C"]
-			icon: { id: "feedback:treatise_materials_2" }
-			id: "482E930D62D19277"
-			shape: "puzzle"
-			tasks: [
-			{
-				id: "69DD21AC25088E65"
-				item: { count: 1, id: "feedback:treatise_materials_2" }
-				type: "item"
-			}
-			]
-			x: 6.0d
-			y: 6.9d
-		}
-		{
-			dependencies: ["482E930D62D19277"]
-			icon: { id: "feedback:treatise_materials_3" }
+			icon: { id: "feedback:treatise_machine_shop_2" }
 			id: "3C48A3201C1CD65F"
 			shape: "puzzle"
 			tasks: [
 			{
 				id: "407F1FC2D9023AC9"
-				item: { count: 1, id: "feedback:treatise_materials_3" }
+				item: { count: 1, id: "feedback:treatise_machine_shop_2" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 10.3d
+		}
+		{
+			dependencies: ["1594E709C46D0364"]
+			icon: { id: "feedback:treatise_electricity_1" }
+			id: "56650DFDC3221BB5"
+			shape: "puzzle"
+			tasks: [
+			{
+				id: "5710BBFE6E71B2A1"
+				item: { count: 1, id: "feedback:treatise_electricity_1" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 6.9d
+		}
+		{
+			dependencies: ["56650DFDC3221BB5"]
+			icon: { id: "feedback:treatise_electricity_2" }
+			id: "656F1A18EA70BC7B"
+			shape: "puzzle"
+			tasks: [
+			{
+				id: "07E24F9762E791C7"
+				item: { count: 1, id: "feedback:treatise_electricity_2" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 6.9d
+		}
+		{
+			dependencies: ["656F1A18EA70BC7B"]
+			icon: { id: "feedback:treatise_electricity_3" }
+			id: "77CDEAF642129AE8"
+			shape: "puzzle"
+			tasks: [
+			{
+				id: "64BC9B4C2345F1F2"
+				item: { count: 1, id: "feedback:treatise_electricity_3" }
 				type: "item"
 			}
 			]
@@ -320,49 +344,19 @@
 			y: 6.9d
 		}
 		{
-			dependencies: ["1594E709C46D0364"]
-			icon: { id: "feedback:treatise_electrical_1" }
-			id: "56650DFDC3221BB5"
+			dependencies: ["77CDEAF642129AE8"]
+			icon: { id: "feedback:treatise_electricity_4" }
+			id: "70E47F7C4A4DC45E"
 			shape: "puzzle"
 			tasks: [
 			{
-				id: "5710BBFE6E71B2A1"
-				item: { count: 1, id: "feedback:treatise_electrical_1" }
+				id: "78CA578D1857C04A"
+				item: { count: 1, id: "feedback:treatise_electricity_4" }
 				type: "item"
 			}
 			]
-			x: 4.5d
-			y: 2.3d
-		}
-		{
-			dependencies: ["56650DFDC3221BB5"]
-			icon: { id: "feedback:treatise_electrical_2" }
-			id: "656F1A18EA70BC7B"
-			shape: "puzzle"
-			tasks: [
-			{
-				id: "07E24F9762E791C7"
-				item: { count: 1, id: "feedback:treatise_electrical_2" }
-				type: "item"
-			}
-			]
-			x: 6.0d
-			y: 2.3d
-		}
-		{
-			dependencies: ["656F1A18EA70BC7B"]
-			icon: { id: "feedback:treatise_electrical_3" }
-			id: "77CDEAF642129AE8"
-			shape: "puzzle"
-			tasks: [
-			{
-				id: "64BC9B4C2345F1F2"
-				item: { count: 1, id: "feedback:treatise_electrical_3" }
-				type: "item"
-			}
-			]
-			x: 7.5d
-			y: 2.3d
+			x: 9.0d
+			y: 6.9d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
@@ -377,7 +371,22 @@
 			}
 			]
 			x: 4.5d
-			y: 0.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["2A7C1AE7ABA3D9A6"]
+			icon: { id: "feedback:treatise_nuclear_2" }
+			id: "4193D5682ED8E63E"
+			shape: "puzzle"
+			tasks: [
+			{
+				id: "5372C1E26FD6CD9F"
+				item: { count: 1, id: "feedback:treatise_nuclear_2" }
+				type: "item"
+			}
+			]
+			x: 6.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["1594E709C46D0364"]
@@ -392,7 +401,7 @@
 			}
 			]
 			x: 4.5d
-			y: 8.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["1926AF7A701FC7FB"]
@@ -407,22 +416,7 @@
 			}
 			]
 			x: 6.0d
-			y: 8.0d
-		}
-		{
-			dependencies: ["14F4F19F812A9F3C"]
-			icon: { id: "feedback:treatise_experience_3" }
-			id: "6EEACE8D4A2185F6"
-			shape: "puzzle"
-			tasks: [
-			{
-				id: "2F28C5E76559AB23"
-				item: { count: 1, id: "feedback:treatise_experience_3" }
-				type: "item"
-			}
-			]
-			x: 7.5d
-			y: 8.0d
+			y: 11.5d
 		}
 	]
 }

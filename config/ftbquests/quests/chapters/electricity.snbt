@@ -376,7 +376,7 @@
 		}
 		{
 			dependencies: ["637ACEE50B401F84"]
-			icon: { id: "feedback:treatise_electrical_1" }
+			icon: { id: "feedback:treatise_electricity_1" }
 			id: "6BB9FDABE2C0C8EB"
 			optional: true
 			size: 0.85d
@@ -384,7 +384,7 @@
 			tasks: [
 			{
 				id: "16361B976A131288"
-				item: { count: 1, id: "feedback:treatise_electrical_1" }
+				item: { count: 1, id: "feedback:treatise_electricity_1" }
 				type: "item"
 			}
 			]
@@ -393,7 +393,7 @@
 		}
 		{
 			dependencies: ["6BB9FDABE2C0C8EB"]
-			icon: { id: "feedback:treatise_electrical_2" }
+			icon: { id: "feedback:treatise_electricity_2" }
 			id: "12C2B88838265C54"
 			optional: true
 			size: 0.85d
@@ -401,7 +401,7 @@
 			tasks: [
 			{
 				id: "3E9DABD105F65FC4"
-				item: { count: 1, id: "feedback:treatise_electrical_2" }
+				item: { count: 1, id: "feedback:treatise_electricity_2" }
 				type: "item"
 			}
 			]
@@ -410,7 +410,7 @@
 		}
 		{
 			dependencies: ["12C2B88838265C54"]
-			icon: { id: "feedback:treatise_electrical_3" }
+			icon: { id: "feedback:treatise_electricity_3" }
 			id: "06419F0120483C04"
 			optional: true
 			size: 0.85d
@@ -418,7 +418,7 @@
 			tasks: [
 			{
 				id: "47B4F1BAAFDC08C4"
-				item: { count: 1, id: "feedback:treatise_electrical_3" }
+				item: { count: 1, id: "feedback:treatise_electricity_3" }
 				type: "item"
 			}
 			]
@@ -427,7 +427,7 @@
 		}
 		{
 			dependencies: ["06419F0120483C04"]
-			icon: { id: "feedback:treatise_electrical_4" }
+			icon: { id: "feedback:treatise_electricity_4" }
 			id: "59D827D95FDDAF55"
 			optional: true
 			size: 0.85d
@@ -435,7 +435,7 @@
 			tasks: [
 			{
 				id: "056063EEC6577099"
-				item: { count: 1, id: "feedback:treatise_electrical_4" }
+				item: { count: 1, id: "feedback:treatise_electricity_4" }
 				type: "item"
 			}
 			]

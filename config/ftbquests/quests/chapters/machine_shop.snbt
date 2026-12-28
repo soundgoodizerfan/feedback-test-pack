@@ -102,13 +102,13 @@
 		}
 		{
 			dependencies: ["0ECF1FE023D6A2AC"]
-			icon: { id: "feedback:treatise_materials_1" }
+			icon: { id: "feedback:treatise_machine_shop_1" }
 			id: "30EF2F72EE3A2D0C"
 			shape: "circle"
 			tasks: [
 			{
 				id: "7520E10EED9B90D1"
-				item: { count: 1, id: "feedback:treatise_materials_1" }
+				item: { count: 1, id: "feedback:treatise_machine_shop_1" }
 				type: "item"
 			}
 			]
