@@ -130,7 +130,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "529b3b8a6e53b790e11337e4dd051418b9065d84891a18a7260df626b68c9db5"
+hash = "aa11d4ddca53a319f8d39c0192032d537781c00926837f1eea6fb7e59b485399"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
@@ -193,6 +193,11 @@ metafile = true
 [[files]]
 file = "mods/apothic-spawners.pw.toml"
 hash = "781fe924f8038f4b54d326b6d90104e56b4639e6d7439ea361165c8d22c97113"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
