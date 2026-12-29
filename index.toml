@@ -470,6 +470,11 @@ hash = "a4594b4148297d9f4a14f3c94150eb81ce380adae64e3c81305d6b6a1fab3534"
 metafile = true
 
 [[files]]
+file = "mods/irons-nouveau.pw.toml"
+hash = "6253014c4f8f31e5246517eec0a0fea99e36354e3e50f75039ab928062db76f4"
+metafile = true
+
+[[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "052f7557de9ed75f093304c3798ff333f6b4af9fb6811740f9f3ca80394c6b24"
 metafile = true
@@ -581,6 +586,11 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
+metafile = true
+
+[[files]]
+file = "mods/mowzie-nouveau.pw.toml"
+hash = "7c86c0c43c2de632848fdf35a6077b5c84c87fb88196e1c26d1d287ba07330b0"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Iron & Nouveau"
+filename = "irons-nouveau-0.17.51-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c6cf5b0ee8ba68c6323da65d11cb0d7114966b3e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10212447
+project-id = 1726248
