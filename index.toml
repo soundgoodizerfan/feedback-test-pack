@@ -122,7 +122,7 @@ hash = "5cf1290ecebcc4661cda1d76c0f4806b70a837f48178d648552bd4edaa91ca69"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/world.snbt"
-hash = "7a9cd5bfd4312287ce82463dd2eec600320491c24ea43db260c25eac3e9db216"
+hash = "c50c391dd6ddf978d362d1b4959c76193086d1ef7ecac44527b16bac3565540d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -130,7 +130,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "662761fc3b83c11eccadca14a17b4961b2edcfda52cce9bd3463e5df2c267939"
+hash = "18df76b48b936e591d2d633fa071df46f338855dcfd17f34a85ebb84d65fcfe8"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
@@ -425,6 +425,11 @@ hash = "98c4a90bfe7f934f6ef0b5ae2dec5881594d75f4c077545e1db01d63d6483eed"
 metafile = true
 
 [[files]]
+file = "mods/goety-twilight.pw.toml"
+hash = "9aa703fd32145b8ff17a8be37398c4b047098cdfa0b2bb4c69c7139fe7d4e342"
+metafile = true
+
+[[files]]
 file = "mods/goety.pw.toml"
 hash = "80513c5e153fb5f2983ac9281ee6d39a26838ed4e3218db08d99237a15faa85f"
 metafile = true
@@ -477,6 +482,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "cfb60a9d4548bebc6c03c0e4050d3bc1d5360c27c77ec4bea0337fc943cff5f6"
+metafile = true
+
+[[files]]
+file = "mods/kaelos-gems-apotheosis-addon.pw.toml"
+hash = "0ebf1066b9a77a633a319731ec8b140b5eeb6e678625be91afb03e912b15e769"
 metafile = true
 
 [[files]]
@@ -739,6 +749,11 @@ hash = "6d9eaf43c14c66465e87bf03cc5cb5ecef57b3f2e8063c52f6332d33689d30be"
 metafile = true
 
 [[files]]
+file = "mods/spellbooks-of-twilight-irons-spells-x-the-twilight.pw.toml"
+hash = "a0c9c219a911dc8e71eaece2cc975b3683515f030c816a8fd8d006b88aad9498"
+metafile = true
+
+[[files]]
 file = "mods/storage-drawers.pw.toml"
 hash = "9f0cd1d096b591cb49077fbe4f95a1e24a93354cd9b4d77e74c49af2d29381cf"
 metafile = true
@@ -796,6 +811,11 @@ metafile = true
 [[files]]
 file = "mods/trashslot.pw.toml"
 hash = "b1908d3251d722ec5c18f2483b8c56743d7cae91f644caa6d82e1b3b5b64f604"
+metafile = true
+
+[[files]]
+file = "mods/twilight-endgame.pw.toml"
+hash = "3f4c1ef847e6b1bd6535b9a228ded3bb2828dd3819648664bff179c287a6961c"
 metafile = true
 
 [[files]]

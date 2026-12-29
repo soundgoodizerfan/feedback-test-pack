@@ -707,6 +707,21 @@
 			y: 1.1d
 		}
 		{
+			dependencies: ["46F05E247645914D"]
+			icon: { id: "twilight_endgame:ruler_trophy" }
+			id: "60DA1510A56E6E9D"
+			shape: "hexagon"
+			tasks: [
+			{
+				id: "0E67B5D9A48E02E2"
+				item: { count: 1, id: "twilight_endgame:ruler_trophy" }
+				type: "item"
+			}
+			]
+			x: 13.5d
+			y: 1.1d
+		}
+		{
 			dependencies: ["321A702C94A1FE7D"]
 			icon: { id: "minecraft:sculk_shrieker" }
 			id: "032BA513EEE94F1C"

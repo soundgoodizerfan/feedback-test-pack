@@ -1,0 +1,13 @@
+name = "Goety Twilight"
+filename = "GoetyTwilight-1.21.1NeoForge-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6il7Iboo/versions/kQFrEkrb/GoetyTwilight-1.21.1NeoForge-2.0.0.jar"
+hash-format = "sha512"
+hash = "9bf60b2cb027a15461af2c771454e62e77ffb5e2b75a74bc6346c6c3a71a293ffde2a68e93fc51848eb7fe0de29f7660cbe18ae1d49061f6fb0676fa4e2c764c"
+
+[update]
+[update.modrinth]
+mod-id = "6il7Iboo"
+version = "kQFrEkrb"
