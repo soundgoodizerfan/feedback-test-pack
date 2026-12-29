@@ -50,7 +50,21 @@
 			}
 			]
 			x: 3.0d
-			y: 8.0d
+			y: 14.9d
+		}
+		{
+			dependencies: ["7B55945474B03A39"]
+			icon: { id: "feedback:blank_treatise" }
+			id: "3F1CEA5C38FFB3A2"
+			shape: "puzzle"
+			tasks: [
+			{
+				id: "5533D4D66B77E13D"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 14.9d
 		}
 		{
 			dependencies: ["302FC6319252EE02"]

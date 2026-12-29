@@ -400,7 +400,7 @@
 	quest.18C7702B2C1FCAB2.title: "The Acropolis"
 	quest.190E29F3D38A0E3E.quest_desc: ["a &6&lcrank linkage&r turns a turning shaft into strokes for the machine in front of it. shaft behind, machine in front, like a very orderly queue." "" "right-click toggles the throw: long is gentle, short is hard. gearing the line down trades rate for strength."]
 	quest.190E29F3D38A0E3E.title: "Make It Swing"
-	quest.1926AF7A701FC7FB.quest_desc: ["opens the orb absorber, crystal holder and bank, the ore, trade and smelter taps, and the disenchanting stone. proven by a tap or crystal holder that takes experience in. finally, somewhere sensible to put all those glowing orbs."]
+	quest.1926AF7A701FC7FB.quest_desc: ["opens the orb absorber, crystal holder and bank, the ore, trade and smelter taps, and the disenchanting stone. proven by an ore tap or crystal holder that takes experience in. finally, somewhere sensible to put all those glowing orbs."]
 	quest.1926AF7A701FC7FB.title: "Experience Treatise I: Storing and Drawing"
 	quest.192FBB27B7AB7700.quest_desc: ["ammonia plus an acid makes &6&lfertilizer&r. use it on a crop to feed it: it grows about three times as fast and, harvested ripe, drops about half again as much, until harvested." "" "warning: a second dose on a crop that is still fed scorches it and drops nothing. the wheat is not impressed by your enthusiasm."]
 	quest.192FBB27B7AB7700.title: "Fertilizer"
@@ -531,7 +531,7 @@
 	quest.24D1B8114133AE84.title: "Guns Treatise I"
 	quest.24E379540688CCDC.quest_desc: ["an old factory with the harbinger asleep inside. you have to wake it."]
 	quest.24E379540688CCDC.title: "The Ancient Factory"
-	quest.2516CD7B854AE284.quest_desc: ["pressure vessels, boilers, gas tanks, the mixer, the vacuum pump and the flare stack all need &6&lchemistry treatise i: pressure&r. clerics sell it; you can also prove it with a prototype. see &d&o&nthe treatises&r chapter for the ways to get a volume. yes, there is homework."]
+	quest.2516CD7B854AE284.quest_desc: ["pressure vessels, boilers, gas tanks, the mixer, the vacuum pump and the flare stack all need &6&lchemistry treatise i: pressure&r. clerics sell it; you can also prove a prototype and write it up. see &d&o&nthe treatises&r chapter for the ways to get a volume. yes, there is homework."]
 	quest.2516CD7B854AE284.title: "Chemistry Treatise I"
 	quest.252231A436A83BBD.quest_desc: ["a forge in the nether, and the netherite monstrosity that was built in it."]
 	quest.252231A436A83BBD.title: "The Soul Forge"
@@ -826,7 +826,7 @@
 	quest.3BF772D0EB6FB330.title: "Bound Resonator"
 	quest.3C2289E89E9544E2.quest_desc: ["writes rites and blob disks for 40 experience points each. a library card, priced in levels."]
 	quest.3C2289E89E9544E2.title: "Research Table"
-	quest.3C48A3201C1CD65F.quest_desc: ["opens die sinking at the engineering table. on top of machine shop i, you prove it by cutting your first die by hand in a vice. a file, a vice and a great deal of patience."]
+	quest.3C48A3201C1CD65F.quest_desc: ["opens die sinking at the engineering table. on top of machine shop i, you prove it by cutting a die by hand in a vice, which marks the die proven. write it up at the engineering table like a prototype; the die is used up. a file, a vice and a great deal of patience."]
 	quest.3C48A3201C1CD65F.title: "Machine Shop Treatise II: Cutting Dies"
 	quest.3C5E85837AB7B4DC.quest_desc: ["wear a pack heavier than it is rated for, and feel it. you will feel it." "" "over the rating you are slower and cannot sprint, and the strap wears until it lets go. watch the strap, because it will not warn you politely."]
 	quest.3C5E85837AB7B4DC.title: "Pack Mule"
@@ -864,6 +864,8 @@
 	quest.3E772FCE1BE2AB3C.title: "Dosimeter"
 	quest.3EB3E80BE9BE5B61.quest_desc: ["sneak-use a slice of bread on a block, lay foods on it and close it with a second slice. minced meat inside makes a burger, and anything else a &6&lsandwich&r." "" "notice what the name asks of the filling."]
 	quest.3EB3E80BE9BE5B61.title: "Between Two Slices"
+	quest.3F1CEA5C38FFB3A2.quest_desc: ["a proven prototype and a &d&o&nblank treatise&r meet on the engineering table's &d&o&ntreatise&r tab, with a hammer at hand. there you fix the design: find the bodged parts on the drawing and draw each at the right thickness. a poor showing still gets the book, only with rougher notes." "" "one prototype makes one &d&o&ntreatise&r and is used up. a modular one gives its parts back, a machine what it was crafted from. a demolition charge or grenade does not survive its own success: if the blast breaks a block it leaves a prototype wreck, which writes up the same way. nothing else leaves anything when it wears out, so do not be sentimental for too long."]
+	quest.3F1CEA5C38FFB3A2.title: "Writing It Up"
 	quest.3F32AFC70979FEBA.quest_desc: ["two optional additions to a spellbook. ribbon markers shorten cooldowns and cost a little mana." "" "a spine inlay turns the book's general spell power into power for the one school whose element its material holds best, and every other school pays for it. a book with no general power to spare gives it nothing to work with."]
 	quest.3F32AFC70979FEBA.title: "Ribbons and Spine Inlay"
 	quest.3F60BA8D27ACE616.quest_desc: ["turns essentia from a store into gas, one way only. no returns. made at the arcane workbench once its thaumonomicon research is done."]
@@ -1135,7 +1137,7 @@
 	quest.541906CF9CFAE367.title: "Sliced and Minced"
 	quest.541A9CAB4B029154.quest_desc: ["sorcerer, arcanist and battlemage pieces convert into modular armour, and armour made of magebloom fibre counts as &6&lmage armour&r: mana, regeneration and perks follow it."]
 	quest.541A9CAB4B029154.title: "Mage Armour"
-	quest.5425EA12527503A4.quest_desc: ["a &d&o&ntreatise&r is a numbered book on one school of engineering. you keep it forever, and every volume is its own subject. craft a &6&lblank treatise&r from two paper, leather and an ink sac, shapeless: it is what you write on when you take a specimen apart. yes, it is a diary for machines."]
+	quest.5425EA12527503A4.quest_desc: ["a &d&o&ntreatise&r is a numbered book on one school of engineering. you keep it forever, and every volume is its own subject. craft a &6&lblank treatise&r from two paper, leather and an ink sac, shapeless: it is what you write on when you take a specimen apart, or write up a proven prototype. yes, it is a diary for machines."]
 	quest.5425EA12527503A4.title: "Blank Treatise"
 	quest.54462BE323DE3EAD.quest_desc: ["&c&othe irradiated ghoul focus raises a ghoul that stays and serves like any of Goety's zombies, up to four of them.&r a contamination focus taints the ground, and a creature that dies there gets up as yours." "" "&c&oradiation heals them.&r one that has soaked up enough over its life becomes a super mutant, a slow, broad brute with a ground slam. you only get one of those at a time, and a ghoul in a space too tight for that bulk stays a ghoul until it has room." "" "warning: a ghoul doses whatever it is fighting up close, and a super mutant that is struck down gets up again unless it is set alight where it lies."]
 	quest.54462BE323DE3EAD.title: "Ghouls"
@@ -1324,7 +1326,7 @@
 	quest.6637646D7520CB5F.title: "A Sea of Liquid Nitrogen"
 	quest.663AA5380125CCDD.quest_desc: ["a metal plate seated by hand in a swivel mount: the shinier, the more it passes on. stand between mirror and target, crouch and click the mirror with an empty hand, and the light goes to where you look, up to &b32 blocks&r. it needs open sky and rests at night and in rain. needs engines &d&o&ntreatise i&r." "" "notice that one good mirror at noon holds a block only about &b100 tu&r above the air; it takes several to do much more."]
 	quest.663AA5380125CCDD.title: "Borrowed Sunlight"
-	quest.664A8F2513C4B693.quest_desc: ["a die for a shaped part is copied from a finished one. at the engineering table, a die-stock ingot (a steel, tungsten, bronze, iron and so on) and a master piece, say a bullet or a screw, are filed into a die of that shape. needs machine shop &d&o&ntreatise ii&r." "" "there is also a way with no master piece: clamp a die-stock ingot in a vice and right click it with an empty hand to pick a die family, then a file-headed hafted tool harder than the ingot cuts it into that family's die. that needs materials iii nearby too." "" "bullets, shot, belt and box feeds, screws and machine bolts, lenses, gun stocks, bayonets, bipods, fiber, receivers, foregrips and more then ask for the matching die, seated in a bench or vice die slot. the plain steps of each group need none, and neither does filing a screw or machine bolt by hand."]
+	quest.664A8F2513C4B693.quest_desc: ["a die for a shaped part is copied from a finished one. at the engineering table, a die-stock ingot (a steel, tungsten, bronze, iron and so on) and a master piece, say a bullet or a screw, are filed into a die of that shape. needs machine shop &d&o&ntreatise ii&r." "" "there is also a way with no master piece: clamp a die-stock ingot in a vice and right click it with an empty hand to pick a die family, then a file-headed hafted tool harder than the ingot cuts it into that family's die. that needs machine shop &d&o&ntreatise i&r nearby. without &d&o&ntreatise ii&r, a die cut this way is marked proven, and writes up as that volume." "" "bullets, shot, belt and box feeds, screws and machine bolts, lenses, gun stocks, bayonets, bipods, fiber, receivers, foregrips and more then ask for the matching die, seated in a bench or vice die slot. the plain steps of each group need none, and neither does filing a screw or machine bolt by hand."]
 	quest.664A8F2513C4B693.title: "Sinking a Die"
 	quest.668F7D1EE6B7EC9F.quest_desc: ["a &6&lbearing&r is a shaft that turns easily, and it is an ingredient in most machines. quietly important, like the person who always brings the snacks." "" "friction costs power per turn. a long run of plain shafts without support costs double, so fit a bearing now and then. this is built at the engineering table."]
 	quest.668F7D1EE6B7EC9F.title: "Less Friction"
@@ -1560,7 +1562,7 @@
 	quest.7731B26B27329C14.title: "A Prompt in the Dark"
 	quest.77754AE773BC3C35.quest_desc: ["the crude blast furnace rebuilt in steel. it holds its heat better and, unlike the crude one, takes a mounted thermometer. built at the engineering table. finally, a furnace that will tell you things."]
 	quest.77754AE773BC3C35.title: "Improved Blast Furnace"
-	quest.77CDEAF642129AE8.quest_desc: ["opens vacuum tubes, resonators, lattices, the electric controller, computers and the feedbacker. proven by a controller that runs a program. this is where the wires start to think they are clever."]
+	quest.77CDEAF642129AE8.quest_desc: ["opens vacuum tubes, resonators, lattices, the electric controller, computers and the feedbacker. proven by a controller whose program switches a device. this is where the wires start to think they are clever."]
 	quest.77CDEAF642129AE8.title: "Electricity Treatise III: Circuits"
 	quest.77DDFED06211ECE2.quest_desc: ["dissolve salt in water in the reactor, then split the brine in the electrolyser. &c&onotice what comes out: hydrogen, toxic chlorine, and lye that stays in the cell.&r one pot, three outcomes, only one of them friendly. water a pump draws from an ocean or beach pool already carries salt, does not mix with fresh water in a tank, and a vessel boiling it leaves salt behind."]
 	quest.77DDFED06211ECE2.title: "Brine and Lye"
@@ -1622,7 +1624,7 @@
 	quest.7B4C23CED4A90337.title: "Point Taken"
 	quest.7B5346F28EFB8F55.quest_desc: ["soul oil seeps in the nether, or can be retorted from soul sand in the reactor. &c&oit burns hot and brings its own oxygen, so it does not need your permission to burn.&r"]
 	quest.7B5346F28EFB8F55.title: "Soul Cooking"
-	quest.7B55945474B03A39.quest_desc: ["without a volume, the engineering table will still build the few things that prove it, as &6&lprototypes&r: half strength, loose, and good for about ten minutes of work before they give out. make one do its real job and everyone near writes the volume. the fresher the prototype when it does, the cleaner the notes." "" "you need the volume below it and whatever other schools it leans on, one missing volume at a time. no instrument will read a prototype. it is research with a short warranty."]
+	quest.7B55945474B03A39.quest_desc: ["without a volume, the engineering table will still build the few things that prove it, as &6&lprototypes&r: half strength, loose, and good for about ten minutes of work before they give out. a modular one has a single design: any material its parts will take, but no other build. jei lists it. make one do its real job and it is marked proven, which is not yet a book. proven or not, it still gives out." "" "you need the volume below it and whatever other schools it leans on, one missing volume at a time. a part from the same volume works inside its prototype, such as a memory board in an electric controller, an ore pickup in an ore tap or a charge cell in a catalyst tap. no instrument will read a prototype. it is research with a short warranty."]
 	quest.7B55945474B03A39.title: "Prototypes"
 	quest.7B5D22C0C7A7DC28.quest_desc: ["&c&oirradiate conjures a dose of radiation; linings and heavy armour stop part of it.&r magnetize drags whatever carries magnetic metal and pushes off diamagnetic matter, worn, held or lying loose. metal past its curie point is let be. ars nouveau's own lightning hits wet feet and metal armour harder, and wiring takes it as a surge, a voltage band higher for each amplify." "" "   &c&owarning: your own iron answers magnetize too, and the hot spot that extend time leaves behind irradiate does not spare its author.&r"]
 	quest.7B5D22C0C7A7DC28.title: "Dangerous Glyphs"
