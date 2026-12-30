@@ -418,6 +418,70 @@
 			y: 1.1d
 		}
 		{
+			dependencies: ["75F093FE062CF6EE"]
+			icon: { id: "feedback:polypropylene_ingot" }
+			id: "07CB8C6EC893585D"
+			shape: "circle"
+			tasks: [
+			{
+				id: "40882CF856F7EC75"
+				item: { count: 1, id: "feedback:polypropylene_ingot" }
+				type: "item"
+			}
+			]
+			x: 18.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["07CB8C6EC893585D"]
+			icon: { id: "feedback:synthetic_rubber_ingot" }
+			id: "6C211F25A70C0302"
+			shape: "circle"
+			tasks: [
+			{
+				id: "0923716383E4C1AB"
+				item: { count: 1, id: "feedback:synthetic_rubber_ingot" }
+				type: "item"
+			}
+			]
+			x: 19.5d
+			y: 1.1d
+		}
+		{
+			dependencies: ["75F093FE062CF6EE"]
+			icon: { id: "feedback:pvc_ingot" }
+			id: "28E2D9D8AA714863"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4169457E9249F71A"
+				item: { count: 1, id: "feedback:pvc_ingot" }
+				type: "item"
+			}
+			]
+			x: 18.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["07CB8C6EC893585D"]
+			icon: { id: "feedback:carbon_fibre_plate" }
+			id: "66650D0D444330DE"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5A862D279EF14D41"
+				item: { count: 1, id: "feedback:carbon_fibre_plate" }
+				type: "item"
+			}
+			]
+			x: 19.5d
+			y: 2.3d
+		}
+		{
 			dependencies: ["2F0D4EA98BD3FE00"]
 			icon: { id: "feedback:reactor" }
 			id: "7B5346F28EFB8F55"

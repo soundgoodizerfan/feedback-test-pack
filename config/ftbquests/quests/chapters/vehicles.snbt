@@ -138,8 +138,7 @@
 			}
 			{
 				id: "06B8276FD2F75B11"
-				item: { count: 1, id: "feedback:tire_rubber" }
-				type: "item"
+				type: "checkmark"
 			}
 			]
 			x: 4.5d
@@ -308,7 +307,7 @@
 			y: 6.9d
 		}
 		{
-			dependencies: ["3DD80F2973F8178B"]
+			dependencies: ["3DD80F2973F8178B" "6C211F25A70C0302"]
 			icon: { id: "feedback:gas_cell_rubber" }
 			id: "483635807FBD0F9D"
 			shape: "circle"

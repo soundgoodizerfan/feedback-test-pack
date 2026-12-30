@@ -21,7 +21,7 @@
 			}
 			]
 			x: 0.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["7E635D5E86C39D54" "1959520F5ADC28E4"]
@@ -36,7 +36,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["190E29F3D38A0E3E"]
@@ -51,7 +51,7 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["43F12EA7A42327D1"]
@@ -66,7 +66,7 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["0ECF1FE023D6A2AC"]
@@ -83,7 +83,7 @@
 			}
 			]
 			x: 6.0d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["190E29F3D38A0E3E"]
@@ -98,7 +98,7 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0ECF1FE023D6A2AC"]
@@ -113,7 +113,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["30EF2F72EE3A2D0C"]
@@ -133,7 +133,7 @@
 			}
 			]
 			x: 7.5d
-			y: 5.8d
+			y: 1.1d
 		}
 		{
 			dependencies: ["30EF2F72EE3A2D0C"]
@@ -158,7 +158,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["3E5A9F220E315BE6" "558657879EC52D94"]
@@ -173,7 +173,7 @@
 			}
 			]
 			x: 9.0d
-			y: 6.9d
+			y: 2.3d
 		}
 		{
 			dependencies: ["3E5A9F220E315BE6" "558657879EC52D94"]
@@ -188,7 +188,7 @@
 			}
 			]
 			x: 9.0d
-			y: 5.8d
+			y: 1.1d
 		}
 		{
 			dependencies: ["3BD49727B6A0EE3B"]
@@ -203,7 +203,7 @@
 			}
 			]
 			x: 10.5d
-			y: 5.8d
+			y: 1.1d
 		}
 		{
 			dependencies: ["3E5A9F220E315BE6"]
@@ -218,7 +218,7 @@
 			}
 			]
 			x: 9.0d
-			y: 4.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["79938B1C86A26278" "6EB3711E876C19F1"]
@@ -235,7 +235,7 @@
 			}
 			]
 			x: 9.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["5D34168FC4ADB432"]
@@ -251,7 +251,7 @@
 			}
 			]
 			x: 10.5d
-			y: 1.1d
+			y: 6.9d
 		}
 		{
 			dependencies: ["5D34168FC4ADB432"]
@@ -266,7 +266,7 @@
 			}
 			]
 			x: 10.5d
-			y: 4.6d
+			y: 2.3d
 		}
 		{
 			dependencies: ["5D34168FC4ADB432"]
@@ -281,7 +281,7 @@
 			}
 			]
 			x: 10.5d
-			y: 0.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5D34168FC4ADB432"]
@@ -303,7 +303,7 @@
 			}
 			]
 			x: 10.5d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["096CDFF9C8FDAAF5"]
@@ -320,7 +320,7 @@
 			}
 			]
 			x: 12.0d
-			y: 2.3d
+			y: 4.6d
 		}
 		{
 			dependencies: ["7E635D5E86C39D54" "558657879EC52D94"]
@@ -337,7 +337,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["5D34168FC4ADB432"]
@@ -359,7 +359,7 @@
 			}
 			]
 			x: 10.5d
-			y: 3.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["563AB428B0FFAA56"]
@@ -382,6 +382,40 @@
 			{
 				id: "7B8F46989905D66E"
 				item: { count: 1, id: "feedback:tube_station" }
+				type: "item"
+			}
+			]
+			x: 12.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["5D34168FC4ADB432" "28E2D9D8AA714863"]
+			icon: { id: "feedback:blank_music_disc" }
+			id: "78F02975D7376732"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "6096D19D94CF1E40"
+				item: { count: 1, id: "feedback:blank_music_disc" }
+				type: "item"
+			}
+			]
+			x: 10.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["78F02975D7376732" "4B3E8636338ECF59"]
+			icon: { id: "feedback:record_stamper" }
+			id: "4CC5AF876BF2416E"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "30D29829E96A94F1"
+				item: { count: 1, id: "feedback:record_stamper" }
 				type: "item"
 			}
 			]

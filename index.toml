@@ -18,7 +18,7 @@ hash = "07fa5e21dab7971e2fddb1e143e0075a4a823eeae25f13948cfb1aed28055314"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chemistry.snbt"
-hash = "291bbeabebbfc8c26dd4fcff4f9de15701241fe0c3764d89d09992b7ed4bc892"
+hash = "3c8fe0dff74ea4466c2a58d1cc7ffee886698cf7c10ed95dbed384225b701910"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/combat.snbt"
@@ -62,7 +62,7 @@ hash = "8a04df50174d5d3c569e8506536a2e757b75e7c11f4e4882d20985ca3141351b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/machine_shop.snbt"
-hash = "8b65df77686115ddab94901830b0e42a98fb270ce040594912e68109ae890f5a"
+hash = "791ed72cec15fcb6bc2efd872ed07c0bd399b5216c657419dc406baee82829d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
@@ -114,7 +114,7 @@ hash = "675f18b258e1e31d4c71b09cb195f9d42d57d5b00e6bc657e3d405303eb3e225"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/vehicles.snbt"
-hash = "58c3712440932117bded80bffe654548bfac687fbcc30715f438b3243445b7a8"
+hash = "b2964a8e6c0468aa2f9946dd146325c97a8212daedc0340476b922103be1b846"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
@@ -130,7 +130,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "18df76b48b936e591d2d633fa071df46f338855dcfd17f34a85ebb84d65fcfe8"
+hash = "ae95139f659c8d3e729d10e606ea48a2e36bff7aa6b6f68f6ae00735bb86e35e"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
