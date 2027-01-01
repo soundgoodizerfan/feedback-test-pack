@@ -113,7 +113,7 @@
 			}
 			]
 			x: 3.0d
-			y: 0.0d
+			y: 10.3d
 		}
 		{
 			dependencies: ["3F98FDDA03DBC73E"]
@@ -135,7 +135,7 @@
 			}
 			]
 			x: 4.5d
-			y: 0.0d
+			y: 10.3d
 		}
 		{
 			dependencies: ["1B8B4D8305F1C1A7"]
@@ -250,8 +250,8 @@
 			y: 5.8d
 		}
 		{
-			dependencies: ["46C278743EDC5F3D" "68C871680B024316"]
-			icon: { id: "feedback:feedbacker" }
+			dependencies: ["46C278743EDC5F3D"]
+			icon: { id: "feedback:sprung_plate" }
 			id: "0F3A9B2F40F15721"
 			optional: true
 			size: 0.85d
@@ -259,7 +259,7 @@
 			tasks: [
 			{
 				id: "11015D80D7ECA59F"
-				item: { count: 1, id: "feedback:feedbacker" }
+				item: { count: 1, id: "feedback:sprung_plate" }
 				type: "item"
 			}
 			]
@@ -348,7 +348,7 @@
 		}
 		{
 			dependencies: ["46C278743EDC5F3D"]
-			icon: { id: "feedback:knuckleblaster" }
+			icon: { id: "feedback:blast_chamber" }
 			id: "0682BBC454BFE1E8"
 			optional: true
 			size: 0.85d
@@ -356,7 +356,7 @@
 			tasks: [
 			{
 				id: "11DC937543758C1F"
-				item: { count: 1, id: "feedback:knuckleblaster" }
+				item: { count: 1, id: "feedback:blast_chamber" }
 				type: "item"
 			}
 			]
@@ -365,7 +365,7 @@
 		}
 		{
 			dependencies: ["46C278743EDC5F3D"]
-			icon: { id: "feedback:whiplash" }
+			icon: { id: "feedback:line_launcher" }
 			id: "2A91852D562C237F"
 			optional: true
 			size: 0.85d
@@ -373,12 +373,28 @@
 			tasks: [
 			{
 				id: "2346EC4255CDA361"
-				item: { count: 1, id: "feedback:whiplash" }
+				item: { count: 1, id: "feedback:line_launcher" }
 				type: "item"
 			}
 			]
 			x: 4.5d
 			y: 1.1d
+		}
+		{
+			dependencies: ["46C278743EDC5F3D"]
+			icon: { id: "feedback:bracer" }
+			id: "76BF981425EC53A7"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "6BEC31F0E52CB783"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 9.2d
 		}
 		{
 			dependencies: ["6C6DCC82A2C3A0F0" "1959520F5ADC28E4"]
@@ -408,10 +424,10 @@
 			}
 			]
 			x: 3.0d
-			y: 6.9d
+			y: 0.0d
 		}
 		{
-			dependencies: ["2C4866A70BAB0533" "3B54FD369A3E9261"]
+			dependencies: ["3B54FD369A3E9261"]
 			icon: { id: "feedback:exo_chest_frame" }
 			id: "32F927222D3C6699"
 			size: 1.50d
@@ -498,6 +514,37 @@
 			]
 			x: 9.0d
 			y: 4.6d
+		}
+		{
+			dependencies: ["2C4866A70BAB0533"]
+			icon: { id: "feedback:exo_bracer" }
+			id: "0A41B830443F1CB6"
+			shape: "circle"
+			tasks: [
+			{
+				id: "6CCE36342852CB6D"
+				item: { count: 1, id: "feedback:exo_bracer" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A41B830443F1CB6"]
+			icon: { id: "feedback:exo_bracer" }
+			id: "7C8F5712907E4C33"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "324964D6D30D5EDD"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["082A8FD85D8ED59C"]

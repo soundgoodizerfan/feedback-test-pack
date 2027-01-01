@@ -469,5 +469,22 @@
 			x: 3.0d
 			y: 4.6d
 		}
+		{
+			dependencies: ["2A33FE8D79515479" "558657879EC52D94" "1B8B4D8305F1C1A7"]
+			icon: { id: "feedback:kill_counter" }
+			id: "3E44875FAE7BC167"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "1C8656C68F35013B"
+				item: { count: 1, id: "feedback:kill_counter" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 10.3d
+		}
 	]
 }

@@ -18,11 +18,11 @@ hash = "07fa5e21dab7971e2fddb1e143e0075a4a823eeae25f13948cfb1aed28055314"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chemistry.snbt"
-hash = "3c8fe0dff74ea4466c2a58d1cc7ffee886698cf7c10ed95dbed384225b701910"
+hash = "26055ea45d4a4e264a9d40ab97ad793ea508f792068ba5031d83accc95ae4ac5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/combat.snbt"
-hash = "93c78ac65a535203350b86211998267b0c55bb1a413af237b9bc0fe6ac05fec9"
+hash = "8282bf929ac36b65f76131b34cf6ea206ffdc7f5cbe35bb56f8868ecca0b40c7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/control.snbt"
@@ -42,7 +42,7 @@ hash = "9a4e52bda67e382f37c422814c58a309c8cce00b6983e1684ddc2db2a6853276"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
-hash = "0c6c4e32ba7f69be95af9d90a12710e8b9432a6e04035bc943c4ebe922a05c79"
+hash = "b09431f3682b45e6be7bcaad78ea8c53b19cc60af46d5200c2d6126d2a1fcacd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/goety.snbt"
@@ -90,7 +90,7 @@ hash = "1cd610f680d00354b6170ff3472162265a40efa028e8fe11cd8ed7b01fb69af2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skills.snbt"
-hash = "71c0c68013ccabd4c9dd521c10b9fc8d0d8f25376a3d14238482eebdcf81eaf2"
+hash = "de37b0e527d494d656ae8df1f2f25ede46f9df7d166c92da017ae3d8e687498e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
@@ -118,7 +118,7 @@ hash = "b2964a8e6c0468aa2f9946dd146325c97a8212daedc0340476b922103be1b846"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
-hash = "5cf1290ecebcc4661cda1d76c0f4806b70a837f48178d648552bd4edaa91ca69"
+hash = "4c495991a2127fefbdbe080a045c971f3bfce0155e6768846cabede93580efc7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/world.snbt"
@@ -130,7 +130,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ae95139f659c8d3e729d10e606ea48a2e36bff7aa6b6f68f6ae00735bb86e35e"
+hash = "839340c8d74ceb47bd7754c1e64d2669f8d65cdbfe1ddbc24e17aec970eeeda2"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"

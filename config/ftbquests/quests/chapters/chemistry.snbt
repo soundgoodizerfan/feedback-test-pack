@@ -62,6 +62,21 @@
 		}
 		{
 			dependencies: ["0242EAEEF85A1464"]
+			icon: { id: "feedback:fluid_tank" }
+			id: "197E5A9EDA795464"
+			shape: "circle"
+			tasks: [
+			{
+				id: "333CBE4EB89FA16D"
+				item: { count: 1, id: "feedback:fluid_tank" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 5.8d
+		}
+		{
+			dependencies: ["0242EAEEF85A1464"]
 			icon: { id: "feedback:treatise_chemistry_1" }
 			id: "2516CD7B854AE284"
 			shape: "circle"

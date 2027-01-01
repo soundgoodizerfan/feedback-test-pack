@@ -21,7 +21,7 @@
 			}
 			]
 			x: 0.0d
-			y: 3.4d
+			y: 9.2d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -37,7 +37,39 @@
 			}
 			]
 			x: 1.5d
-			y: 4.6d
+			y: 10.3d
+		}
+		{
+			dependencies: ["16A390A41D787428"]
+			icon: { id: "minecraft:slime_ball" }
+			id: "18A9553759C03EEC"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "34C9EAC88C497681"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 10.3d
+		}
+		{
+			dependencies: ["16A390A41D787428"]
+			icon: { id: "minecraft:fire_charge" }
+			id: "0B1030408750DC7A"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "7CD1FED833114210"
+				type: "checkmark"
+			}
+			]
+			x: 3.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["68B112D66AEC9F04"]
@@ -51,7 +83,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 9.2d
 		}
 		{
 			dependencies: ["477CF2C589D7A041"]
@@ -66,7 +98,7 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 9.2d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153"]
@@ -82,21 +114,7 @@
 			}
 			]
 			x: 4.5d
-			y: 3.4d
-		}
-		{
-			dependencies: ["68B112D66AEC9F04" "38A44D8D5FD41DC8"]
-			icon: { id: "minecraft:golden_apple" }
-			id: "782AB3D4B1816CAC"
-			shape: "rsquare"
-			tasks: [
-			{
-				id: "7770F801C30C6060"
-				type: "checkmark"
-			}
-			]
-			x: 1.5d
-			y: 2.3d
+			y: 10.3d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "16B971BDEB1EA601"]
@@ -111,7 +129,7 @@
 			}
 			]
 			x: 4.5d
-			y: 4.6d
+			y: 14.9d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "62BCFEF2B4988306"]
@@ -126,7 +144,23 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 9.2d
+		}
+		{
+			dependencies: ["154DA8C866DE5954"]
+			icon: { id: "feedback:shield" }
+			id: "68030C1F353CF15D"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "78EC7ED7E6D25583"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 9.2d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "32BFCABBAAABE490"]
@@ -141,7 +175,38 @@
 			}
 			]
 			x: 4.5d
-			y: 5.8d
+			y: 1.1d
+		}
+		{
+			dependencies: ["574361723EB83707"]
+			icon: { id: "feedback:cloak" }
+			id: "1BD2F4665CAC2EF7"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "4A9250CC1AE3893F"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["465BA0CDD5CBD153" "38A44D8D5FD41DC8"]
+			icon: { id: "minecraft:golden_apple" }
+			id: "072C8614A5B1A634"
+			size: 1.20d
+			shape: "circle"
+			tasks: [
+			{
+				id: "7CD31328BA0897BE"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 3.4d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "723B8B2957D61257"]
@@ -156,7 +221,103 @@
 			}
 			]
 			x: 4.5d
-			y: 1.1d
+			y: 11.5d
+		}
+		{
+			dependencies: ["481394EC3C7492DF"]
+			icon: { id: "feedback:suit_module" }
+			id: "00AE7F2C8ECC3BEB"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "3A635ECE2AC43597"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["481394EC3C7492DF"]
+			icon: { id: "feedback:suit_module" }
+			id: "37B6501ED08302E5"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "7B1B7E794BFC0AA0"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 12.6d
+		}
+		{
+			dependencies: ["447A8CA0FE7BB99B"]
+			icon: { id: "feedback:suit_module" }
+			id: "64BA8E786A0CF24B"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "0CD559E99ED5DE74"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 14.9d
+		}
+		{
+			dependencies: ["1314F51627669E44"]
+			icon: { id: "feedback:suit_module" }
+			id: "0BC966F27A7AC0AD"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "6D8BB0530DC02A52"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 6.9d
+		}
+		{
+			dependencies: ["072C8614A5B1A634"]
+			icon: { id: "feedback:suit_module" }
+			id: "2594D1174B4FEC42"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "156474E7409C9611"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["481394EC3C7492DF"]
+			icon: { id: "feedback:shield" }
+			id: "20094429AAE564A6"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "27EFD129E38DB090"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 13.8d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "0311209E1B8B1F72"]
@@ -171,7 +332,7 @@
 			}
 			]
 			x: 4.5d
-			y: 6.9d
+			y: 17.2d
 		}
 		{
 			dependencies: ["465BA0CDD5CBD153" "23D832ECD1F94909"]
@@ -189,6 +350,21 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["465BA0CDD5CBD153" "55F04563047742A5"]
+			icon: { id: "minecraft:fermented_spider_eye" }
+			id: "1314F51627669E44"
+			size: 1.20d
+			shape: "hexagon"
+			tasks: [
+			{
+				id: "089FCA8C10CA92A4"
+				type: "checkmark"
+			}
+			]
+			x: 4.5d
+			y: 6.9d
+		}
+		{
 			dependencies: ["68B112D66AEC9F04"]
 			icon: { id: "feedback:unlearning_token" }
 			id: "3542565DE58225E0"
@@ -203,7 +379,151 @@
 			}
 			]
 			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["30F8709728CAE587"]
+			icon: { id: "feedback:module_mount" }
+			id: "2612F38E7E5D00E3"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "56DD4C934BCD0301"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 17.2d
+		}
+		{
+			dependencies: ["30F8709728CAE587"]
+			icon: { id: "minecraft:iron_sword" }
+			id: "415AE66FD9AEDA22"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "295C4DFA5BEE05E3"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 18.4d
+		}
+		{
+			dependencies: ["154DA8C866DE5954"]
+			icon: { id: "minecraft:slime_ball" }
+			id: "337AFC2BCBFEA018"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "6458E17EA0186E3C"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 10.3d
+		}
+		{
+			dependencies: ["154DA8C866DE5954"]
+			icon: { id: "minecraft:iron_boots" }
+			id: "5A0E6B67C0A57F81"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "059D79B78DD90435"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["30791451F5CB4C40"]
+			icon: { id: "feedback:hafted_tool" }
+			id: "0007BF885ABE3A12"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "05E3E96683F8244F"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1314F51627669E44"]
+			icon: { id: "minecraft:iron_shovel" }
+			id: "27335A73B10683BA"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "31DF357BA4B04E58"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
 			y: 5.8d
+		}
+		{
+			dependencies: ["1314F51627669E44"]
+			icon: { id: "minecraft:tnt" }
+			id: "40E1FEE1E31ED8D6"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "35A9B3FE23495381"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["072C8614A5B1A634"]
+			icon: { id: "minecraft:goat_horn" }
+			id: "7DDED4AC735EFBBC"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "5EBE6E381E829F92"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["447A8CA0FE7BB99B"]
+			icon: { id: "minecraft:sculk_sensor" }
+			id: "7F9A9D81671571BA"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
+			tasks: [
+			{
+				id: "68E845A1598E8598"
+				type: "checkmark"
+			}
+			]
+			x: 6.0d
+			y: 16.1d
 		}
 	]
 }
