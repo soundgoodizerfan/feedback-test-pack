@@ -18,7 +18,7 @@ hash = "07fa5e21dab7971e2fddb1e143e0075a4a823eeae25f13948cfb1aed28055314"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chemistry.snbt"
-hash = "26055ea45d4a4e264a9d40ab97ad793ea508f792068ba5031d83accc95ae4ac5"
+hash = "85ced45bc26d05b18527e19b89bcc60a94a7364ede7d49b55fd778d6d20a85d4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/combat.snbt"
@@ -86,7 +86,7 @@ hash = "17b4286a1252ec92bd9e1f8df72823dc2faea5715f748efe8109f170d2b91728"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/rotation.snbt"
-hash = "1cd610f680d00354b6170ff3472162265a40efa028e8fe11cd8ed7b01fb69af2"
+hash = "95a50386739ffed3c1c8efb2038f899656c38d03289e2fbc731c41b2bc892218"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skills.snbt"
@@ -130,7 +130,7 @@ hash = "381486b47e7f1202cc15eafb02ba2d5f31e8947e3eefd2d66f8fd14855c8bdbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a3cd191b2362a015f010ae5054532d8b1001ab390f32cf01e214c39822a60203"
+hash = "1f1fd93b53e1b4cf074b949e83bd76d6b8191a6965305f4a929f296e9434535e"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"

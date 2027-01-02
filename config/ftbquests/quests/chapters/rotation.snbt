@@ -13,7 +13,8 @@
 			dependencies: ["1959520F5ADC28E4"]
 			icon: { id: "feedback:shaft" }
 			id: "22582531484754D6"
-			shape: "circle"
+			size: 1.80d
+			shape: "octagon"
 			tasks: [
 			{
 				id: "5FE16E7AA1178A11"
@@ -22,7 +23,7 @@
 			}
 			]
 			x: 0.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["22582531484754D6"]
@@ -38,7 +39,7 @@
 			}
 			]
 			x: 1.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["22582531484754D6"]
@@ -58,7 +59,7 @@
 			}
 			]
 			x: 1.5d
-			y: 3.4d
+			y: 8.0d
 		}
 		{
 			dependencies: ["4FF83B65BCE51C84"]
@@ -80,14 +81,13 @@
 			}
 			]
 			x: 3.0d
-			y: 3.4d
+			y: 9.2d
 		}
 		{
 			dependencies: ["070E69AEE9364565"]
 			icon: { id: "feedback:treatise_engines_1" }
 			id: "30AAC9DE9C6AEC18"
-			size: 1.50d
-			shape: "octagon"
+			shape: "circle"
 			tasks: [
 			{
 				id: "39FDA0F0ED2A0E6D"
@@ -96,14 +96,13 @@
 			}
 			]
 			x: 3.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
-			dependencies: ["30AAC9DE9C6AEC18"]
+			dependencies: ["22582531484754D6"]
 			icon: { id: "feedback:bearing" }
 			id: "668F7D1EE6B7EC9F"
-			size: 1.50d
-			shape: "octagon"
+			shape: "circle"
 			tasks: [
 			{
 				id: "297FA9FAAD293E50"
@@ -111,8 +110,8 @@
 				type: "item"
 			}
 			]
-			x: 4.5d
-			y: 4.6d
+			x: 1.5d
+			y: 1.1d
 		}
 		{
 			dependencies: ["668F7D1EE6B7EC9F"]
@@ -128,8 +127,8 @@
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 5.8d
+			x: 3.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["668F7D1EE6B7EC9F"]
@@ -145,8 +144,8 @@
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 3.4d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["070E69AEE9364565"]
@@ -165,7 +164,22 @@
 			y: 5.8d
 		}
 		{
-			dependencies: ["30AAC9DE9C6AEC18"]
+			dependencies: ["070E69AEE9364565"]
+			icon: { id: "feedback:windmill" }
+			id: "6CFAFC7E32F87CB8"
+			shape: "circle"
+			tasks: [
+			{
+				id: "0150A500B34DCC02"
+				item: { count: 1, id: "feedback:windmill" }
+				type: "item"
+			}
+			]
+			x: 3.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["22582531484754D6"]
 			icon: { id: "feedback:flyball_tachometer" }
 			id: "00072FDF47983122"
 			optional: true
@@ -178,8 +192,8 @@
 				type: "item"
 			}
 			]
-			x: 4.5d
-			y: 3.4d
+			x: 1.5d
+			y: 4.6d
 		}
 		{
 			dependencies: ["0A5408F197C740BF"]
@@ -199,7 +213,7 @@
 			y: 5.8d
 		}
 		{
-			dependencies: ["30AAC9DE9C6AEC18"]
+			dependencies: ["0A5408F197C740BF"]
 			icon: { id: "feedback:flywheel" }
 			id: "155958BCB0377DF6"
 			shape: "circle"
@@ -211,7 +225,7 @@
 			}
 			]
 			x: 4.5d
-			y: 1.1d
+			y: 6.9d
 		}
 		{
 			dependencies: ["668F7D1EE6B7EC9F"]
@@ -225,8 +239,8 @@
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 4.6d
+			x: 3.0d
+			y: 1.1d
 		}
 		{
 			dependencies: ["69866D4867693C05"]
@@ -242,14 +256,16 @@
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 4.6d
+			x: 4.5d
+			y: 1.1d
 		}
 		{
 			dependencies: ["30AAC9DE9C6AEC18"]
 			icon: { id: "feedback:treatise_engines_2" }
 			id: "701AD4797E2034DD"
-			shape: "circle"
+			optional: true
+			size: 0.85d
+			shape: "rdiamond"
 			tasks: [
 			{
 				id: "40762C4429E86395"
@@ -258,10 +274,10 @@
 			}
 			]
 			x: 4.5d
-			y: 0.0d
+			y: 4.6d
 		}
 		{
-			dependencies: ["668F7D1EE6B7EC9F" "6EB3711E876C19F1"]
+			dependencies: ["4FF83B65BCE51C84"]
 			icon: { id: "feedback:gearbox" }
 			id: "41C2D8147187DAF1"
 			shape: "circle"
@@ -272,8 +288,8 @@
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 6.9d
+			x: 3.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["41C2D8147187DAF1"]
@@ -289,8 +305,8 @@
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 6.9d
+			x: 4.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["69866D4867693C05"]
@@ -306,8 +322,8 @@
 				type: "item"
 			}
 			]
-			x: 7.5d
-			y: 5.8d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["30AAC9DE9C6AEC18"]
@@ -322,10 +338,10 @@
 			}
 			]
 			x: 4.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
-			dependencies: ["2AE380C7E24931FD"]
+			dependencies: ["2AE380C7E24931FD" "0A5408F197C740BF"]
 			icon: { id: "feedback:boiler" }
 			id: "187A2D7058F88557"
 			shape: "circle"
@@ -337,7 +353,7 @@
 			}
 			]
 			x: 6.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["187A2D7058F88557"]
@@ -352,7 +368,7 @@
 			}
 			]
 			x: 7.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["187A2D7058F88557"]
@@ -369,7 +385,22 @@
 			}
 			]
 			x: 7.5d
-			y: 1.1d
+			y: 2.3d
+		}
+		{
+			dependencies: ["30AAC9DE9C6AEC18"]
+			icon: { id: "feedback:stirling_engine" }
+			id: "36A77312D09A7C9E"
+			shape: "circle"
+			tasks: [
+			{
+				id: "2A019F7BEA8DD470"
+				item: { count: 1, id: "feedback:stirling_engine" }
+				type: "item"
+			}
+			]
+			x: 4.5d
+			y: 2.3d
 		}
 		{
 			dependencies: ["187A2D7058F88557" "668F7D1EE6B7EC9F"]
@@ -385,7 +416,7 @@
 			}
 			]
 			x: 7.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["575A3F9848B9C704"]
@@ -400,7 +431,7 @@
 			}
 			]
 			x: 9.0d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["575A3F9848B9C704"]
@@ -417,7 +448,7 @@
 			}
 			]
 			x: 9.0d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["1AFCFE938B80FB31"]
@@ -433,7 +464,7 @@
 			}
 			]
 			x: 10.5d
-			y: 2.3d
+			y: 3.4d
 		}
 		{
 			dependencies: ["7B40851AEADBF414"]
@@ -449,7 +480,7 @@
 			}
 			]
 			x: 10.5d
-			y: 1.1d
+			y: 2.3d
 		}
 		{
 			dependencies: ["1AFCFE938B80FB31"]
@@ -465,7 +496,7 @@
 			}
 			]
 			x: 10.5d
-			y: 3.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["575A3F9848B9C704"]
@@ -481,7 +512,7 @@
 			}
 			]
 			x: 9.0d
-			y: 4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: ["2BDB553829E5C234"]
@@ -498,7 +529,7 @@
 			}
 			]
 			x: 10.5d
-			y: 4.6d
+			y: 5.8d
 		}
 	]
 }

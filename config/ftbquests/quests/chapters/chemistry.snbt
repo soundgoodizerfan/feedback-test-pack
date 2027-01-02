@@ -73,7 +73,7 @@
 			}
 			]
 			x: 3.0d
-			y: 5.8d
+			y: 3.4d
 		}
 		{
 			dependencies: ["0242EAEEF85A1464"]
@@ -276,7 +276,7 @@
 			y: 5.8d
 		}
 		{
-			dependencies: ["2516CD7B854AE284"]
+			dependencies: ["0242EAEEF85A1464"]
 			icon: { id: "feedback:mixer" }
 			id: "18300EE5A546A45B"
 			shape: "circle"
@@ -287,8 +287,8 @@
 				type: "item"
 			}
 			]
-			x: 4.5d
-			y: 6.9d
+			x: 3.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["77DDFED06211ECE2"]
@@ -610,8 +610,8 @@
 				type: "item"
 			}
 			]
-			x: 6.0d
-			y: 6.9d
+			x: 4.5d
+			y: 5.8d
 		}
 		{
 			dependencies: ["272288A25D096D7A"]
